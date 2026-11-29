@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the software and the associated article."
+title: "HATCN-Ensemble: code for multi-regional influenza-like illness forecasting"
+abstract: "Python code for HATCN-Ensemble, a hybrid attention-based temporal convolutional network with adaptive ensemble fusion for multi-regional influenza-like illness (ILI) forecasting. It covers causal feature engineering, rolling-origin evaluation on CDC ILINet (HHS regions 1-10), HATCN experts and baselines, per-horizon ensemble fusion, conformal prediction intervals with online recalibration, and a synthetic leakage audit."
+type: software
+version: "1.0.0"
+date-released: "2026-11-29"
+license: MIT
+repository-code: "https://github.com/awa0003a/hatcn-ensemble"
+url: "https://github.com/awa0003a/hatcn-ensemble"
+# doi: "10.5281/zenodo.XXXXXXX"   # add after the Zenodo release
+keywords:
+  - influenza-like illness
+  - time-series forecasting
+  - temporal convolutional network
+  - ensemble learning
+  - conformal prediction
+  - epidemiology
+authors:
+  - family-names: "Awan"
+    given-names: "Muhammad Zeerak"
+    affiliation: "IT4Innovations, VSB - Technical University of Ostrava, Czech Republic"
+preferred-citation:
+  type: article
+  title: "HATCN-Ensemble: A Hybrid Attention-Based Temporal Convolutional Network with Adaptive Ensemble Fusion for Multi-Regional Influenza-Like Illness Forecasting"
+  journal: "Scientific Reports"
+  authors:
+    - family-names: "Awan"
+      given-names: "Muhammad Zeerak"
