@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+# run outputs and data (regenerate with scripts/run_all.sh)
+flu_output*/
+syn_*/
+cdc_snapshot.csv
+log_*.txt
+*.png
+*.keras
+*.h5
+.DS_Store

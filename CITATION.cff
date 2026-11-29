@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the software and the associated article."
+title: "HATCN-Ensemble: code for multi-regional influenza-like illness forecasting"
+type: software
+authors:
+  - family-names: "[FAMILY NAME]"
+    given-names: "[GIVEN NAME]"
+license: MIT
+repository-code: "https://github.com/[USER]/hatcn-ensemble"
+# doi: "10.5281/zenodo.[ID]"   # add after the Zenodo release
+preferred-citation:
+  type: article
+  title: "HATCN-Ensemble: A Hybrid Attention-Based Temporal Convolutional Network with Adaptive Ensemble Fusion for Multi-Regional Influenza-Like Illness Forecasting"
+  journal: "Scientific Reports"
+  authors:
+    - family-names: "[FAMILY NAME]"
+      given-names: "[GIVEN NAME]"
