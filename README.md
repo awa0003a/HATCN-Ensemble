@@ -12,7 +12,7 @@ The pipeline forecasts weekly influenza-like illness (ILI) for the ten US HHS re
 | `src/extra_analyses.py` | Clustering sensitivity, ARIMA and GRU baselines, online conformal recalibration. It imports `hatcn_ensemble.py` |
 | `src/synthetic_audit.py` | Generates the synthetic panel and runs the leakage audit (numpy, pandas, scikit-learn only) |
 | `scripts/run_all.sh` | Runs all analyses (`real`, `synthetic` or `all`) |
-| `docs/CODE_AVAILABILITY.md` | Code-availability statement for the manuscript |
+
 
 ## Installation
 
