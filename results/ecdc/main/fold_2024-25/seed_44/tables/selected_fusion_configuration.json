@@ -1,0 +1,66 @@
+{
+  "selection_rule": "blocked-CV RMSE on the validation period; parsimony tolerance 0.01; test never used",
+  "mode": "per_horizon",
+  "variants": {
+    "HATCN-Ensemble": {
+      "choice_by_horizon": [
+        "E12_R_RF_GB|lam=0.75",
+        "E12_R_RF_GB|lam=0.75",
+        "E12_R_RF_GB|lam=0.75",
+        "E12_R_RF_GB|lam=0.75"
+      ],
+      "experts_by_horizon": [
+        [
+          "HATCN-R",
+          "Random Forest",
+          "Gradient Boosting"
+        ],
+        [
+          "HATCN-R",
+          "Random Forest",
+          "Gradient Boosting"
+        ],
+        [
+          "HATCN-R",
+          "Random Forest",
+          "Gradient Boosting"
+        ],
+        [
+          "HATCN-R",
+          "Random Forest",
+          "Gradient Boosting"
+        ]
+      ],
+      "includes_gradient_boosting": true
+    },
+    "HATCN-Ensemble (no GB)": {
+      "choice_by_horizon": [
+        "E11_R_EN_RF|lam=0",
+        "E10b_R_Ridge|lam=0.75",
+        "E10b_R_Ridge|lam=0.75",
+        "E18_RT_R_Ridge|lam=0"
+      ],
+      "experts_by_horizon": [
+        [
+          "HATCN-R",
+          "ElasticNet",
+          "Random Forest"
+        ],
+        [
+          "HATCN-R",
+          "Ridge"
+        ],
+        [
+          "HATCN-R",
+          "Ridge"
+        ],
+        [
+          "Random Forest (tuned)",
+          "HATCN-R",
+          "Ridge"
+        ]
+      ],
+      "includes_gradient_boosting": false
+    }
+  }
+}

@@ -1,0 +1,16 @@
+model,rmse_boot_mean,rmse_ci_lower,rmse_ci_upper,note
+Ridge,0.16042334832124294,0.13842364431323068,0.17940756143453282,descriptive single-model interval; do NOT use to compare models
+ElasticNet,0.1303115380945099,0.09741459189479655,0.16193076592069333,descriptive single-model interval; do NOT use to compare models
+Random Forest,0.12213163326719208,0.09118656684899365,0.15359798530965954,descriptive single-model interval; do NOT use to compare models
+Gradient Boosting,0.1159281743163379,0.08684754583555984,0.1476407556562678,descriptive single-model interval; do NOT use to compare models
+Ridge (lags only),0.1584132664072477,0.08535002648582753,0.23470516911635786,descriptive single-model interval; do NOT use to compare models
+Random Forest (tuned),0.12503036246735003,0.09222312191842336,0.1575277652123525,descriptive single-model interval; do NOT use to compare models
+Extra Trees (tuned),0.12015097040769333,0.08799032513999211,0.15299622394426987,descriptive single-model interval; do NOT use to compare models
+FluSight-style persistence (proxy),0.2079039761731109,0.14292984020020388,0.27804438946186616,descriptive single-model interval; do NOT use to compare models
+Seasonal climatology,0.1687905821269325,0.10909676488420819,0.2188027167031436,descriptive single-model interval; do NOT use to compare models
+HATCN-AF,0.15645465330037017,0.11014741476335575,0.20218607865661037,descriptive single-model interval; do NOT use to compare models
+LSTM,0.12694062818378535,0.09167023936962841,0.1644092830523328,descriptive single-model interval; do NOT use to compare models
+HATCN-R,0.2788337415243484,0.21621525898999247,0.3312479778185803,descriptive single-model interval; do NOT use to compare models
+HATCN-Ensemble,0.12623913292452832,0.09160070529109235,0.16323017102427256,descriptive single-model interval; do NOT use to compare models
+HATCN-Ensemble (no GB),0.12668923528647727,0.09162846381861953,0.1639340775539824,descriptive single-model interval; do NOT use to compare models
+HATCN-Ensemble (single config),0.12670695630615175,0.09161946468057897,0.16404843455536833,descriptive single-model interval; do NOT use to compare models

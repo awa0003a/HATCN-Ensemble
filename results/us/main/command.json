@@ -1,0 +1,27 @@
+{
+  "argv": [
+    "<local-path>",
+    "--data-mode",
+    "real_cdc",
+    "--cache-csv",
+    "<local-path>",
+    "--drop-last-weeks",
+    "2",
+    "--skip-architecture-ablation",
+    "--seeds",
+    "42,43,44",
+    "--epochs",
+    "60",
+    "--rf-trees",
+    "100",
+    "--bootstrap",
+    "1000",
+    "--cpu-jobs",
+    "6",
+    "--tree-tune-trees",
+    "50",
+    "--output-dir",
+    "<local-path>"
+  ],
+  "version": "14.0"
+}

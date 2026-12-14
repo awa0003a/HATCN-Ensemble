@@ -1,0 +1,6 @@
+fold,windows_checked,A_truncation_max_diff,B_future_corruption_max_diff,C_train_fit_max_diff,D_v132_unpublished_val_weeks,D_v132_unpublished_val_targets,D_v14_unpublished_val_targets,E_leaky_control_max_diff,passed
+2012-13,270,0.0,0.0,0.0,1,6,0,0.48333311080932617,True
+2013-14,270,0.0,0.0,0.0,1,6,0,0.5913333892822266,True
+2014-15,270,0.0,0.0,0.0,1,6,0,0.19733333587646484,True
+2015-16,270,0.0,0.0,0.0,1,6,0,0.5926666259765625,True
+2016-17,270,0.0,0.0,0.0,1,6,0,0.48333311080932617,True

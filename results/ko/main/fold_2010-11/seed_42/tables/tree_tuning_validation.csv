@@ -1,0 +1,25 @@
+model,max_depth,min_samples_leaf,max_features,validation_rmse,params,selected
+Random Forest (tuned),8.0,3,0.33,10.960473648767298,"{'max_depth': 8, 'min_samples_leaf': 3, 'max_features': 0.33}",False
+Random Forest (tuned),8.0,3,0.8,10.719905841419912,"{'max_depth': 8, 'min_samples_leaf': 3, 'max_features': 0.8}",True
+Random Forest (tuned),8.0,8,0.33,11.049838066773132,"{'max_depth': 8, 'min_samples_leaf': 8, 'max_features': 0.33}",False
+Random Forest (tuned),8.0,8,0.8,10.984575902289908,"{'max_depth': 8, 'min_samples_leaf': 8, 'max_features': 0.8}",False
+Random Forest (tuned),12.0,3,0.33,10.837811717636747,"{'max_depth': 12, 'min_samples_leaf': 3, 'max_features': 0.33}",False
+Random Forest (tuned),12.0,3,0.8,10.791392455990325,"{'max_depth': 12, 'min_samples_leaf': 3, 'max_features': 0.8}",False
+Random Forest (tuned),12.0,8,0.33,11.050926533349324,"{'max_depth': 12, 'min_samples_leaf': 8, 'max_features': 0.33}",False
+Random Forest (tuned),12.0,8,0.8,10.982392914415945,"{'max_depth': 12, 'min_samples_leaf': 8, 'max_features': 0.8}",False
+Random Forest (tuned),,3,0.33,10.86222461810757,"{'max_depth': None, 'min_samples_leaf': 3, 'max_features': 0.33}",False
+Random Forest (tuned),,3,0.8,10.754953300753447,"{'max_depth': None, 'min_samples_leaf': 3, 'max_features': 0.8}",False
+Random Forest (tuned),,8,0.33,11.050926533349324,"{'max_depth': None, 'min_samples_leaf': 8, 'max_features': 0.33}",False
+Random Forest (tuned),,8,0.8,10.982392914415945,"{'max_depth': None, 'min_samples_leaf': 8, 'max_features': 0.8}",False
+Extra Trees (tuned),8.0,3,0.33,10.69342764337774,"{'max_depth': 8, 'min_samples_leaf': 3, 'max_features': 0.33}",False
+Extra Trees (tuned),8.0,3,0.8,10.651383157391312,"{'max_depth': 8, 'min_samples_leaf': 3, 'max_features': 0.8}",True
+Extra Trees (tuned),8.0,8,0.33,10.994658309451886,"{'max_depth': 8, 'min_samples_leaf': 8, 'max_features': 0.33}",False
+Extra Trees (tuned),8.0,8,0.8,10.961538532860516,"{'max_depth': 8, 'min_samples_leaf': 8, 'max_features': 0.8}",False
+Extra Trees (tuned),12.0,3,0.33,10.792298182448677,"{'max_depth': 12, 'min_samples_leaf': 3, 'max_features': 0.33}",False
+Extra Trees (tuned),12.0,3,0.8,10.69725111955285,"{'max_depth': 12, 'min_samples_leaf': 3, 'max_features': 0.8}",False
+Extra Trees (tuned),12.0,8,0.33,11.019334752395759,"{'max_depth': 12, 'min_samples_leaf': 8, 'max_features': 0.33}",False
+Extra Trees (tuned),12.0,8,0.8,10.963597689096474,"{'max_depth': 12, 'min_samples_leaf': 8, 'max_features': 0.8}",False
+Extra Trees (tuned),,3,0.33,10.705193015669352,"{'max_depth': None, 'min_samples_leaf': 3, 'max_features': 0.33}",False
+Extra Trees (tuned),,3,0.8,10.69385107245625,"{'max_depth': None, 'min_samples_leaf': 3, 'max_features': 0.8}",False
+Extra Trees (tuned),,8,0.33,11.019334752395759,"{'max_depth': None, 'min_samples_leaf': 8, 'max_features': 0.33}",False
+Extra Trees (tuned),,8,0.8,10.963597689096474,"{'max_depth': None, 'min_samples_leaf': 8, 'max_features': 0.8}",False

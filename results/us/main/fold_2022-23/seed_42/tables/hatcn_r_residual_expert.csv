@@ -1,0 +1,2 @@
+model,linear_skeleton,validation_rmse,skeleton_validation_rmse,mean_abs_correction_validation,test_rmse,test_mae,test_r2,test_mape_pct,test_wape_pct,skeleton_test_rmse_diagnostic,parameters
+HATCN-R,Ridge,0.6733970724739593,0.6777975841402242,0.22264030575752258,1.1189682038121502,0.6817265881643612,0.6771050830612786,24.64330652327885,25.631168763797884,1.25381806221242,112776

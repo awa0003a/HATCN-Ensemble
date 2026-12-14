@@ -1,0 +1,6 @@
+feature_group,n_features,validation_rmse,validation_mae,test_rmse,test_role,duplicate_of,selected,selection_rule
+lags_only,9,8.247738854962332,4.93391015380621,16.350380865498167,diagnostic only,,False,lowest validation RMSE (Ridge)
+lags_rolling,24,7.347648398985694,4.807693778226773,16.57711014243004,diagnostic only,,False,lowest validation RMSE (Ridge)
+lags_rolling_seasonal,30,6.945347160018832,4.5141499526798725,16.570003165500772,diagnostic only,,True,lowest validation RMSE (Ridge)
+lags_rolling_seasonal_env,30,,,,,lags_rolling_seasonal,False,lowest validation RMSE (Ridge)
+full,30,,,,,lags_rolling_seasonal,False,lowest validation RMSE (Ridge)

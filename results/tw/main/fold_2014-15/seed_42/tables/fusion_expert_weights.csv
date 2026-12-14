@@ -1,0 +1,25 @@
+variant,horizon,configuration,expert,weight
+HATCN-Ensemble,1,E16_RT_ET_R|lam=0.75,HATCN-R,0.05171191951008025
+HATCN-Ensemble,1,E16_RT_ET_R|lam=0.75,Random Forest (tuned),0.03322318648997162
+HATCN-Ensemble,1,E16_RT_ET_R|lam=0.75,Extra Trees (tuned),0.9150648939999482
+HATCN-Ensemble,2,E16_RT_ET_R|lam=0.75,HATCN-R,0.046957880454647064
+HATCN-Ensemble,2,E16_RT_ET_R|lam=0.75,Random Forest (tuned),0.024515174064981975
+HATCN-Ensemble,2,E16_RT_ET_R|lam=0.75,Extra Trees (tuned),0.928526945480371
+HATCN-Ensemble,3,E16_RT_ET_R|lam=0.75,HATCN-R,0.047220508106891476
+HATCN-Ensemble,3,E16_RT_ET_R|lam=0.75,Random Forest (tuned),0.0
+HATCN-Ensemble,3,E16_RT_ET_R|lam=0.75,Extra Trees (tuned),0.9527794918931085
+HATCN-Ensemble,4,E16_RT_ET_R|lam=0.75,HATCN-R,0.055886803322954516
+HATCN-Ensemble,4,E16_RT_ET_R|lam=0.75,Random Forest (tuned),0.003041247171095356
+HATCN-Ensemble,4,E16_RT_ET_R|lam=0.75,Extra Trees (tuned),0.9410719495059501
+HATCN-Ensemble (no GB),1,E16_RT_ET_R|lam=0.75,HATCN-R,0.05171191951008025
+HATCN-Ensemble (no GB),1,E16_RT_ET_R|lam=0.75,Random Forest (tuned),0.03322318648997162
+HATCN-Ensemble (no GB),1,E16_RT_ET_R|lam=0.75,Extra Trees (tuned),0.9150648939999482
+HATCN-Ensemble (no GB),2,E16_RT_ET_R|lam=0.75,HATCN-R,0.046957880454647064
+HATCN-Ensemble (no GB),2,E16_RT_ET_R|lam=0.75,Random Forest (tuned),0.024515174064981975
+HATCN-Ensemble (no GB),2,E16_RT_ET_R|lam=0.75,Extra Trees (tuned),0.928526945480371
+HATCN-Ensemble (no GB),3,E16_RT_ET_R|lam=0.75,HATCN-R,0.047220508106891476
+HATCN-Ensemble (no GB),3,E16_RT_ET_R|lam=0.75,Random Forest (tuned),0.0
+HATCN-Ensemble (no GB),3,E16_RT_ET_R|lam=0.75,Extra Trees (tuned),0.9527794918931085
+HATCN-Ensemble (no GB),4,E16_RT_ET_R|lam=0.75,HATCN-R,0.055886803322954516
+HATCN-Ensemble (no GB),4,E16_RT_ET_R|lam=0.75,Random Forest (tuned),0.003041247171095356
+HATCN-Ensemble (no GB),4,E16_RT_ET_R|lam=0.75,Extra Trees (tuned),0.9410719495059501

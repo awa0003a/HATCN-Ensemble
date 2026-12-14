@@ -1,0 +1,27 @@
+variant,horizon,configuration,expert,weight
+HATCN-Ensemble,1,E1_AF_LSTM_Ridge|lam=0,HATCN-AF,0.7456145136653817
+HATCN-Ensemble,1,E1_AF_LSTM_Ridge|lam=0,LSTM,0.0
+HATCN-Ensemble,1,E1_AF_LSTM_Ridge|lam=0,Ridge,0.2543854863346183
+HATCN-Ensemble,2,E10_R_EN|lam=0.75,HATCN-R,0.9999999999999998
+HATCN-Ensemble,2,E10_R_EN|lam=0.75,ElasticNet,1.5959455978986625e-16
+HATCN-Ensemble,3,E10_R_EN|lam=0.75,HATCN-R,1.0
+HATCN-Ensemble,3,E10_R_EN|lam=0.75,ElasticNet,1.3877787807814457e-17
+HATCN-Ensemble,4,E10_R_EN|lam=0.5,HATCN-R,0.5
+HATCN-Ensemble,4,E10_R_EN|lam=0.5,ElasticNet,0.5
+HATCN-Ensemble (no GB),1,E1_AF_LSTM_Ridge|lam=0,HATCN-AF,0.7456145136653817
+HATCN-Ensemble (no GB),1,E1_AF_LSTM_Ridge|lam=0,LSTM,0.0
+HATCN-Ensemble (no GB),1,E1_AF_LSTM_Ridge|lam=0,Ridge,0.2543854863346183
+HATCN-Ensemble (no GB),2,E10_R_EN|lam=0.75,HATCN-R,0.9999999999999998
+HATCN-Ensemble (no GB),2,E10_R_EN|lam=0.75,ElasticNet,1.5959455978986625e-16
+HATCN-Ensemble (no GB),3,E10_R_EN|lam=0.75,HATCN-R,1.0
+HATCN-Ensemble (no GB),3,E10_R_EN|lam=0.75,ElasticNet,1.3877787807814457e-17
+HATCN-Ensemble (no GB),4,E10_R_EN|lam=0.5,HATCN-R,0.5
+HATCN-Ensemble (no GB),4,E10_R_EN|lam=0.5,ElasticNet,0.5
+HATCN-Ensemble (single config),1,E10_R_EN|lam=0.75,HATCN-R,1.0
+HATCN-Ensemble (single config),1,E10_R_EN|lam=0.75,ElasticNet,2.0816681711721685e-17
+HATCN-Ensemble (single config),2,E10_R_EN|lam=0.75,HATCN-R,0.9999999999999998
+HATCN-Ensemble (single config),2,E10_R_EN|lam=0.75,ElasticNet,1.5959455978986625e-16
+HATCN-Ensemble (single config),3,E10_R_EN|lam=0.75,HATCN-R,1.0
+HATCN-Ensemble (single config),3,E10_R_EN|lam=0.75,ElasticNet,1.3877787807814457e-17
+HATCN-Ensemble (single config),4,E10_R_EN|lam=0.75,HATCN-R,0.75
+HATCN-Ensemble (single config),4,E10_R_EN|lam=0.75,ElasticNet,0.25

@@ -1,0 +1,6 @@
+fold,windows_checked,A_truncation_max_diff,B_future_corruption_max_diff,C_train_fit_max_diff,D_v132_unpublished_val_weeks,D_v132_unpublished_val_targets,D_v14_unpublished_val_targets,E_leaky_control_max_diff,passed
+2019-20,450,0.0,0.0,0.0,1,10,0,0.797029972076416,True
+2022-23,450,0.0,0.0,0.0,1,10,0,1.5180563926696777,True
+2023-24,450,0.0,0.0,0.0,1,10,0,1.2607388496398926,True
+2024-25,450,0.0,0.0,0.0,1,10,0,1.1988911628723145,True
+2025-26,450,0.0,0.0,0.0,1,10,0,2.2136354446411133,True

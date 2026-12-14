@@ -1,0 +1,41 @@
+fold,extra_delay,strategy,model,sse,n
+2024-25,0,clean,Ridge,6236.32958984375,1924
+2024-25,0,clean,Random Forest,6110.866427266096,1924
+2024-25,1,stale inputs (as submitted),Ridge,6277.72412109375,1924
+2024-25,1,delay-matched retraining,Ridge,7632.19091796875,1924
+2024-25,1,nowcast + original model,Ridge,7018.7373046875,1924
+2024-25,1,stale inputs (as submitted),Random Forest,6489.587113272853,1924
+2024-25,1,delay-matched retraining,Random Forest,7484.857860354643,1924
+2024-25,1,nowcast + original model,Random Forest,7195.3725538354765,1924
+2024-25,2,stale inputs (as submitted),Ridge,6622.3212890625,1924
+2024-25,2,delay-matched retraining,Ridge,8322.4560546875,1924
+2024-25,2,nowcast + original model,Ridge,7149.68310546875,1924
+2024-25,2,stale inputs (as submitted),Random Forest,6897.903333519971,1924
+2024-25,2,delay-matched retraining,Random Forest,8496.292473091316,1924
+2024-25,2,nowcast + original model,Random Forest,7828.112221164845,1924
+2024-25,3,stale inputs (as submitted),Ridge,7262.54345703125,1924
+2024-25,3,delay-matched retraining,Ridge,8477.5185546875,1924
+2024-25,3,nowcast + original model,Ridge,7192.16943359375,1924
+2024-25,3,stale inputs (as submitted),Random Forest,7339.408275918997,1924
+2024-25,3,delay-matched retraining,Random Forest,9038.513128723036,1924
+2024-25,3,nowcast + original model,Random Forest,8342.029824680836,1924
+2025-26,0,clean,Ridge,16277.5556640625,1960
+2025-26,0,clean,Random Forest,13842.544587104188,1960
+2025-26,1,stale inputs (as submitted),Ridge,18468.1953125,1960
+2025-26,1,delay-matched retraining,Ridge,19586.125,1960
+2025-26,1,nowcast + original model,Ridge,18555.841796875,1960
+2025-26,1,stale inputs (as submitted),Random Forest,16914.203391159746,1960
+2025-26,1,delay-matched retraining,Random Forest,16567.131738548138,1960
+2025-26,1,nowcast + original model,Random Forest,16787.26398200164,1960
+2025-26,2,stale inputs (as submitted),Ridge,20139.22265625,1960
+2025-26,2,delay-matched retraining,Ridge,21295.80859375,1960
+2025-26,2,nowcast + original model,Ridge,19756.361328125,1960
+2025-26,2,stale inputs (as submitted),Random Forest,19350.69185687616,1960
+2025-26,2,delay-matched retraining,Random Forest,17934.891720723448,1960
+2025-26,2,nowcast + original model,Random Forest,18031.516925530872,1960
+2025-26,3,stale inputs (as submitted),Ridge,21241.830078125,1960
+2025-26,3,delay-matched retraining,Ridge,21892.83203125,1960
+2025-26,3,nowcast + original model,Ridge,20385.87109375,1960
+2025-26,3,stale inputs (as submitted),Random Forest,21181.42266965649,1960
+2025-26,3,delay-matched retraining,Random Forest,18601.863161761255,1960
+2025-26,3,nowcast + original model,Random Forest,20686.90823366573,1960

@@ -1,0 +1,2 @@
+model,linear_skeleton,validation_rmse,skeleton_validation_rmse,mean_abs_correction_validation,test_rmse,test_mae,test_r2,test_mape_pct,test_wape_pct,skeleton_test_rmse_diagnostic,parameters
+HATCN-R,ElasticNet,1.5743573050257529,1.4490443851589414,0.32688167691230774,3.501989148740488,2.4622505659579623,0.04429082085762637,68.71132405058763,61.430895029517316,3.465557113558907,93370

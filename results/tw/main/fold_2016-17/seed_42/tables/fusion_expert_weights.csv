@@ -1,0 +1,27 @@
+variant,horizon,configuration,expert,weight
+HATCN-Ensemble,1,E10c_R_RidgeLags|lam=0.75,HATCN-R,0.06574807916543915
+HATCN-Ensemble,1,E10c_R_RidgeLags|lam=0.75,Ridge (lags only),0.9342519208345609
+HATCN-Ensemble,2,E10c_R_RidgeLags|lam=0.5,HATCN-R,0.12864736174342223
+HATCN-Ensemble,2,E10c_R_RidgeLags|lam=0.5,Ridge (lags only),0.8713526382565777
+HATCN-Ensemble,3,E10c_R_RidgeLags|lam=0.25,HATCN-R,0.23539867597522848
+HATCN-Ensemble,3,E10c_R_RidgeLags|lam=0.25,Ridge (lags only),0.7646013240247715
+HATCN-Ensemble,4,E16_RT_ET_R|lam=0.75,HATCN-R,0.03663054777626184
+HATCN-Ensemble,4,E16_RT_ET_R|lam=0.75,Random Forest (tuned),0.21336945222373815
+HATCN-Ensemble,4,E16_RT_ET_R|lam=0.75,Extra Trees (tuned),0.75
+HATCN-Ensemble (no GB),1,E10c_R_RidgeLags|lam=0.75,HATCN-R,0.06574807916543915
+HATCN-Ensemble (no GB),1,E10c_R_RidgeLags|lam=0.75,Ridge (lags only),0.9342519208345609
+HATCN-Ensemble (no GB),2,E10c_R_RidgeLags|lam=0.5,HATCN-R,0.12864736174342223
+HATCN-Ensemble (no GB),2,E10c_R_RidgeLags|lam=0.5,Ridge (lags only),0.8713526382565777
+HATCN-Ensemble (no GB),3,E10c_R_RidgeLags|lam=0.25,HATCN-R,0.23539867597522848
+HATCN-Ensemble (no GB),3,E10c_R_RidgeLags|lam=0.25,Ridge (lags only),0.7646013240247715
+HATCN-Ensemble (no GB),4,E16_RT_ET_R|lam=0.75,HATCN-R,0.03663054777626184
+HATCN-Ensemble (no GB),4,E16_RT_ET_R|lam=0.75,Random Forest (tuned),0.21336945222373815
+HATCN-Ensemble (no GB),4,E16_RT_ET_R|lam=0.75,Extra Trees (tuned),0.75
+HATCN-Ensemble (single config),1,E10c_R_RidgeLags|lam=0.25,HATCN-R,0.19724423749631745
+HATCN-Ensemble (single config),1,E10c_R_RidgeLags|lam=0.25,Ridge (lags only),0.8027557625036825
+HATCN-Ensemble (single config),2,E10c_R_RidgeLags|lam=0.25,HATCN-R,0.19297104261513334
+HATCN-Ensemble (single config),2,E10c_R_RidgeLags|lam=0.25,Ridge (lags only),0.8070289573848667
+HATCN-Ensemble (single config),3,E10c_R_RidgeLags|lam=0.25,HATCN-R,0.23539867597522848
+HATCN-Ensemble (single config),3,E10c_R_RidgeLags|lam=0.25,Ridge (lags only),0.7646013240247715
+HATCN-Ensemble (single config),4,E10c_R_RidgeLags|lam=0.25,HATCN-R,0.26939889469249567
+HATCN-Ensemble (single config),4,E10c_R_RidgeLags|lam=0.25,Ridge (lags only),0.7306011053075043

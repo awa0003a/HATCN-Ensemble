@@ -1,0 +1,21 @@
+model,extra_delay,strategy,rmse,change_vs_clean_pct
+Random Forest,0,clean,1.0443662102587934,0.0
+Random Forest,1,delay-matched retraining,1.158556090599818,10.93389265368212
+Random Forest,1,nowcast + original model,1.1433551170432534,9.47837126594997
+Random Forest,1,stale inputs (as submitted),1.2238542271493629,17.186310235572687
+Random Forest,2,delay-matched retraining,1.239876699705559,18.72049167488081
+Random Forest,2,nowcast + original model,1.2388587040470553,18.62301670407995
+Random Forest,2,stale inputs (as submitted),1.4112256415314368,35.12747039007857
+Random Forest,3,delay-matched retraining,1.3162537652799975,26.033737241827314
+Random Forest,3,nowcast + original model,1.3286487781522809,27.220582694172222
+Random Forest,3,stale inputs (as submitted),1.5824915939162736,51.52650271250474
+Ridge,0,clean,1.113641056043022,0.0
+Ridge,1,delay-matched retraining,1.2249998035370622,9.999518865595602
+Ridge,1,nowcast + original model,1.2213902918518114,9.675400814661295
+Ridge,1,stale inputs (as submitted),1.2665553428036596,13.731020954271479
+Ridge,2,delay-matched retraining,1.3008766639455174,16.812922519916683
+Ridge,2,nowcast + original model,1.310396559551628,17.66776668666612
+Ridge,2,stale inputs (as submitted),1.4155064988317934,27.106170444304233
+Ridge,3,delay-matched retraining,1.3538924929605447,21.57350751517564
+Ridge,3,nowcast + original model,1.3868467427763522,24.532652172871728
+Ridge,3,stale inputs (as submitted),1.5603780290734128,40.11498773381541

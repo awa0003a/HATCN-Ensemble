@@ -1,0 +1,16 @@
+model,rmse_boot_mean,rmse_ci_lower,rmse_ci_upper,note
+Ridge,1.15541527642982,0.4451786959787158,1.813917782594418,descriptive single-model interval; do NOT use to compare models
+ElasticNet,1.218871745332678,0.34270513142931414,1.9236266830957784,descriptive single-model interval; do NOT use to compare models
+Random Forest,1.171077340188593,0.27518602115673385,1.9060482849213525,descriptive single-model interval; do NOT use to compare models
+Gradient Boosting,1.1665124326266878,0.2738425155349031,1.8468748688649197,descriptive single-model interval; do NOT use to compare models
+Ridge (lags only),1.1170439857248913,0.26983049795336855,1.8661701519131848,descriptive single-model interval; do NOT use to compare models
+Random Forest (tuned),1.1675364124084004,0.28024947769329145,1.9030542652000573,descriptive single-model interval; do NOT use to compare models
+Extra Trees (tuned),1.498338330533676,0.27987273489968756,2.4415534361640825,descriptive single-model interval; do NOT use to compare models
+FluSight-style persistence (proxy),1.4313844166065768,0.3439260930536227,2.2039284639215224,descriptive single-model interval; do NOT use to compare models
+Seasonal climatology,1.8993256523202922,0.6146060149488102,3.2928543323498967,descriptive single-model interval; do NOT use to compare models
+HATCN-AF,1.1031142379049426,0.3089322022587023,1.8766345896403425,descriptive single-model interval; do NOT use to compare models
+LSTM,1.383875098830588,0.28547509207523264,2.4029752474754424,descriptive single-model interval; do NOT use to compare models
+HATCN-R,1.0865021772534915,0.41924715416434105,1.7516797882519906,descriptive single-model interval; do NOT use to compare models
+DualTopology-STGCN (adapted),1.3664896240541748,0.2920348767093575,2.130530953722365,descriptive single-model interval; do NOT use to compare models
+HATCN-Ensemble,1.1452242994415212,0.4398617746509188,1.8054085838737,descriptive single-model interval; do NOT use to compare models
+HATCN-Ensemble (no GB),1.1452242994415212,0.4398617746509188,1.8054085838737,descriptive single-model interval; do NOT use to compare models

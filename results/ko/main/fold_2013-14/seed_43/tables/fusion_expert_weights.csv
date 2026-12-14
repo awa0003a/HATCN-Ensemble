@@ -1,0 +1,25 @@
+variant,horizon,configuration,expert,weight
+HATCN-Ensemble,1,E18_RT_R_Ridge|lam=0.75,Random Forest (tuned),0.9984344624515726
+HATCN-Ensemble,1,E18_RT_R_Ridge|lam=0.75,HATCN-R,0.0015655375484273145
+HATCN-Ensemble,1,E18_RT_R_Ridge|lam=0.75,Ridge,0.0
+HATCN-Ensemble,2,E18_RT_R_Ridge|lam=0.75,Random Forest (tuned),1.0
+HATCN-Ensemble,2,E18_RT_R_Ridge|lam=0.75,HATCN-R,0.0
+HATCN-Ensemble,2,E18_RT_R_Ridge|lam=0.75,Ridge,0.0
+HATCN-Ensemble,3,E18_RT_R_Ridge|lam=0.75,Random Forest (tuned),0.999999999999998
+HATCN-Ensemble,3,E18_RT_R_Ridge|lam=0.75,HATCN-R,1.4710455076283326e-15
+HATCN-Ensemble,3,E18_RT_R_Ridge|lam=0.75,Ridge,4.996003610813205e-16
+HATCN-Ensemble,4,E18_RT_R_Ridge|lam=0.75,Random Forest (tuned),1.0
+HATCN-Ensemble,4,E18_RT_R_Ridge|lam=0.75,HATCN-R,0.0
+HATCN-Ensemble,4,E18_RT_R_Ridge|lam=0.75,Ridge,0.0
+HATCN-Ensemble (no GB),1,E18_RT_R_Ridge|lam=0.75,Random Forest (tuned),0.9984344624515726
+HATCN-Ensemble (no GB),1,E18_RT_R_Ridge|lam=0.75,HATCN-R,0.0015655375484273145
+HATCN-Ensemble (no GB),1,E18_RT_R_Ridge|lam=0.75,Ridge,0.0
+HATCN-Ensemble (no GB),2,E18_RT_R_Ridge|lam=0.75,Random Forest (tuned),1.0
+HATCN-Ensemble (no GB),2,E18_RT_R_Ridge|lam=0.75,HATCN-R,0.0
+HATCN-Ensemble (no GB),2,E18_RT_R_Ridge|lam=0.75,Ridge,0.0
+HATCN-Ensemble (no GB),3,E18_RT_R_Ridge|lam=0.75,Random Forest (tuned),0.999999999999998
+HATCN-Ensemble (no GB),3,E18_RT_R_Ridge|lam=0.75,HATCN-R,1.4710455076283326e-15
+HATCN-Ensemble (no GB),3,E18_RT_R_Ridge|lam=0.75,Ridge,4.996003610813205e-16
+HATCN-Ensemble (no GB),4,E18_RT_R_Ridge|lam=0.75,Random Forest (tuned),1.0
+HATCN-Ensemble (no GB),4,E18_RT_R_Ridge|lam=0.75,HATCN-R,0.0
+HATCN-Ensemble (no GB),4,E18_RT_R_Ridge|lam=0.75,Ridge,0.0

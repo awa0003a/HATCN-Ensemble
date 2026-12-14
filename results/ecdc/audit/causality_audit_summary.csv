@@ -1,0 +1,3 @@
+fold,windows_checked,A_truncation_max_diff,B_future_corruption_max_diff,C_train_fit_max_diff,D_v132_unpublished_val_weeks,D_v132_unpublished_val_targets,D_v14_unpublished_val_targets,E_leaky_control_max_diff,passed
+2024-25,446,0.0,0.0,0.0,1,10,0,1.4403512477874756,True
+2025-26,443,0.0,0.0,0.0,1,10,0,1.2545688152313232,True

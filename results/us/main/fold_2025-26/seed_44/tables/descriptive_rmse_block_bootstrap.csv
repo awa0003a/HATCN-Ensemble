@@ -1,0 +1,17 @@
+model,rmse_boot_mean,rmse_ci_lower,rmse_ci_upper,note
+Ridge,1.286525377379193,0.39246800510453334,2.004177113346931,descriptive single-model interval; do NOT use to compare models
+ElasticNet,1.25872212855188,0.39004335427114356,1.9622477282205,descriptive single-model interval; do NOT use to compare models
+Random Forest,1.1225586425482115,0.3932540846490142,1.7069880177235626,descriptive single-model interval; do NOT use to compare models
+Gradient Boosting,1.284650911363856,0.38716014483734057,1.9991516682105916,descriptive single-model interval; do NOT use to compare models
+Ridge (lags only),1.2968242137968866,0.4311955651128196,2.0204156172617185,descriptive single-model interval; do NOT use to compare models
+Random Forest (tuned),1.144113018266228,0.4023702869006789,1.7370349141630834,descriptive single-model interval; do NOT use to compare models
+Extra Trees (tuned),1.1361521706328903,0.3793716179515238,1.7351014416763682,descriptive single-model interval; do NOT use to compare models
+FluSight-style persistence (proxy),1.6647539236480593,0.6681928004176516,2.507683278220525,descriptive single-model interval; do NOT use to compare models
+Seasonal climatology,1.446918225105481,0.5014609089351226,2.189009256967321,descriptive single-model interval; do NOT use to compare models
+HATCN-AF,1.2555190649392853,0.42307300130646275,1.9274322582695795,descriptive single-model interval; do NOT use to compare models
+LSTM,1.2252834540487876,0.3538245537003755,1.907218377356882,descriptive single-model interval; do NOT use to compare models
+HATCN-R,1.3624027237003404,0.4767155226883962,2.070582236866109,descriptive single-model interval; do NOT use to compare models
+DualTopology-STGCN (adapted),1.3287380073925128,0.3293748780858167,2.1185330055991485,descriptive single-model interval; do NOT use to compare models
+HATCN-Ensemble,1.12605107315575,0.3914840129450509,1.7130342311665425,descriptive single-model interval; do NOT use to compare models
+HATCN-Ensemble (no GB),1.1232769689201454,0.3923198335794473,1.708210720226323,descriptive single-model interval; do NOT use to compare models
+HATCN-Ensemble (single config),1.1267723054912542,0.39138289145419564,1.7139071109860404,descriptive single-model interval; do NOT use to compare models

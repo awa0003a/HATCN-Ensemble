@@ -1,0 +1,1 @@
+smallest (forecast origin - delay - newest calibration target) over all steps: 0.0 weeks (>= 0 means no unpublished outcome was used)

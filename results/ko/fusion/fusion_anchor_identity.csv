@@ -1,0 +1,10 @@
+anchor,run_horizons
+HATCN-R,29
+Random Forest (tuned),29
+Extra Trees (tuned),23
+ElasticNet,14
+HATCN-AF,12
+Gradient Boosting,12
+Random Forest,9
+(no shrinkage selected),8
+Ridge,8

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-HATCN-Ensemble v13.0 -- rolling-origin, validation-selected, horizon-aware ILI forecasting pipeline
+HATCN-Ensemble v14.0 (revision) -- rolling-origin, validation-selected, horizon-aware ILI forecasting pipeline
 
 WHY v13 (all changes are driven by the v12 results and by the reviewer comments)
   v12 showed (i) the single test window is essentially ONE epidemic (85% of squared error in 2025-26), so models that
@@ -44,6 +44,17 @@ CHANGES
  10. TUNED TREE FAMILIES (v13.2): "Random Forest (tuned)" and "Extra Trees (tuned)" are tuned on the validation period
      (grid: max_depth x min_samples_leaf x max_features, same budget for both). They are baselines in their own right
      and experts in new fusion configurations E16-E18. The ensemble is still chosen on validation only.
+
+CHANGES IN v14.0 (second revision; each can be switched off to reproduce the submitted v13.2 numbers)
+  a. BOUNDARY EMBARGO: validation targets that are not yet reported at the first test origin (the last
+     `reporting delay` weeks before the test season) are removed from validation.   --no-boundary-embargo
+  b. Graph baseline now shuffles mini-batches and scales its target like every other neural model.
+     --legacy-graph-training
+  c. Validation and test predictions of every model are saved per run (predictions.npz) so that conformal,
+     fusion and significance analyses need no retraining.
+  d. Extra delay stress rows with a nowcasting front end (nowcast.py).            --no-nowcast
+  e. New ablation variants of HATCN-AF: no dilation, single scale, no feature gate (see ablation_study.py).
+  f. --min-train-weeks / --min-test-weeks for short external benchmarks; --refit-full-train (optional).
 
 Scientific limits (keep in the paper)
   * synthetic = software check only. real_cdc = current revised Delphi V5 snapshot, NOT an as-of-vintage backtest.
@@ -104,7 +115,7 @@ except Exception:  # pragma: no cover
     TF_AVAILABLE = False
 
 SEED = 42
-VERSION = "13.2"
+VERSION = "14.0"
 ENV_COLUMNS = ["temperature", "humidity", "vaccination_coverage", "mobility_index", "school_in_session"]
 ABLATION_ONLY = {"HATCN-AF (no linear highway)", "HATCN-AF (no attention)"}
 ENSEMBLE_NAMES = ("HATCN-Ensemble", "HATCN-Ensemble (no GB)", "HATCN-Ensemble (single config)")
@@ -633,9 +644,13 @@ def rolling_fold_cuts(features: pd.DataFrame, test_starts: List[int], val_years:
 
 
 def make_temporal_samples(features, columns, seq_len, horizon, cuts: Cuts, global_delay=0, region_delays=None,
-                          verbose=True):
+                          verbose=True, boundary_embargo=True):
     train_cut, val_cut, test_end = cuts
     region_delays = region_delays or {}
+    # A validation target is usable at the FIRST test origin only if it has been reported by then. With a
+    # reporting delay of d weeks the last d weeks before val_cut are still unobserved at that origin.
+    embargo = max([int(global_delay)] + [int(v) for v in region_delays.values()]) if boundary_embargo else 0
+    val_label_cut = val_cut - pd.Timedelta(weeks=embargo)
     records = {k: [] for k in ["train", "validation", "test"]}
     for region, g in features.groupby("region", sort=True):
         g = g.sort_values("date").reset_index(drop=True)
@@ -656,7 +671,7 @@ def make_temporal_samples(features, columns, seq_len, horizon, cuts: Cuts, globa
             first, last = pd.Timestamp(td[0]), pd.Timestamp(td[-1])
             if last <= train_cut:
                 split = "train"
-            elif first > train_cut and last <= val_cut:
+            elif first > train_cut and last <= val_label_cut:
                 split = "validation"
             elif first > val_cut and (test_end is None or last <= test_end):
                 split = "test"
@@ -1178,7 +1193,7 @@ def build_hybrid_model(seq_len, n_features, horizon, variant):
         raise RuntimeError("TensorFlow unavailable.")
     variant = variant.lower()
     allowed = {"light", "standard", "heavy", "no_attention", "proposed", "af", "af_no_highway",
-               "af_no_attention", "lstm", "residual"}
+               "af_no_attention", "lstm", "residual", "af_no_dilation", "af_single_scale", "af_no_gate"}
     if variant not in allowed:
         raise ValueError(f"Unknown variant {variant!r}")
     inp = Input((seq_len, n_features), name="historical_features")
@@ -1193,16 +1208,25 @@ def build_hybrid_model(seq_len, n_features, horizon, variant):
         m.compile(Adam(8e-4, clipnorm=1.0), loss=tf.keras.losses.Huber(), metrics=["mae"])
         return m
 
-    if variant in {"proposed", "af", "af_no_highway", "af_no_attention", "residual"}:
+    if variant in {"proposed", "af", "af_no_highway", "af_no_attention", "residual", "af_no_dilation",
+                   "af_single_scale", "af_no_gate"}:
         use_attn = variant != "af_no_attention"
         # "residual" = HATCN-R: the linear skeleton is supplied by the fitted linear model, so no highway here
         use_highway = variant not in {"af_no_highway", "residual"}
-        gate = layers.Dense(n_features, activation="sigmoid", kernel_regularizer=regularizers.l2(1e-4),
-                            name="feature_gate")(inp)
-        gated = layers.Multiply(name="gated_input")([inp, gate])
+        if variant == "af_no_gate":
+            gated = inp
+        else:
+            gate = layers.Dense(n_features, activation="sigmoid", kernel_regularizer=regularizers.l2(1e-4),
+                                name="feature_gate")(inp)
+            gated = layers.Multiply(name="gated_input")([inp, gate])
         width, branches = 48, []
         # receptive fields of one causal dilated conv: 1 + (k-1)*d  ->  2, 5, 17 weeks
-        for b_idx, (k, d) in enumerate([(2, 1), (3, 2), (5, 4)]):
+        specs = [(2, 1), (3, 2), (5, 4)]
+        if variant == "af_no_dilation":          # same kernels, every dilation = 1 (receptive fields 2/3/5)
+            specs = [(2, 1), (3, 1), (5, 1)]
+        elif variant == "af_single_scale":       # one branch with the middle kernel/dilation
+            specs = [(3, 2)]
+        for b_idx, (k, d) in enumerate(specs):
             b = layers.Conv1D(width, k, padding="causal", dilation_rate=d, activation="gelu",
                               name=f"branch_{b_idx}_conv")(gated)
             b = layers.LayerNormalization(name=f"branch_{b_idx}_ln")(b)
@@ -1212,7 +1236,7 @@ def build_hybrid_model(seq_len, n_features, horizon, variant):
                 b = layers.Add(name=f"branch_{b_idx}_res")([b, a])
                 b = layers.LayerNormalization(name=f"branch_{b_idx}_ln2")(b)
             branches.append(b)
-        merged = layers.Concatenate(name="branch_concat")(branches)
+        merged = layers.Concatenate(name="branch_concat")(branches) if len(branches) > 1 else branches[0]
         merged = layers.Conv1D(96, 1, padding="same", activation="gelu", name="branch_fusion_conv")(merged)
         res = layers.Conv1D(96, 1, padding="same", name="residual_proj")(gated)
         x = layers.LayerNormalization(name="main_ln")(layers.Add(name="main_residual")([merged, res]))
@@ -1288,6 +1312,11 @@ def date_grouped_split_indices(origin_dates, train_fraction=0.85, embargo_weeks=
 
 
 class NeuralForecastModel:
+    # If True, after early stopping the network is re-trained on ALL training windows for the selected number of
+    # epochs. (Without it the most recent 15 % of the training period is never used to fit the weights, although
+    # Ridge and the tree models use it.)  Set by --refit-full-train.
+    refit_full_train = False
+
     def __init__(self, variant, anchor: Optional[LevelAnchor] = None, n_restarts: int = 1):
         self.variant = variant
         self.anchor = anchor or LevelAnchor(False)
@@ -1320,8 +1349,14 @@ class NeuralForecastModel:
             if use_es:
                 cbs = [EarlyStopping(monitor="val_loss", patience=15, restore_best_weights=True, verbose=0),
                        ReduceLROnPlateau(monitor="val_loss", factor=.5, patience=7, min_lr=1e-5, verbose=0)]
-                m.fit(X_train[tr], yt, validation_data=(X_train[ev], yv), epochs=epochs, batch_size=batch_size,
-                      shuffle=True, callbacks=cbs, verbose=0)
+                hist = m.fit(X_train[tr], yt, validation_data=(X_train[ev], yv), epochs=epochs,
+                             batch_size=batch_size, shuffle=True, callbacks=cbs, verbose=0)
+                if self.refit_full_train:
+                    best_epochs = int(np.argmin(hist.history["val_loss"])) + 1
+                    y_all = self.y_scaler.transform(y_res.reshape(-1, 1)).reshape(y_res.shape)
+                    set_seed(seed + 1000 * r)
+                    m = build_hybrid_model(X_train.shape[1], X_train.shape[2], y_train.shape[1], self.variant)
+                    m.fit(X_train, y_all, epochs=best_epochs, batch_size=batch_size, shuffle=True, verbose=0)
             else:
                 m.fit(X_train[tr], yt, epochs=epochs, batch_size=batch_size, shuffle=True, verbose=0)
             self.models.append(m)
@@ -1530,12 +1565,15 @@ def train_graph_temporal_baseline(train, val, test, feature_cols, args, seed, ou
     model = build_dual_topology_graph_tcn(Xtr.shape[1], Xtr.shape[2], Xtr.shape[3], ytr.shape[1], A_geo, A_func)
     cbs = [EarlyStopping(monitor="val_loss", patience=12, restore_best_weights=True, verbose=0),
            ReduceLROnPlateau(monitor="val_loss", factor=.5, patience=6, min_lr=1e-5, verbose=0)]
+    legacy = bool(getattr(args, "legacy_graph_training", False))
+    dtr, dva = ytr - atr, yv - av
+    scale = 1.0 if legacy else max(float(np.subtract(*np.percentile(dtr, [75, 25]))), 1e-6)   # train-only
     t0 = time.perf_counter()
-    model.fit(Xtr, ytr - atr, validation_data=(Xv, yv - av), epochs=args.epochs, batch_size=args.batch_size,
-              shuffle=False, verbose=0, callbacks=cbs)
+    model.fit(Xtr, dtr / scale, validation_data=(Xv, dva / scale), epochs=args.epochs, batch_size=args.batch_size,
+              shuffle=not legacy, verbose=0, callbacks=cbs)
     fit_seconds = time.perf_counter() - t0
-    pred_val = panel_predictions_to_rows(model.predict(Xv, verbose=0) + av, dv, val, region_order)
-    pred_test = panel_predictions_to_rows(model.predict(Xte, verbose=0) + ate, dte, test, region_order)
+    pred_val = panel_predictions_to_rows(model.predict(Xv, verbose=0) * scale + av, dv, val, region_order)
+    pred_test = panel_predictions_to_rows(model.predict(Xte, verbose=0) * scale + ate, dte, test, region_order)
     meta = {"model_name": "DualTopology-STGCN (adapted)",
             "implementation_note": "adaptation inspired by recent multi-region ILI GNN work; not an exact reproduction",
             "regions": region_order, "geographic_topology": geo_description,
@@ -1908,6 +1946,16 @@ def run_input_robustness(ctx, members: Dict[str, Any], fused: Dict[str, Composed
                              "inputs re-windowed to end d weeks earlier (operational delay, no imputation)", X2, ri))
             except Exception as e:
                 notes.append(f"delay {d}: {e}")
+        if ctx.get("nowcast", True):
+            try:
+                from nowcast import nowcast_scaled_windows
+                for d in [1, 2, 3]:
+                    X2, ri = nowcast_scaled_windows(sys.modules[__name__], ctx, d)
+                    scen.append((f"extra_reporting_delay_{d}_weeks+nowcast",
+                                 "same delay; the unreported weeks are nowcast (ridge fitted on training data only)",
+                                 X2, ri))
+            except Exception as e:
+                notes.append(f"nowcast: {type(e).__name__}: {e}")
     else:
         notes.append("vintage mode: observation-level missingness/delay tests skipped (use the archive's real lags)")
     level_idx = [i for i, c in enumerate(keep) if c.startswith(("ili_current", "ili_lag_", "rolling_mean_"))]
@@ -1992,6 +2040,22 @@ def save_predictions(path: Path, predictions, test: SampleSet):
                              pd.Timestamp(test.target_dates[i, h]), h + 1, test.y[i, h], p[i, h]))
     pd.DataFrame(rows, columns=["model", "region", "forecast_origin", "target_date", "horizon", "actual",
                                 "prediction"]).to_csv(path / "test_predictions_long.csv", index=False)
+
+
+def save_prediction_arrays(path: Path, all_pred, val: "SampleSet", test: "SampleSet") -> None:
+    """Validation and test predictions of every model (ensembles: out-of-fold on validation, NaN where undefined)."""
+    names = [n for n, v in all_pred.items() if v.get("validation") is not None and v.get("test") is not None]
+    arrays = {"model_names": np.array(names)}
+    for i, n in enumerate(names):
+        arrays[f"val_{i}"] = np.asarray(all_pred[n]["validation"], np.float32)
+        arrays[f"test_{i}"] = np.asarray(all_pred[n]["test"], np.float32)
+    for tag, s in (("val", val), ("test", test)):
+        arrays[f"{tag}_y"] = s.y
+        arrays[f"{tag}_origin"] = s.origin_dates
+        arrays[f"{tag}_target"] = s.target_dates
+        arrays[f"{tag}_region"] = s.regions.astype(str)
+        arrays[f"{tag}_week"] = s.target_weeks
+    np.savez_compressed(path, **arrays)
 
 
 def save_data_quality_audit(df: pd.DataFrame, output_dir: Path) -> None:
@@ -2724,6 +2788,7 @@ def run_one_seed(args, seed, df, features, all_columns, raw_splits, cuts: Cuts, 
 
     if args.save_predictions == "all" or (args.save_predictions == "first" and first_seed):
         save_predictions(tables, test_preds, test)
+    save_prediction_arrays(tables / "predictions.npz", all_pred, val, test)
     fused_members = {e: test_preds[e] for cf in variants.values() for e in cf.members if e in test_preds}
     save_inference_profile(tables, test, te, c_bundles, neural_models, persistence, clim, variants, fused_members)
 
@@ -2745,7 +2810,7 @@ def run_one_seed(args, seed, df, features, all_columns, raw_splits, cuts: Cuts, 
         ctx = {"df": df, "features": features, "all_columns": all_columns, "ix_final": ix_final, "prep": prep,
                "cuts": cuts, "base_delay": 0 if features is None else args.reporting_delay_weeks,
                "region_delays": read_region_delays(args.region_delay_csv), "seq_len": args.seq_len,
-               "horizon": args.horizon, "test": test, "keep": keep_f}
+               "horizon": args.horizon, "test": test, "keep": keep_f, "nowcast": not args.no_nowcast}
         report_members = [m for m in ["Ridge", "ElasticNet", RIDGE_LAGS, "Random Forest", "Gradient Boosting", "LSTM",
                                       "HATCN-AF", "HATCN-R"] if m in members]
         try:
@@ -3147,6 +3212,14 @@ def build_parser():
                    help="do not tune RF / Extra Trees (v13.1 behaviour)")
     p.add_argument("--tree-tune-trees", type=int, default=100,
                    help="trees per candidate during tuning (the final model uses --rf-trees)")
+    p.add_argument("--no-boundary-embargo", action="store_true",
+                   help="v13.2 behaviour: keep validation targets not yet reported at the first test origin")
+    p.add_argument("--legacy-graph-training", action="store_true", help="v13.2 graph-baseline training protocol")
+    p.add_argument("--no-nowcast", action="store_true", help="skip the nowcasting rows of the delay stress test")
+    p.add_argument("--min-train-weeks", type=int, default=156)
+    p.add_argument("--min-test-weeks", type=int, default=20)
+    p.add_argument("--refit-full-train", action="store_true",
+                   help="after early stopping, re-train neural models on the full training period")
     p.add_argument("--fast", action="store_true",
                    help="screening preset: no architecture ablation / graph baseline / stress tests, "
                         "60 epochs, 100 RF trees, 500 bootstrap draws, first 3 seeds")
@@ -3161,6 +3234,8 @@ def _validate_args(parser, args):
     if not args.lam_grid or any((l < 0) or (l >= 1) for l in args.lam_grid):
         parser.error("--fusion-shrink-grid values must lie in [0, 1)")
     args.tree_tuning = not args.no_tree_tuning
+    args.boundary_embargo = not args.no_boundary_embargo
+    NeuralForecastModel.refit_full_train = bool(args.refit_full_train)
     if args.tree_tune_trees < 10:
         parser.error("--tree-tune-trees must be >= 10")
     if args.fast:
@@ -3225,6 +3300,8 @@ def main():
         out.mkdir(parents=True, exist_ok=True)
         (out / "plots").mkdir(exist_ok=True)
         features, all_columns = None, None
+        with open(out / "command.json", "w") as fh:
+            json.dump({"argv": sys.argv, "version": VERSION}, fh, indent=2)
         if args.data_mode in {"vintage_csv", "cdc_archive"}:
             if args.data_mode == "vintage_csv":
                 if not args.csv_path:
@@ -3250,16 +3327,18 @@ def main():
             if args.eval_mode == "single":
                 cuts = fraction_cuts(features, args.train_fraction, args.validation_fraction, args.seq_len, args.horizon)
                 sp, _, _ = make_temporal_samples(features, all_columns, args.seq_len, args.horizon, cuts,
-                                                 args.reporting_delay_weeks, region_delays)
+                                                 args.reporting_delay_weeks, region_delays,
+                                                 boundary_embargo=args.boundary_embargo)
                 plan.append({"label": "single", "cuts": cuts, "splits": sp})
             else:
                 folds = rolling_fold_cuts(features, args.rolling_starts, args.rolling_val_years, args.seq_len,
-                                          args.horizon)
+                                          args.horizon, args.min_train_weeks, args.min_test_weeks)
                 print(f"Rolling-origin folds: {[f['label'] for f in folds]}")
                 for f in folds:
                     print(f"\n--- building samples for fold {f['label']} ---")
                     sp, _, _ = make_temporal_samples(features, all_columns, args.seq_len, args.horizon, f["cuts"],
-                                                     args.reporting_delay_weeks, region_delays)
+                                                     args.reporting_delay_weeks, region_delays,
+                                                     boundary_embargo=args.boundary_embargo)
                     plan.append({"label": f["label"], "cuts": f["cuts"], "splits": sp})
         if not args.no_plots:
             safe_plot(plot_data_overview, df, plan[-1]["cuts"], out / "plots" / "fig_data_overview_split.png")

@@ -1,0 +1,99 @@
+{
+  "selection_rule": "blocked-CV RMSE on the validation period; parsimony tolerance 0.01; test never used",
+  "mode": "per_horizon",
+  "variants": {
+    "HATCN-Ensemble": {
+      "choice_by_horizon": [
+        "E18_RT_R_Ridge|lam=0.75",
+        "E18_RT_R_Ridge|lam=0.75",
+        "E18_RT_R_Ridge|lam=0.75",
+        "E16_RT_ET_R|lam=0.75"
+      ],
+      "experts_by_horizon": [
+        [
+          "Random Forest (tuned)",
+          "HATCN-R",
+          "Ridge"
+        ],
+        [
+          "Random Forest (tuned)",
+          "HATCN-R",
+          "Ridge"
+        ],
+        [
+          "Random Forest (tuned)",
+          "HATCN-R",
+          "Ridge"
+        ],
+        [
+          "HATCN-R",
+          "Random Forest (tuned)",
+          "Extra Trees (tuned)"
+        ]
+      ],
+      "includes_gradient_boosting": false
+    },
+    "HATCN-Ensemble (no GB)": {
+      "choice_by_horizon": [
+        "E18_RT_R_Ridge|lam=0.75",
+        "E18_RT_R_Ridge|lam=0.75",
+        "E18_RT_R_Ridge|lam=0.75",
+        "E16_RT_ET_R|lam=0.75"
+      ],
+      "experts_by_horizon": [
+        [
+          "Random Forest (tuned)",
+          "HATCN-R",
+          "Ridge"
+        ],
+        [
+          "Random Forest (tuned)",
+          "HATCN-R",
+          "Ridge"
+        ],
+        [
+          "Random Forest (tuned)",
+          "HATCN-R",
+          "Ridge"
+        ],
+        [
+          "HATCN-R",
+          "Random Forest (tuned)",
+          "Extra Trees (tuned)"
+        ]
+      ],
+      "includes_gradient_boosting": false
+    },
+    "HATCN-Ensemble (single config)": {
+      "choice_by_horizon": [
+        "E18_RT_R_Ridge|lam=0.75",
+        "E18_RT_R_Ridge|lam=0.75",
+        "E18_RT_R_Ridge|lam=0.75",
+        "E18_RT_R_Ridge|lam=0.75"
+      ],
+      "experts_by_horizon": [
+        [
+          "Random Forest (tuned)",
+          "HATCN-R",
+          "Ridge"
+        ],
+        [
+          "Random Forest (tuned)",
+          "HATCN-R",
+          "Ridge"
+        ],
+        [
+          "Random Forest (tuned)",
+          "HATCN-R",
+          "Ridge"
+        ],
+        [
+          "Random Forest (tuned)",
+          "HATCN-R",
+          "Ridge"
+        ]
+      ],
+      "includes_gradient_boosting": false
+    }
+  }
+}

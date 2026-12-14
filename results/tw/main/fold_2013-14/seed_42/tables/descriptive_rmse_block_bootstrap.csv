@@ -1,0 +1,16 @@
+model,rmse_boot_mean,rmse_ci_lower,rmse_ci_upper,note
+Ridge,0.16078592433010816,0.13769518268924832,0.1801495798876979,descriptive single-model interval; do NOT use to compare models
+ElasticNet,0.1310672465494634,0.10027506499056967,0.16294847002826138,descriptive single-model interval; do NOT use to compare models
+Random Forest,0.12528934233751365,0.09052636811077204,0.15784723954305294,descriptive single-model interval; do NOT use to compare models
+Gradient Boosting,0.1161634783826581,0.08644736268138324,0.1478315434094159,descriptive single-model interval; do NOT use to compare models
+Ridge (lags only),0.15991790168340297,0.08651606208665323,0.23407260775566088,descriptive single-model interval; do NOT use to compare models
+Random Forest (tuned),0.12290680677648189,0.0902087251052859,0.15448921654581402,descriptive single-model interval; do NOT use to compare models
+Extra Trees (tuned),0.11952920972606014,0.08820917429227809,0.15233305791941362,descriptive single-model interval; do NOT use to compare models
+FluSight-style persistence (proxy),0.20963064402174364,0.13683019846206476,0.27948706289049885,descriptive single-model interval; do NOT use to compare models
+Seasonal climatology,0.17020980141382666,0.11045079925457667,0.22325690000691195,descriptive single-model interval; do NOT use to compare models
+HATCN-AF,0.13523281999928694,0.08958415594838595,0.18218823111535046,descriptive single-model interval; do NOT use to compare models
+LSTM,0.13885327886444307,0.09056564500561087,0.18070583441574423,descriptive single-model interval; do NOT use to compare models
+HATCN-R,0.30347555559335754,0.22528269562356404,0.3702690983715731,descriptive single-model interval; do NOT use to compare models
+HATCN-Ensemble,0.13525498415677958,0.08892190195821027,0.1760515898652804,descriptive single-model interval; do NOT use to compare models
+HATCN-Ensemble (no GB),0.1373973226207778,0.08993202503788869,0.17844686539902066,descriptive single-model interval; do NOT use to compare models
+HATCN-Ensemble (single config),0.13742951460238756,0.08990841038319997,0.1785024325838493,descriptive single-model interval; do NOT use to compare models

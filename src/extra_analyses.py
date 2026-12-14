@@ -86,12 +86,15 @@ def build_plan(args):
     if args.eval_mode == "single":
         cuts = H.fraction_cuts(features, args.train_fraction, args.validation_fraction, args.seq_len, args.horizon)
         sp, _, _ = H.make_temporal_samples(features, all_columns, args.seq_len, args.horizon, cuts,
-                                           args.reporting_delay_weeks, region_delays, verbose=False)
+                                           args.reporting_delay_weeks, region_delays, verbose=False,
+                                           boundary_embargo=args.boundary_embargo)
         plan.append({"label": "single", "cuts": cuts, "splits": sp})
     else:
-        for f in H.rolling_fold_cuts(features, args.rolling_starts, args.rolling_val_years, args.seq_len, args.horizon):
+        for f in H.rolling_fold_cuts(features, args.rolling_starts, args.rolling_val_years, args.seq_len, args.horizon,
+                                     args.min_train_weeks, args.min_test_weeks):
             sp, _, _ = H.make_temporal_samples(features, all_columns, args.seq_len, args.horizon, f["cuts"],
-                                               args.reporting_delay_weeks, region_delays, verbose=False)
+                                               args.reporting_delay_weeks, region_delays, verbose=False,
+                                               boundary_embargo=args.boundary_embargo)
             plan.append({"label": f["label"], "cuts": f["cuts"], "splits": sp})
     return df, features, all_columns, plan
 
@@ -644,7 +647,7 @@ def run_conformal(args, out: Path):
         meta = {"fold": fold, "seed": seed}
         scale = p + floor
         rows += interval_table(y, np.clip(p - q0[None] * scale, 0, None), p + q0[None] * scale,
-                               "static split conformal (has9)", meta)
+                               "static split conformal", meta)
         for w in args.conformal_windows:
             lo, hi = online_intervals(y, p, od, td, q0, args.reporting_delay_weeks, w, args.aci_gamma,
                                       floor=floor, adaptive=False)

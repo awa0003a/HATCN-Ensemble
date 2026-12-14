@@ -1,0 +1,21 @@
+{
+  "model_name": "DualTopology-STGCN (adapted)",
+  "implementation_note": "adaptation inspired by recent multi-region ILI GNN work; not an exact reproduction",
+  "regions": [
+    "hhs1",
+    "hhs10",
+    "hhs2",
+    "hhs3",
+    "hhs4",
+    "hhs5",
+    "hhs6",
+    "hhs7",
+    "hhs8",
+    "hhs9"
+  ],
+  "geographic_topology": "kNN_of_HHS_regional_office_coordinates_proxy",
+  "functional_topology": "absolute Pearson correlation of training-only ili_current; symmetric top-3 graph",
+  "target_mode": "delta",
+  "trainable_parameters": 31044,
+  "fit_seconds": 28.306210399998236
+}

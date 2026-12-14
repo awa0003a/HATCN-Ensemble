@@ -1,0 +1,22 @@
+{
+ "source": "Delphi fluview (lag 0..5 + current issue)",
+ "strategies_tried": [
+  {
+   "name": "fluview issues/lag",
+   "records": 56040,
+   "requests": 35
+  }
+ ],
+ "coverage": {
+  "records": "56040",
+  "regions": "10",
+  "reference_weeks": "883",
+  "weeks_with_recorded_first_release": "803",
+  "first_such_week": "2010-01-04 00:00:00",
+  "last_such_week": "2026-11-30 00:00:00",
+  "median_first_release_days": "11.0",
+  "median_versions_per_week": "7.0"
+ },
+ "result": "RUN",
+ "train_cut": "2022-03-21"
+}

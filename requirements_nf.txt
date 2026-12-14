@@ -1,0 +1,8 @@
+# Separate environment for the library reference models (PatchTST, Informer, TimesNet via NeuralForecast).
+# hatcn_fix_v15.py creates this environment automatically in ./_nf_env; this file is only for manual installation.
+# NeuralForecast needs a newer pandas than the TensorFlow environment, so the two are kept apart.
+# For an NVIDIA GPU install the CUDA build of torch first (see pytorch.org), then the lines below.
+torch
+neuralforecast
+pandas
+numpy

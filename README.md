@@ -1,70 +1,63 @@
 # HATCN-Ensemble
 
-Code for the manuscript **"HATCN-Ensemble: A Hybrid Attention-Based Temporal Convolutional Network with Adaptive Ensemble Fusion for Multi-Regional Influenza-Like Illness Forecasting"** (submitted to *Scientific Reports*).
+Code, data snapshots and result tables for
 
-The pipeline forecasts weekly influenza-like illness (ILI) for the ten US HHS regions at horizons of 1–4 weeks. It uses causal features, rolling-origin evaluation, three HATCN experts, linear and tree-based experts, per-horizon stacking toward a linear anchor, and conformal prediction intervals with online recalibration.
+> Ehsan, H., Awan, M. Z., Jhangeer, A., Riha, L., Kubicek, J. **HATCN-Ensemble: A Hybrid Attention-Based Temporal
+> Convolutional Network with Adaptive Ensemble Fusion for Multi-Regional Influenza-Like Illness Forecasting.**
+> *Scientific Reports* (in press).
 
-## Repository layout
+Release **v2.0.0**. The earlier release v1.0.0 stays available under *Releases*.
+
+## What is here
 
 | Path | Content |
 |---|---|
-| `src/hatcn_ensemble.py` | Main pipeline: data loading, causal features, rolling-origin folds, HATCN-Standard / -AF / -R experts, baselines, ensemble fusion, conformal intervals, stress tests, statistics (paired block bootstrap, Diebold–Mariano with Holm) |
-| `src/extra_analyses.py` | Clustering sensitivity, ARIMA and GRU baselines, online conformal recalibration. It imports `hatcn_ensemble.py` |
-| `src/synthetic_audit.py` | Generates the synthetic panel and runs the leakage audit (numpy, pandas, scikit-learn only) |
-| `scripts/run_all.sh` | Runs all analyses (`real`, `synthetic` or `all`) |
+| `hatcn_fix_v15.py` | single, resumable script that runs every experiment of the paper (52 stages) |
+| `src/` | the same modules in readable form (model, rolling-origin protocol, fusion, conformal methods, nowcast, audit, ablation, tables) |
+| `data/` | weekly ILI snapshots of the four real benchmarks, see `DATA_SOURCES.md` |
+| `results/` | all result tables of the reported run (`us/`, `ecdc/`, `tw/`, `ko/`, `supplement/`), plus `settings.json`, `environment.txt`, `run_summary.txt` |
+| `docs/HOW_TO_RUN.md` | commands, run time, environments |
+| `requirements.txt`, `requirements_nf.txt` | main environment; separate environment for the library reference models |
 
+## Method in one paragraph
 
-## Installation
+HATCN-Ensemble combines a hybrid attention-based temporal convolutional network with tree ensembles and a recurrent
+expert. The experts are fused per forecast horizon with simplex-constrained stacking weights and a shrinkage factor
+lambda toward the best validated expert, chosen on the validation block only. Forecasts are evaluated with a rolling
+origin (input window 16 weeks, horizons 1 to 4, one week reporting delay, delta targets), paired moving-block bootstrap,
+Diebold-Mariano tests with the Harvey correction and Holm adjustment, and three seeds.
 
-```bash
-python -m venv .venv && source .venv/bin/activate
-pip install -r requirements.txt
-```
+## Benchmarks
 
-Python 3.10 or newer (tested with 3.13, TensorFlow 2.21) is required. The neural models use TensorFlow/Keras; a GPU is optional but speeds up training.
+CDC ILINet (10 HHS regions, 5 test seasons), ECDC ERVISS (10 countries, 2 seasons), Taiwan NIDSS (6 regions, 5 seasons)
+and Korea KCDC (one national series, 12 seasons): 24 test seasons in total. Sources and citations: `DATA_SOURCES.md`.
 
-## Data
+## Quick start
 
-* **Real data (CDC ILINet).** Weighted ILI (`signal=wili`, `source=fluview_ilinet`) for HHS regions 1–10 is downloaded from the Delphi Epidata API v5 (`https://delphi.cmu.edu/epidata/v5`). No data files are stored in this repository. The first run saves the download to the file given by `--cache-csv`; later runs reuse it. An API key is optional (`DELPHI_EPIDATA_TOKEN`). The data are the current revised snapshot (not as-of vintages), so values can differ slightly if ILINet has been revised since the manuscript runs.
-* **Synthetic data.** `src/synthetic_audit.py` generates the 10-region, 522-week synthetic panel (benchmark and leakage audit only). Seeds are fixed.
+    pip install -r requirements.txt
+    python hatcn_fix_v15.py --check
+    python hatcn_fix_v15.py --quick        # about 1 h, numbers are not meaningful
+    python hatcn_fix_v15.py                # full run, 17.6 h on a laptop; resumable
 
-## Usage
+Details: `docs/HOW_TO_RUN.md`. Python 3.12 was used (TensorFlow 2.19, pandas 2.2.3, numpy 2.1.3; full list in
+`results/environment.txt`).
 
-```bash
-# everything (fast settings: 3 seeds, 60 epochs, 100 trees, 500 bootstrap draws)
-bash scripts/run_all.sh all
+## Reproducing the tables
 
-# only the real-data or only the synthetic analyses
-bash scripts/run_all.sh real
-bash scripts/run_all.sh synthetic
+The result tables in `results/` come from one run with code version 14.0, seeds 42, 43, 44, 60 epochs, 100 trees and
+1,000 bootstrap draws (`results/settings.json`). Re-running with the same settings regenerates them up to the
+non-determinism of the deep-learning libraries across hardware.
 
-# settings for the final tables
-SEEDS=42,43,44 EPOCHS=120 TREES=200 BOOT=1000 bash scripts/run_all.sh real
-```
+## Notes
 
-Single commands:
+* The graph model is an adaptation of GATE-GNN to regression (the original solves node classification).
+* PatchTST, Informer and TimesNet are the NeuralForecast library implementations, tuned per fold on the validation period.
+* The Delphi API can change; Taiwan and Korea are paused sources, so their historical weeks are stable.
 
-```bash
-python src/hatcn_ensemble.py --data-mode real_cdc --cache-csv cdc_snapshot.csv --drop-last-weeks 2 \
-       --seeds 42,43,44 --output-dir flu_output_full
-python src/extra_analyses.py --tasks cluster,baselines,conformal --data-mode real_cdc \
-       --cache-csv cdc_snapshot.csv --drop-last-weeks 2 --existing-dir flu_output_full \
-       --output-dir flu_output_pending
-python src/hatcn_ensemble.py --help      # all options
-```
+## Citation
 
-Defaults of the main script follow the manuscript: window length `L=16`, horizon `H=4`, reporting delay 1 week, rolling test seasons 2019–20, 2022–23, 2023–24, 2024–25 and 2025–26, validation-based feature-set selection (nested sets 9/24/30/40 on the CDC data). `scripts/run_all.sh` uses seeds 42–44 and drops the last 2 provisional weeks (`--drop-last-weeks 2`); the script default is seeds 42–46 and no dropped weeks.
+See `CITATION.cff` (GitHub shows a "Cite this repository" button). A Zenodo DOI is created for each release.
 
-## Outputs
+## License
 
-Each run writes to its `--output-dir`: `multi_seed_metrics.csv`, `multi_seed_summary.csv`, an `aggregate/` folder with the summary tables, one `seed_<n>/` folder per seed and `plots/` (unless `--no-plots`).
-
-## Reproducibility notes
-
-* Seeds are set per run. Neural-network results can still differ slightly across TensorFlow versions and hardware.
-* Scaling, feature screening, clustering, PCA, model selection and conformal calibration use training or validation data only.
-* The full real-data run is compute-intensive. The manuscript runs were done on an HPC cluster.
-
-## Citation and licence
-
-See `CITATION.cff`. The code is released under the MIT licence (`LICENSE`).
+MIT, see `LICENSE`.

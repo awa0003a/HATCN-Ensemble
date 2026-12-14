@@ -1,0 +1,98 @@
+{
+  "selection_rule": "blocked-CV RMSE on the validation period; parsimony tolerance 0.01; test never used",
+  "mode": "per_horizon",
+  "variants": {
+    "HATCN-Ensemble": {
+      "choice_by_horizon": [
+        "E12_R_RF_GB|lam=0.25",
+        "E2_AF_LSTM_RF|lam=0.75",
+        "E12_R_RF_GB|lam=0",
+        "E2_AF_LSTM_RF|lam=0.75"
+      ],
+      "experts_by_horizon": [
+        [
+          "HATCN-R",
+          "Random Forest",
+          "Gradient Boosting"
+        ],
+        [
+          "HATCN-AF",
+          "LSTM",
+          "Random Forest"
+        ],
+        [
+          "HATCN-R",
+          "Random Forest",
+          "Gradient Boosting"
+        ],
+        [
+          "HATCN-AF",
+          "LSTM",
+          "Random Forest"
+        ]
+      ],
+      "includes_gradient_boosting": true
+    },
+    "HATCN-Ensemble (no GB)": {
+      "choice_by_horizon": [
+        "E18_RT_R_Ridge|lam=0",
+        "E2_AF_LSTM_RF|lam=0.75",
+        "E10_R_EN|lam=0",
+        "E2_AF_LSTM_RF|lam=0.75"
+      ],
+      "experts_by_horizon": [
+        [
+          "Random Forest (tuned)",
+          "HATCN-R",
+          "Ridge"
+        ],
+        [
+          "HATCN-AF",
+          "LSTM",
+          "Random Forest"
+        ],
+        [
+          "HATCN-R",
+          "ElasticNet"
+        ],
+        [
+          "HATCN-AF",
+          "LSTM",
+          "Random Forest"
+        ]
+      ],
+      "includes_gradient_boosting": false
+    },
+    "HATCN-Ensemble (single config)": {
+      "choice_by_horizon": [
+        "E12_R_RF_GB|lam=0",
+        "E12_R_RF_GB|lam=0",
+        "E12_R_RF_GB|lam=0",
+        "E12_R_RF_GB|lam=0"
+      ],
+      "experts_by_horizon": [
+        [
+          "HATCN-R",
+          "Random Forest",
+          "Gradient Boosting"
+        ],
+        [
+          "HATCN-R",
+          "Random Forest",
+          "Gradient Boosting"
+        ],
+        [
+          "HATCN-R",
+          "Random Forest",
+          "Gradient Boosting"
+        ],
+        [
+          "HATCN-R",
+          "Random Forest",
+          "Gradient Boosting"
+        ]
+      ],
+      "includes_gradient_boosting": true
+    }
+  }
+}

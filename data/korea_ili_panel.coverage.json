@@ -1,0 +1,10 @@
+{
+ "rows": 843,
+ "regions": 1,
+ "weeks": 843,
+ "first_week": "2004-09-06",
+ "last_week": "2020-10-26",
+ "min_region_share_of_weeks": 1.0,
+ "seasons_approx": 16.2,
+ "usable": true
+}

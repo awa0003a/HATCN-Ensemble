@@ -1,0 +1,67 @@
+table,benchmark,content,rows,file
+S01,US CDC ILINet (HHS regions),per seed,43,S01_us_per_seed.csv
+S02,US CDC ILINet (HHS regions),per fold,15,S02_us_per_fold.csv
+S03,US CDC ILINet (HHS regions),per fold sd over seeds,15,S03_us_per_fold_sd_over_seeds.csv
+S04,US CDC ILINet (HHS regions),per fold by seed long,215,S04_us_per_fold_by_seed_long.csv
+S05,US CDC ILINet (HHS regions),seed variability tests,14,S05_us_seed_variability_tests.csv
+S06,US CDC ILINet (HHS regions),per region,160,S06_us_per_region.csv
+S07,US CDC ILINet (HHS regions),per horizon,64,S07_us_per_horizon.csv
+S08,US CDC ILINet (HHS regions),pooled all models,15,S08_us_pooled_all_models.csv
+S09,US CDC ILINet (HHS regions),ensemble variants,4,S09_us_ensemble_variants.csv
+S10,US CDC ILINet (HHS regions),candidate sets,20,S10_us_candidate_sets.csv
+S11,US CDC ILINet (HHS regions),candidate sets by lambda,20,S11_us_candidate_sets_by_lambda.csv
+S12,US CDC ILINet (HHS regions),selection frequency,86,S12_us_selection_frequency.csv
+S13,US CDC ILINet (HHS regions),fusion lambda path,120,S13_us_fusion_lambda_path.csv
+S14,US CDC ILINet (HHS regions),conformal summary,10,S14_us_conformal_summary.csv
+S15,US CDC ILINet (HHS regions),ablation summary,7,S15_us_ablation_summary.csv
+S16,US CDC ILINet (HHS regions),reference vs ensemble,11,S16_us_reference_vs_ensemble.csv
+S17,US CDC ILINet (HHS regions),reference selected configuration,15,S17_us_reference_selected_configuration.csv
+S18,ECDC ERVISS (10 countries),per seed,39,S18_ecdc_per_seed.csv
+S19,ECDC ERVISS (10 countries),per fold,13,S19_ecdc_per_fold.csv
+S20,ECDC ERVISS (10 countries),per fold sd over seeds,13,S20_ecdc_per_fold_sd_over_seeds.csv
+S21,ECDC ERVISS (10 countries),per fold by seed long,78,S21_ecdc_per_fold_by_seed_long.csv
+S22,ECDC ERVISS (10 countries),seed variability tests,12,S22_ecdc_seed_variability_tests.csv
+S23,ECDC ERVISS (10 countries),per region,140,S23_ecdc_per_region.csv
+S24,ECDC ERVISS (10 countries),per horizon,56,S24_ecdc_per_horizon.csv
+S25,ECDC ERVISS (10 countries),pooled all models,13,S25_ecdc_pooled_all_models.csv
+S26,ECDC ERVISS (10 countries),ensemble variants,3,S26_ecdc_ensemble_variants.csv
+S27,ECDC ERVISS (10 countries),candidate sets,17,S27_ecdc_candidate_sets.csv
+S28,ECDC ERVISS (10 countries),candidate sets by lambda,17,S28_ecdc_candidate_sets_by_lambda.csv
+S29,ECDC ERVISS (10 countries),selection frequency,39,S29_ecdc_selection_frequency.csv
+S30,ECDC ERVISS (10 countries),fusion lambda path,48,S30_ecdc_fusion_lambda_path.csv
+S31,ECDC ERVISS (10 countries),conformal summary,10,S31_ecdc_conformal_summary.csv
+S32,ECDC ERVISS (10 countries),ablation summary,7,S32_ecdc_ablation_summary.csv
+S33,ECDC ERVISS (10 countries),reference vs ensemble,11,S33_ecdc_reference_vs_ensemble.csv
+S34,ECDC ERVISS (10 countries),reference selected configuration,6,S34_ecdc_reference_selected_configuration.csv
+S35,Taiwan NIDSS (6 regions),per seed,40,S35_tw_per_seed.csv
+S36,Taiwan NIDSS (6 regions),per fold,14,S36_tw_per_fold.csv
+S37,Taiwan NIDSS (6 regions),per fold sd over seeds,14,S37_tw_per_fold_sd_over_seeds.csv
+S38,Taiwan NIDSS (6 regions),per fold by seed long,200,S38_tw_per_fold_by_seed_long.csv
+S39,Taiwan NIDSS (6 regions),seed variability tests,13,S39_tw_seed_variability_tests.csv
+S40,Taiwan NIDSS (6 regions),per region,90,S40_tw_per_region.csv
+S41,Taiwan NIDSS (6 regions),per horizon,60,S41_tw_per_horizon.csv
+S42,Taiwan NIDSS (6 regions),pooled all models,14,S42_tw_pooled_all_models.csv
+S43,Taiwan NIDSS (6 regions),ensemble variants,4,S43_tw_ensemble_variants.csv
+S44,Taiwan NIDSS (6 regions),candidate sets,20,S44_tw_candidate_sets.csv
+S45,Taiwan NIDSS (6 regions),candidate sets by lambda,20,S45_tw_candidate_sets_by_lambda.csv
+S46,Taiwan NIDSS (6 regions),selection frequency,110,S46_tw_selection_frequency.csv
+S47,Taiwan NIDSS (6 regions),fusion lambda path,120,S47_tw_fusion_lambda_path.csv
+S48,Taiwan NIDSS (6 regions),conformal summary,10,S48_tw_conformal_summary.csv
+S49,Taiwan NIDSS (6 regions),ablation summary,7,S49_tw_ablation_summary.csv
+S50,Taiwan NIDSS (6 regions),reference vs ensemble,11,S50_tw_reference_vs_ensemble.csv
+S51,Taiwan NIDSS (6 regions),reference selected configuration,15,S51_tw_reference_selected_configuration.csv
+S52,Korea KCDC (national series),per seed,39,S52_ko_per_seed.csv
+S53,Korea KCDC (national series),per fold,13,S53_ko_per_fold.csv
+S54,Korea KCDC (national series),per fold sd over seeds,13,S54_ko_per_fold_sd_over_seeds.csv
+S55,Korea KCDC (national series),per fold by seed long,468,S55_ko_per_fold_by_seed_long.csv
+S56,Korea KCDC (national series),seed variability tests,12,S56_ko_seed_variability_tests.csv
+S57,Korea KCDC (national series),per region,15,S57_ko_per_region.csv
+S58,Korea KCDC (national series),per horizon,60,S58_ko_per_horizon.csv
+S59,Korea KCDC (national series),pooled all models,13,S59_ko_pooled_all_models.csv
+S60,Korea KCDC (national series),ensemble variants,3,S60_ko_ensemble_variants.csv
+S61,Korea KCDC (national series),candidate sets,20,S61_ko_candidate_sets.csv
+S62,Korea KCDC (national series),candidate sets by lambda,20,S62_ko_candidate_sets_by_lambda.csv
+S63,Korea KCDC (national series),selection frequency,156,S63_ko_selection_frequency.csv
+S64,Korea KCDC (national series),fusion lambda path,288,S64_ko_fusion_lambda_path.csv
+S65,Korea KCDC (national series),conformal summary,10,S65_ko_conformal_summary.csv
+S66,Korea KCDC (national series),ablation summary,7,S66_ko_ablation_summary.csv

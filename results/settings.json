@@ -1,0 +1,1 @@
+{"seeds": "42,43,44", "epochs": 60, "trees": 100, "bootstrap": 1000, "cache_csv": "cdc_snapshot.csv", "quick": false, "batch_size": null, "profile": "consistent"}

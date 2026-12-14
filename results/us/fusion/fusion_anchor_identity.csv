@@ -1,0 +1,8 @@
+anchor,run_horizons
+Extra Trees (tuned),17
+Random Forest,11
+Ridge,11
+HATCN-R,10
+Random Forest (tuned),8
+HATCN-AF,2
+(no shrinkage selected),1

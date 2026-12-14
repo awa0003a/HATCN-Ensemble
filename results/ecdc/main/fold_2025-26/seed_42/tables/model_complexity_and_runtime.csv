@@ -1,0 +1,15 @@
+model,complexity_count,complexity_count_type,fit_seconds,inference_ms_per_sample
+Ridge,644.0,linear_coefficients,0.002411900000879541,0.0009340816474405631
+ElasticNet,644.0,linear_coefficients,0.7761948000115808,0.001713673480814893
+Random Forest,15692.0,tree_nodes,1.6304645000054734,0.05034000000427002
+Gradient Boosting,2786.0,tree_nodes,7.867404799995711,0.00457346940660203
+Random Forest (tuned),6320.0,tree_nodes,8.301392900000792,0.051886530632238685
+Extra Trees (tuned),53712.0,tree_nodes,1.4702515000099083,0.05015142856531644
+HATCN-AF,94610.0,trainable_parameters,20.660367100004805,0.16215367347230109
+LSTM,33988.0,trainable_parameters,6.844271499998285,0.13273857143108866
+HATCN-R,94610.0,trainable_parameters_plus_linear_skeleton,16.04787040001247,0.16631857142783701
+FluSight-style persistence (proxy),,not_comparable_or_unavailable,,0.0013781632760026473
+Seasonal climatology,,not_comparable_or_unavailable,,0.0013922448970890623
+HATCN-Ensemble fusion layer,15.0,simplex_weights,38.05488970002625,0.00022285714702756734
+HATCN-Ensemble (no GB) fusion layer,15.0,simplex_weights,38.05488970002625,0.00016489793779328465
+HATCN-Ensemble (single config) fusion layer,16.0,simplex_weights,31.208206300027086,6.836733296133426e-05

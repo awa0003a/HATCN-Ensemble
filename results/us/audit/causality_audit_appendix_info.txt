@@ -1,0 +1,1 @@
+fold=2019-20, region=hhs1, origin=2020-02-10, last_published=2020-02-03

@@ -1,0 +1,109 @@
+{
+  "selection_rule": "blocked-CV RMSE on the validation period; parsimony tolerance 0.01; test never used",
+  "mode": "per_horizon",
+  "variants": {
+    "HATCN-Ensemble": {
+      "choice_by_horizon": [
+        "E1_AF_LSTM_Ridge|lam=0.25",
+        "E17_RT_ET_AF_EN|lam=0.75",
+        "E17_RT_ET_AF_EN|lam=0.75",
+        "E17_RT_ET_AF_EN|lam=0.75"
+      ],
+      "experts_by_horizon": [
+        [
+          "HATCN-AF",
+          "LSTM",
+          "Ridge"
+        ],
+        [
+          "Random Forest (tuned)",
+          "Extra Trees (tuned)",
+          "HATCN-AF",
+          "ElasticNet"
+        ],
+        [
+          "Random Forest (tuned)",
+          "Extra Trees (tuned)",
+          "HATCN-AF",
+          "ElasticNet"
+        ],
+        [
+          "Random Forest (tuned)",
+          "Extra Trees (tuned)",
+          "HATCN-AF",
+          "ElasticNet"
+        ]
+      ],
+      "includes_gradient_boosting": false
+    },
+    "HATCN-Ensemble (no GB)": {
+      "choice_by_horizon": [
+        "E1_AF_LSTM_Ridge|lam=0.25",
+        "E17_RT_ET_AF_EN|lam=0.75",
+        "E17_RT_ET_AF_EN|lam=0.75",
+        "E17_RT_ET_AF_EN|lam=0.75"
+      ],
+      "experts_by_horizon": [
+        [
+          "HATCN-AF",
+          "LSTM",
+          "Ridge"
+        ],
+        [
+          "Random Forest (tuned)",
+          "Extra Trees (tuned)",
+          "HATCN-AF",
+          "ElasticNet"
+        ],
+        [
+          "Random Forest (tuned)",
+          "Extra Trees (tuned)",
+          "HATCN-AF",
+          "ElasticNet"
+        ],
+        [
+          "Random Forest (tuned)",
+          "Extra Trees (tuned)",
+          "HATCN-AF",
+          "ElasticNet"
+        ]
+      ],
+      "includes_gradient_boosting": false
+    },
+    "HATCN-Ensemble (single config)": {
+      "choice_by_horizon": [
+        "E17_RT_ET_AF_EN|lam=0.75",
+        "E17_RT_ET_AF_EN|lam=0.75",
+        "E17_RT_ET_AF_EN|lam=0.75",
+        "E17_RT_ET_AF_EN|lam=0.75"
+      ],
+      "experts_by_horizon": [
+        [
+          "Random Forest (tuned)",
+          "Extra Trees (tuned)",
+          "HATCN-AF",
+          "ElasticNet"
+        ],
+        [
+          "Random Forest (tuned)",
+          "Extra Trees (tuned)",
+          "HATCN-AF",
+          "ElasticNet"
+        ],
+        [
+          "Random Forest (tuned)",
+          "Extra Trees (tuned)",
+          "HATCN-AF",
+          "ElasticNet"
+        ],
+        [
+          "Random Forest (tuned)",
+          "Extra Trees (tuned)",
+          "HATCN-AF",
+          "ElasticNet"
+        ]
+      ],
+      "includes_gradient_boosting": false
+    }
+  }
+}

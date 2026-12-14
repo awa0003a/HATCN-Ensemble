@@ -1,0 +1,95 @@
+{
+  "selection_rule": "blocked-CV RMSE on the validation period; parsimony tolerance 0.01; test never used",
+  "mode": "per_horizon",
+  "variants": {
+    "HATCN-Ensemble": {
+      "choice_by_horizon": [
+        "E10b_R_Ridge|lam=0.5",
+        "E10b_R_Ridge|lam=0.5",
+        "E2_AF_LSTM_RF|lam=0.75",
+        "E2_AF_LSTM_RF|lam=0.75"
+      ],
+      "experts_by_horizon": [
+        [
+          "HATCN-R",
+          "Ridge"
+        ],
+        [
+          "HATCN-R",
+          "Ridge"
+        ],
+        [
+          "HATCN-AF",
+          "LSTM",
+          "Random Forest"
+        ],
+        [
+          "HATCN-AF",
+          "LSTM",
+          "Random Forest"
+        ]
+      ],
+      "includes_gradient_boosting": false
+    },
+    "HATCN-Ensemble (no GB)": {
+      "choice_by_horizon": [
+        "E10b_R_Ridge|lam=0.5",
+        "E10b_R_Ridge|lam=0.5",
+        "E2_AF_LSTM_RF|lam=0.75",
+        "E2_AF_LSTM_RF|lam=0.75"
+      ],
+      "experts_by_horizon": [
+        [
+          "HATCN-R",
+          "Ridge"
+        ],
+        [
+          "HATCN-R",
+          "Ridge"
+        ],
+        [
+          "HATCN-AF",
+          "LSTM",
+          "Random Forest"
+        ],
+        [
+          "HATCN-AF",
+          "LSTM",
+          "Random Forest"
+        ]
+      ],
+      "includes_gradient_boosting": false
+    },
+    "HATCN-Ensemble (single config)": {
+      "choice_by_horizon": [
+        "E2_AF_LSTM_RF|lam=0.75",
+        "E2_AF_LSTM_RF|lam=0.75",
+        "E2_AF_LSTM_RF|lam=0.75",
+        "E2_AF_LSTM_RF|lam=0.75"
+      ],
+      "experts_by_horizon": [
+        [
+          "HATCN-AF",
+          "LSTM",
+          "Random Forest"
+        ],
+        [
+          "HATCN-AF",
+          "LSTM",
+          "Random Forest"
+        ],
+        [
+          "HATCN-AF",
+          "LSTM",
+          "Random Forest"
+        ],
+        [
+          "HATCN-AF",
+          "LSTM",
+          "Random Forest"
+        ]
+      ],
+      "includes_gradient_boosting": false
+    }
+  }
+}

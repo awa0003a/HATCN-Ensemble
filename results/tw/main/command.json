@@ -1,0 +1,32 @@
+{
+  "argv": [
+    "<local-path>",
+    "--data-mode",
+    "csv",
+    "--csv-path",
+    "<local-path>",
+    "--rolling-test-starts",
+    "2012,2013,2014,2015,2016",
+    "--rolling-val-years",
+    "1.0",
+    "--min-train-weeks",
+    "156",
+    "--skip-architecture-ablation",
+    "--skip-graph-baseline",
+    "--seeds",
+    "42,43,44",
+    "--epochs",
+    "60",
+    "--rf-trees",
+    "100",
+    "--bootstrap",
+    "1000",
+    "--cpu-jobs",
+    "6",
+    "--tree-tune-trees",
+    "50",
+    "--output-dir",
+    "<local-path>"
+  ],
+  "version": "14.0"
+}

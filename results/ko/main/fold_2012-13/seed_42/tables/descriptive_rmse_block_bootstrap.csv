@@ -1,0 +1,15 @@
+model,rmse_boot_mean,rmse_ci_lower,rmse_ci_upper,note
+Ridge,2.1285587245385584,1.641657014824084,2.569546852302596,descriptive single-model interval; do NOT use to compare models
+ElasticNet,2.1483801679824426,1.649845107289648,2.5980447223721734,descriptive single-model interval; do NOT use to compare models
+Random Forest,2.1428936372589273,0.9589551053631356,3.19026763470961,descriptive single-model interval; do NOT use to compare models
+Gradient Boosting,2.132407755106967,0.7558014888235537,3.2573788420620473,descriptive single-model interval; do NOT use to compare models
+Random Forest (tuned),1.9016805275322117,1.3225146625677873,2.454894914305173,descriptive single-model interval; do NOT use to compare models
+Extra Trees (tuned),1.737263585171627,1.1743793602523287,2.2227442798760846,descriptive single-model interval; do NOT use to compare models
+FluSight-style persistence (proxy),2.3716941740680224,1.2077469051142353,3.2562619731559006,descriptive single-model interval; do NOT use to compare models
+Seasonal climatology,3.682587031755521,1.7621135533803598,5.322960358367818,descriptive single-model interval; do NOT use to compare models
+HATCN-AF,3.6573294226648247,2.3557709380493184,4.826583263305369,descriptive single-model interval; do NOT use to compare models
+LSTM,3.25952148535293,2.2333057202484525,4.291251877516729,descriptive single-model interval; do NOT use to compare models
+HATCN-R,4.032824600242037,2.535174730583167,5.4086172019028975,descriptive single-model interval; do NOT use to compare models
+HATCN-Ensemble,2.1438672610877125,1.6456574361525118,2.5924467702096896,descriptive single-model interval; do NOT use to compare models
+HATCN-Ensemble (no GB),2.1438672610877125,1.6456574361525118,2.5924467702096896,descriptive single-model interval; do NOT use to compare models
+HATCN-Ensemble (single config),2.148380167982504,1.6498451072896185,2.598044722372305,descriptive single-model interval; do NOT use to compare models

@@ -1,13 +1,16 @@
 __pycache__/
 *.pyc
 .venv/
+venv*/
 .ipynb_checkpoints/
-# run outputs and data (regenerate with scripts/run_all.sh)
-flu_output*/
-syn_*/
-cdc_snapshot.csv
-log_*.txt
-*.png
+.DS_Store
+# created by hatcn_fix_v15.py when it is run
+_hatcn_fix_code/
+_nf_env/
+hatcn_rev_v15/
+hatcn_rev_v15_quick/
 *.keras
 *.h5
-.DS_Store
+# never commit credentials
+.env
+*.key

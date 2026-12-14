@@ -1,0 +1,2240 @@
+% requires \usepackage{longtable}
+\begin{longtable}{lllllllllll}
+\caption{US CDC ILINet (HHS regions): per seed}\label{tab:S01}\\
+\hline
+seed & model & rmse & mae & r2 & mape\_pct & wape\_pct & n\_folds & n\_windows & mean\_rank\_over\_folds & worst\_fold\_rmse \\\hline
+\endhead
+42 & DualTopology-STGCN (adapted) & 1.162 & 0.659 & 0.671 & 23.186 & 24.382 & 5 & 2460 & 10.200 & 1.351 \\
+42 & ElasticNet & 1.143 & 0.663 & 0.682 & 23.134 & 24.515 & 5 & 2460 & 10.000 & 1.318 \\
+42 & Extra Trees (tuned) & 1.137 & 0.626 & 0.685 & 21.345 & 23.149 & 5 & 2460 & 5.800 & 1.589 \\
+42 & FluSight-style persistence (proxy) & 1.445 & 0.888 & 0.492 & 32.607 & 32.827 & 5 & 2460 & 14.000 & 1.611 \\
+42 & Gradient Boosting & 1.129 & 0.635 & 0.690 & 21.515 & 23.467 & 5 & 2460 & 8.800 & 1.322 \\
+42 & HATCN-AF & 1.129 & 0.649 & 0.689 & 22.177 & 24.006 & 5 & 2460 & 8.400 & 1.316 \\
+42 & HATCN-Ensemble & 1.041 & 0.604 & 0.736 & 21.158 & 22.346 & 5 & 2460 & 3.400 & 1.241 \\
+42 & HATCN-Ensemble (no GB) & 1.041 & 0.605 & 0.736 & 21.188 & 22.380 & 5 & 2460 & 3.600 & 1.241 \\
+42 & HATCN-Ensemble (single config) & 1.051 & 0.614 & 0.731 & 21.434 & 22.714 & 5 & 2460 & 5.400 & 1.243 \\
+42 & HATCN-R & 1.115 & 0.652 & 0.697 & 23.449 & 24.104 & 5 & 2460 & 7.200 & 1.358 \\
+42 & LSTM & 1.220 & 0.681 & 0.638 & 21.602 & 25.176 & 5 & 2460 & 12.200 & 1.434 \\
+42 & Random Forest & 1.044 & 0.591 & 0.734 & 20.326 & 21.848 & 5 & 2460 & 3.200 & 1.242 \\
+42 & Random Forest (tuned) & 1.061 & 0.594 & 0.726 & 20.217 & 21.983 & 5 & 2460 & 4.200 & 1.297 \\
+42 & Ridge & 1.114 & 0.656 & 0.698 & 23.720 & 24.275 & 5 & 2460 & 7.600 & 1.255 \\
+42 & Seasonal climatology & 1.743 & 1.130 & 0.260 & 37.040 & 41.787 & 5 & 2460 & 14.800 & 2.079 \\
+43 & DualTopology-STGCN (adapted) & 1.199 & 0.666 & 0.650 & 23.220 & 24.615 & 5 & 2460 & 8.600 & 1.430 \\
+43 & ElasticNet & 1.143 & 0.663 & 0.682 & 23.134 & 24.515 & 5 & 2460 & 9.000 & 1.318 \\
+43 & Extra Trees (tuned) & 1.130 & 0.623 & 0.689 & 21.428 & 23.034 & 5 & 2460 & 5.000 & 1.570 \\
+43 & FluSight-style persistence (proxy) & 1.445 & 0.888 & 0.492 & 32.607 & 32.827 & 5 & 2460 & 12.800 & 1.611 \\
+43 & Gradient Boosting & 1.130 & 0.636 & 0.689 & 21.589 & 23.513 & 5 & 2460 & 8.000 & 1.323 \\
+43 & HATCN-AF & 1.139 & 0.666 & 0.684 & 23.463 & 24.640 & 5 & 2460 & 7.400 & 1.363 \\
+43 & HATCN-Ensemble & 1.073 & 0.632 & 0.720 & 22.117 & 23.357 & 5 & 2460 & 5.200 & 1.246 \\
+43 & HATCN-Ensemble (no GB) & 1.072 & 0.632 & 0.720 & 22.125 & 23.361 & 5 & 2460 & 4.800 & 1.246 \\
+43 & HATCN-R & 1.117 & 0.651 & 0.696 & 23.026 & 24.085 & 5 & 2460 & 7.000 & 1.312 \\
+43 & LSTM & 1.257 & 0.690 & 0.615 & 21.722 & 25.535 & 5 & 2460 & 9.600 & 1.541 \\
+43 & Random Forest & 1.049 & 0.591 & 0.732 & 20.326 & 21.866 & 5 & 2460 & 2.400 & 1.247 \\
+43 & Random Forest (tuned) & 1.058 & 0.594 & 0.727 & 20.294 & 21.954 & 5 & 2460 & 3.600 & 1.256 \\
+43 & Ridge & 1.114 & 0.656 & 0.698 & 23.720 & 24.275 & 5 & 2460 & 7.200 & 1.255 \\
+43 & Seasonal climatology & 1.743 & 1.130 & 0.260 & 37.040 & 41.787 & 5 & 2460 & 13.800 & 2.079 \\
+44 & DualTopology-STGCN (adapted) & 1.147 & 0.643 & 0.679 & 22.795 & 23.762 & 5 & 2460 & 9.600 & 1.330 \\
+44 & ElasticNet & 1.143 & 0.663 & 0.682 & 23.134 & 24.515 & 5 & 2460 & 9.600 & 1.318 \\
+44 & Extra Trees (tuned) & 1.136 & 0.625 & 0.686 & 21.443 & 23.117 & 5 & 2460 & 4.600 & 1.606 \\
+44 & FluSight-style persistence (proxy) & 1.445 & 0.888 & 0.492 & 32.607 & 32.827 & 5 & 2460 & 13.000 & 1.611 \\
+44 & Gradient Boosting & 1.125 & 0.633 & 0.692 & 21.490 & 23.401 & 5 & 2460 & 8.200 & 1.315 \\
+44 & HATCN-AF & 1.131 & 0.660 & 0.688 & 23.193 & 24.412 & 5 & 2460 & 7.200 & 1.430 \\
+44 & HATCN-Ensemble & 1.048 & 0.612 & 0.733 & 21.748 & 22.629 & 5 & 2460 & 3.000 & 1.246 \\
+44 & HATCN-Ensemble (no GB) & 1.047 & 0.612 & 0.733 & 21.743 & 22.622 & 5 & 2460 & 2.800 & 1.246 \\
+44 & HATCN-R & 1.139 & 0.674 & 0.684 & 23.785 & 24.933 & 5 & 2460 & 8.400 & 1.344 \\
+44 & LSTM & 1.188 & 0.665 & 0.657 & 21.301 & 24.606 & 5 & 2460 & 7.800 & 1.528 \\
+44 & Random Forest & 1.038 & 0.589 & 0.738 & 20.258 & 21.774 & 5 & 2460 & 3.600 & 1.227 \\
+44 & Random Forest (tuned) & 1.051 & 0.595 & 0.731 & 20.684 & 22.015 & 5 & 2460 & 5.000 & 1.235 \\
+44 & Ridge & 1.114 & 0.656 & 0.698 & 23.720 & 24.275 & 5 & 2460 & 7.600 & 1.255 \\
+44 & Seasonal climatology & 1.743 & 1.130 & 0.260 & 37.040 & 41.787 & 5 & 2460 & 13.800 & 2.079 \\
+\hline
+\end{longtable}
+
+\begin{longtable}{lllllll}
+\caption{US CDC ILINet (HHS regions): per fold}\label{tab:S02}\\
+\hline
+model & 2019-20 & 2022-23 & 2023-24 & 2024-25 & 2025-26 & mean\_over\_folds \\\hline
+\endhead
+Random Forest & 1.239 & 1.216 & 0.707 & 0.857 & 1.100 & 1.024 \\
+Random Forest (tuned) & 1.245 & 1.255 & 0.695 & 0.868 & 1.111 & 1.035 \\
+HATCN-Ensemble (no GB) & 1.238 & 1.217 & 0.741 & 0.875 & 1.110 & 1.036 \\
+HATCN-Ensemble (single config) & 1.243 & 1.159 & 0.781 & 0.874 & 1.125 & 1.036 \\
+HATCN-Ensemble & 1.238 & 1.217 & 0.742 & 0.876 & 1.111 & 1.037 \\
+Extra Trees (tuned) & 1.228 & 1.588 & 0.633 & 0.874 & 1.122 & 1.089 \\
+Ridge & 1.203 & 1.254 & 0.816 & 0.976 & 1.255 & 1.101 \\
+HATCN-R & 1.338 & 1.170 & 0.778 & 0.902 & 1.320 & 1.101 \\
+Gradient Boosting & 1.320 & 1.246 & 0.739 & 0.980 & 1.255 & 1.108 \\
+HATCN-AF & 1.370 & 1.233 & 0.746 & 0.985 & 1.227 & 1.112 \\
+ElasticNet & 1.262 & 1.318 & 0.816 & 1.021 & 1.228 & 1.129 \\
+DualTopology-STGCN (adapted) & 1.308 & 1.350 & 0.743 & 0.997 & 1.331 & 1.146 \\
+LSTM & 1.495 & 1.446 & 0.746 & 1.017 & 1.246 & 1.190 \\
+FluSight-style persistence (proxy) & 1.611 & 1.517 & 0.922 & 1.456 & 1.611 & 1.423 \\
+Seasonal climatology & 1.978 & 2.079 & 1.300 & 1.817 & 1.410 & 1.717 \\
+\hline
+\end{longtable}
+
+\begin{longtable}{llllll}
+\caption{US CDC ILINet (HHS regions): per fold sd over seeds}\label{tab:S03}\\
+\hline
+model & 2019-20 & 2022-23 & 2023-24 & 2024-25 & 2025-26 \\\hline
+\endhead
+DualTopology-STGCN (adapted) & 0.019 & 0.080 & 0.010 & 0.018 & 0.058 \\
+ElasticNet & 0.000 & 0.000 & 0.000 & 0.000 & 0.000 \\
+Extra Trees (tuned) & 0.005 & 0.018 & 0.006 & 0.006 & 0.012 \\
+FluSight-style persistence (proxy) & 0.000 & 0.000 & 0.000 & 0.000 & 0.000 \\
+Gradient Boosting & 0.005 & 0.005 & 0.001 & 0.003 & 0.003 \\
+HATCN-AF & 0.057 & 0.033 & 0.036 & 0.035 & 0.019 \\
+HATCN-Ensemble & 0.011 & 0.051 & 0.051 & 0.008 & 0.016 \\
+HATCN-Ensemble (no GB) & 0.011 & 0.051 & 0.050 & 0.006 & 0.017 \\
+HATCN-Ensemble (single config) &  &  &  &  &  \\
+HATCN-R & 0.024 & 0.045 & 0.074 & 0.043 & 0.023 \\
+LSTM & 0.053 & 0.083 & 0.048 & 0.081 & 0.058 \\
+Random Forest & 0.010 & 0.023 & 0.005 & 0.016 & 0.010 \\
+Random Forest (tuned) & 0.010 & 0.037 & 0.018 & 0.015 & 0.001 \\
+Ridge & 0.000 & 0.000 & 0.000 & 0.000 & 0.000 \\
+Seasonal climatology & 0.000 & 0.000 & 0.000 & 0.000 & 0.000 \\
+\hline
+\end{longtable}
+
+\begin{longtable}{llllll}
+\caption{US CDC ILINet (HHS regions): seed variability tests}\label{tab:S05}\\
+\hline
+model & n\_fold\_seed\_pairs & ensemble\_minus\_model\_rmse & welch\_t & welch\_p & shapiro\_p\_of\_differences \\\hline
+\endhead
+Seasonal climatology & 15 & -0.680 & -6.944 & 0.000 & 0.054 \\
+FluSight-style persistence (proxy) & 15 & -0.387 & -4.462 & 0.000 & 0.388 \\
+LSTM & 15 & -0.154 & -1.661 & 0.109 & 0.810 \\
+DualTopology-STGCN (adapted) & 15 & -0.109 & -1.306 & 0.203 & 0.976 \\
+ElasticNet & 15 & -0.093 & -1.278 & 0.212 & 0.133 \\
+HATCN-AF & 15 & -0.076 & -0.950 & 0.350 & 0.457 \\
+Gradient Boosting & 15 & -0.072 & -0.911 & 0.370 & 0.455 \\
+Ridge & 15 & -0.064 & -0.910 & 0.371 & 0.081 \\
+HATCN-R & 15 & -0.065 & -0.806 & 0.427 & 0.213 \\
+Extra Trees (tuned) & 15 & -0.052 & -0.518 & 0.609 & 0.001 \\
+Random Forest & 15 & 0.013 & 0.165 & 0.870 & 0.038 \\
+HATCN-Ensemble (single config) & 5 & -0.012 & -0.095 & 0.927 & 0.001 \\
+Random Forest (tuned) & 15 & 0.002 & 0.022 & 0.983 & 0.004 \\
+HATCN-Ensemble (no GB) & 15 & 0.000 & 0.005 & 0.996 & 0.000 \\
+\hline
+\end{longtable}
+
+\begin{longtable}{lllllll}
+\caption{US CDC ILINet (HHS regions): per region}\label{tab:S06}\\
+\hline
+region & model & n\_windows\_mean & rmse\_mean & rmse\_sd & mae\_mean & r2\_mean \\\hline
+\endhead
+hhs1 & DualTopology-STGCN (adapted) & 49.200 & 1.230 & 0.472 & 0.678 & 0.544 \\
+hhs1 & ElasticNet & 49.200 & 1.179 & 0.333 & 0.661 & 0.589 \\
+hhs1 & Extra Trees (tuned) & 49.200 & 1.130 & 0.403 & 0.603 & 0.614 \\
+hhs1 & FluSight-style persistence (proxy) & 49.200 & 1.509 & 0.479 & 0.903 & 0.357 \\
+hhs1 & Gradient Boosting & 49.200 & 1.151 & 0.358 & 0.628 & 0.618 \\
+hhs1 & HATCN-AF & 49.200 & 1.182 & 0.376 & 0.676 & 0.595 \\
+hhs1 & HATCN-Ensemble & 49.200 & 1.080 & 0.315 & 0.621 & 0.652 \\
+hhs1 & HATCN-Ensemble (no GB) & 49.200 & 1.079 & 0.315 & 0.619 & 0.652 \\
+hhs1 & HATCN-Ensemble (single config) & 49.250 & 1.063 & 0.344 & 0.596 & 0.655 \\
+hhs1 & HATCN-R & 49.200 & 1.168 & 0.431 & 0.685 & 0.583 \\
+hhs1 & LSTM & 49.200 & 1.207 & 0.382 & 0.669 & 0.578 \\
+hhs1 & Random Forest & 49.200 & 1.000 & 0.348 & 0.546 & 0.711 \\
+hhs1 & Random Forest (tuned) & 49.200 & 1.025 & 0.352 & 0.556 & 0.696 \\
+hhs1 & Ridge & 49.200 & 1.158 & 0.369 & 0.678 & 0.597 \\
+hhs1 & Ridge (lags only) & 49.000 & 1.330 & 0.259 & 0.730 & 0.565 \\
+hhs1 & Seasonal climatology & 49.200 & 1.926 & 0.413 & 1.214 & -0.054 \\
+hhs10 & DualTopology-STGCN (adapted) & 49.200 & 1.208 & 0.599 & 0.712 & 0.537 \\
+hhs10 & ElasticNet & 49.200 & 1.166 & 0.520 & 0.696 & 0.560 \\
+hhs10 & Extra Trees (tuned) & 49.200 & 1.150 & 0.697 & 0.649 & 0.565 \\
+hhs10 & FluSight-style persistence (proxy) & 49.200 & 1.452 & 0.612 & 0.908 & 0.359 \\
+hhs10 & Gradient Boosting & 49.200 & 1.159 & 0.548 & 0.671 & 0.573 \\
+hhs10 & HATCN-AF & 49.200 & 1.134 & 0.484 & 0.664 & 0.598 \\
+hhs10 & HATCN-Ensemble & 49.200 & 1.040 & 0.478 & 0.618 & 0.644 \\
+hhs10 & HATCN-Ensemble (no GB) & 49.200 & 1.038 & 0.478 & 0.617 & 0.645 \\
+hhs10 & HATCN-Ensemble (single config) & 49.250 & 0.907 & 0.413 & 0.553 & 0.672 \\
+hhs10 & HATCN-R & 49.200 & 1.118 & 0.437 & 0.668 & 0.596 \\
+hhs10 & LSTM & 49.200 & 1.199 & 0.511 & 0.674 & 0.548 \\
+hhs10 & Random Forest & 49.200 & 1.068 & 0.594 & 0.597 & 0.639 \\
+hhs10 & Random Forest (tuned) & 49.200 & 1.078 & 0.610 & 0.602 & 0.632 \\
+hhs10 & Ridge & 49.200 & 1.135 & 0.500 & 0.685 & 0.579 \\
+hhs10 & Ridge (lags only) & 49.000 & 1.387 & 0.411 & 0.804 & 0.536 \\
+hhs10 & Seasonal climatology & 49.200 & 1.808 & 0.714 & 1.223 & 0.019 \\
+hhs2 & DualTopology-STGCN (adapted) & 49.200 & 1.537 & 0.782 & 0.870 & 0.555 \\
+hhs2 & ElasticNet & 49.200 & 1.456 & 0.625 & 0.846 & 0.590 \\
+hhs2 & Extra Trees (tuned) & 49.200 & 1.424 & 0.611 & 0.810 & 0.601 \\
+hhs2 & FluSight-style persistence (proxy) & 49.200 & 1.797 & 0.759 & 1.111 & 0.397 \\
+hhs2 & Gradient Boosting & 49.200 & 1.442 & 0.732 & 0.819 & 0.608 \\
+hhs2 & HATCN-AF & 49.200 & 1.419 & 0.555 & 0.828 & 0.608 \\
+hhs2 & HATCN-Ensemble & 49.200 & 1.364 & 0.576 & 0.805 & 0.638 \\
+hhs2 & HATCN-Ensemble (no GB) & 49.200 & 1.364 & 0.574 & 0.807 & 0.638 \\
+hhs2 & HATCN-Ensemble (single config) & 49.250 & 1.418 & 0.618 & 0.810 & 0.630 \\
+hhs2 & HATCN-R & 49.200 & 1.417 & 0.659 & 0.852 & 0.591 \\
+hhs2 & LSTM & 49.200 & 1.512 & 0.713 & 0.871 & 0.547 \\
+hhs2 & Random Forest & 49.200 & 1.346 & 0.530 & 0.769 & 0.618 \\
+hhs2 & Random Forest (tuned) & 49.200 & 1.345 & 0.554 & 0.761 & 0.631 \\
+hhs2 & Ridge & 49.200 & 1.454 & 0.649 & 0.866 & 0.590 \\
+hhs2 & Ridge (lags only) & 49.000 & 1.696 & 0.545 & 0.945 & 0.556 \\
+hhs2 & Seasonal climatology & 49.200 & 2.162 & 0.596 & 1.433 & 0.082 \\
+hhs3 & DualTopology-STGCN (adapted) & 49.200 & 0.905 & 0.145 & 0.556 & 0.639 \\
+hhs3 & ElasticNet & 49.200 & 0.862 & 0.145 & 0.531 & 0.663 \\
+hhs3 & Extra Trees (tuned) & 49.200 & 0.885 & 0.280 & 0.533 & 0.633 \\
+hhs3 & FluSight-style persistence (proxy) & 49.200 & 1.091 & 0.170 & 0.727 & 0.473 \\
+hhs3 & Gradient Boosting & 49.200 & 0.844 & 0.176 & 0.518 & 0.684 \\
+hhs3 & HATCN-AF & 49.200 & 0.879 & 0.225 & 0.551 & 0.658 \\
+hhs3 & HATCN-Ensemble & 49.200 & 0.831 & 0.157 & 0.517 & 0.684 \\
+hhs3 & HATCN-Ensemble (no GB) & 49.200 & 0.831 & 0.156 & 0.517 & 0.684 \\
+hhs3 & HATCN-Ensemble (single config) & 49.250 & 0.812 & 0.146 & 0.504 & 0.692 \\
+hhs3 & HATCN-R & 49.200 & 0.872 & 0.186 & 0.551 & 0.652 \\
+hhs3 & LSTM & 49.200 & 0.956 & 0.316 & 0.577 & 0.603 \\
+hhs3 & Random Forest & 49.200 & 0.790 & 0.160 & 0.485 & 0.716 \\
+hhs3 & Random Forest (tuned) & 49.200 & 0.801 & 0.168 & 0.491 & 0.709 \\
+hhs3 & Ridge & 49.200 & 0.853 & 0.152 & 0.524 & 0.664 \\
+hhs3 & Ridge (lags only) & 49.000 & 0.886 & 0.063 & 0.537 & 0.693 \\
+hhs3 & Seasonal climatology & 49.200 & 1.236 & 0.422 & 0.819 & 0.326 \\
+hhs4 & DualTopology-STGCN (adapted) & 49.200 & 1.155 & 0.123 & 0.717 & 0.659 \\
+hhs4 & ElasticNet & 49.200 & 1.199 & 0.129 & 0.747 & 0.629 \\
+hhs4 & Extra Trees (tuned) & 49.200 & 1.082 & 0.235 & 0.703 & 0.688 \\
+hhs4 & FluSight-style persistence (proxy) & 49.200 & 1.480 & 0.088 & 0.984 & 0.448 \\
+hhs4 & Gradient Boosting & 49.200 & 1.152 & 0.120 & 0.700 & 0.662 \\
+hhs4 & HATCN-AF & 49.200 & 1.152 & 0.141 & 0.723 & 0.659 \\
+hhs4 & HATCN-Ensemble & 49.200 & 1.093 & 0.156 & 0.697 & 0.691 \\
+hhs4 & HATCN-Ensemble (no GB) & 49.200 & 1.093 & 0.155 & 0.698 & 0.691 \\
+hhs4 & HATCN-Ensemble (single config) & 49.250 & 1.089 & 0.133 & 0.699 & 0.699 \\
+hhs4 & HATCN-R & 49.200 & 1.144 & 0.177 & 0.724 & 0.662 \\
+hhs4 & LSTM & 49.200 & 1.249 & 0.241 & 0.753 & 0.591 \\
+hhs4 & Random Forest & 49.200 & 0.981 & 0.162 & 0.630 & 0.756 \\
+hhs4 & Random Forest (tuned) & 49.200 & 0.989 & 0.158 & 0.634 & 0.751 \\
+hhs4 & Ridge & 49.200 & 1.157 & 0.149 & 0.730 & 0.650 \\
+hhs4 & Ridge (lags only) & 49.000 & 1.194 & 0.088 & 0.728 & 0.645 \\
+hhs4 & Seasonal climatology & 49.200 & 1.974 & 0.358 & 1.499 & -0.008 \\
+\hline
+\end{longtable}
+
+\begin{longtable}{llllll}
+\caption{US CDC ILINet (HHS regions): per horizon}\label{tab:S07}\\
+\hline
+model & horizon & rmse\_mean & rmse\_sd & mae\_mean & r2\_mean \\\hline
+\endhead
+DualTopology-STGCN (adapted) & 1 & 0.884 & 0.182 & 0.492 & 0.804 \\
+DualTopology-STGCN (adapted) & 2 & 1.102 & 0.223 & 0.625 & 0.693 \\
+DualTopology-STGCN (adapted) & 3 & 1.226 & 0.273 & 0.720 & 0.616 \\
+DualTopology-STGCN (adapted) & 4 & 1.318 & 0.333 & 0.789 & 0.548 \\
+ElasticNet & 1 & 0.872 & 0.160 & 0.489 & 0.809 \\
+ElasticNet & 2 & 1.095 & 0.185 & 0.639 & 0.697 \\
+ElasticNet & 3 & 1.213 & 0.207 & 0.734 & 0.625 \\
+ElasticNet & 4 & 1.288 & 0.234 & 0.793 & 0.574 \\
+Extra Trees (tuned) & 1 & 0.807 & 0.188 & 0.460 & 0.834 \\
+Extra Trees (tuned) & 2 & 1.025 & 0.281 & 0.591 & 0.726 \\
+Extra Trees (tuned) & 3 & 1.175 & 0.375 & 0.688 & 0.631 \\
+Extra Trees (tuned) & 4 & 1.285 & 0.453 & 0.764 & 0.552 \\
+FluSight-style persistence (proxy) & 1 & 1.008 & 0.201 & 0.603 & 0.745 \\
+FluSight-style persistence (proxy) & 2 & 1.312 & 0.249 & 0.815 & 0.569 \\
+FluSight-style persistence (proxy) & 3 & 1.538 & 0.286 & 0.988 & 0.408 \\
+FluSight-style persistence (proxy) & 4 & 1.731 & 0.324 & 1.148 & 0.250 \\
+Gradient Boosting & 1 & 0.832 & 0.161 & 0.462 & 0.826 \\
+Gradient Boosting & 2 & 1.056 & 0.203 & 0.600 & 0.720 \\
+Gradient Boosting & 3 & 1.194 & 0.245 & 0.701 & 0.640 \\
+Gradient Boosting & 4 & 1.295 & 0.284 & 0.777 & 0.576 \\
+HATCN-AF & 1 & 0.871 & 0.168 & 0.501 & 0.810 \\
+HATCN-AF & 2 & 1.078 & 0.207 & 0.636 & 0.709 \\
+HATCN-AF & 3 & 1.183 & 0.245 & 0.716 & 0.648 \\
+HATCN-AF & 4 & 1.273 & 0.300 & 0.784 & 0.592 \\
+HATCN-Ensemble & 1 & 0.784 & 0.134 & 0.456 & 0.845 \\
+HATCN-Ensemble & 2 & 0.984 & 0.166 & 0.586 & 0.755 \\
+HATCN-Ensemble & 3 & 1.119 & 0.216 & 0.681 & 0.681 \\
+HATCN-Ensemble & 4 & 1.206 & 0.291 & 0.743 & 0.629 \\
+HATCN-Ensemble (no GB) & 1 & 0.783 & 0.134 & 0.458 & 0.845 \\
+HATCN-Ensemble (no GB) & 2 & 0.984 & 0.166 & 0.586 & 0.755 \\
+HATCN-Ensemble (no GB) & 3 & 1.119 & 0.216 & 0.680 & 0.682 \\
+HATCN-Ensemble (no GB) & 4 & 1.205 & 0.291 & 0.743 & 0.629 \\
+HATCN-Ensemble (single config) & 1 & 0.780 & 0.146 & 0.451 & 0.847 \\
+HATCN-Ensemble (single config) & 2 & 0.967 & 0.176 & 0.569 & 0.764 \\
+HATCN-Ensemble (single config) & 3 & 1.096 & 0.212 & 0.658 & 0.697 \\
+HATCN-Ensemble (single config) & 4 & 1.185 & 0.258 & 0.722 & 0.645 \\
+HATCN-R & 1 & 0.848 & 0.171 & 0.494 & 0.819 \\
+HATCN-R & 2 & 1.060 & 0.213 & 0.634 & 0.715 \\
+HATCN-R & 3 & 1.182 & 0.261 & 0.724 & 0.643 \\
+HATCN-R & 4 & 1.267 & 0.298 & 0.788 & 0.587 \\
+LSTM & 1 & 0.938 & 0.224 & 0.521 & 0.780 \\
+LSTM & 2 & 1.159 & 0.271 & 0.655 & 0.662 \\
+LSTM & 3 & 1.277 & 0.317 & 0.744 & 0.587 \\
+LSTM & 4 & 1.344 & 0.360 & 0.800 & 0.539 \\
+Random Forest & 1 & 0.761 & 0.147 & 0.437 & 0.855 \\
+Random Forest & 2 & 0.962 & 0.181 & 0.557 & 0.767 \\
+Random Forest & 3 & 1.106 & 0.231 & 0.652 & 0.690 \\
+Random Forest & 4 & 1.208 & 0.295 & 0.717 & 0.627 \\
+Random Forest (tuned) & 1 & 0.770 & 0.150 & 0.440 & 0.852 \\
+Random Forest (tuned) & 2 & 0.971 & 0.189 & 0.561 & 0.762 \\
+Random Forest (tuned) & 3 & 1.116 & 0.247 & 0.655 & 0.683 \\
+Random Forest (tuned) & 4 & 1.222 & 0.316 & 0.724 & 0.616 \\
+Ridge & 1 & 0.846 & 0.154 & 0.490 & 0.819 \\
+Ridge & 2 & 1.065 & 0.177 & 0.635 & 0.711 \\
+Ridge & 3 & 1.185 & 0.195 & 0.723 & 0.640 \\
+Ridge & 4 & 1.260 & 0.216 & 0.780 & 0.591 \\
+Ridge (lags only) & 1 & 0.949 & 0.094 & 0.518 & 0.794 \\
+Ridge (lags only) & 2 & 1.195 & 0.086 & 0.672 & 0.674 \\
+Ridge (lags only) & 3 & 1.324 & 0.058 & 0.770 & 0.599 \\
+Ridge (lags only) & 4 & 1.407 & 0.073 & 0.834 & 0.546 \\
+Seasonal climatology & 1 & 1.720 & 0.322 & 1.136 & 0.249 \\
+Seasonal climatology & 2 & 1.719 & 0.321 & 1.133 & 0.252 \\
+Seasonal climatology & 3 & 1.716 & 0.319 & 1.129 & 0.256 \\
+Seasonal climatology & 4 & 1.712 & 0.317 & 1.123 & 0.262 \\
+\hline
+\end{longtable}
+
+\begin{longtable}{lllllllll}
+\caption{US CDC ILINet (HHS regions): pooled all models}\label{tab:S08}\\
+\hline
+model & pooled\_rmse\_mean & pooled\_rmse\_sd & pooled\_mae\_mean & pooled\_wape\_mean & pooled\_r2\_mean & mean\_rank\_over\_folds & worst\_fold\_rmse & n\_seeds \\\hline
+\endhead
+Random Forest & 1.044 & 0.005 & 0.590 & 21.829 & 0.735 & 3.067 & 1.239 & 3 \\
+HATCN-Ensemble (single config) & 1.051 &  & 0.614 & 22.714 & 0.731 & 5.400 & 1.243 & 1 \\
+HATCN-Ensemble (no GB) & 1.054 & 0.016 & 0.616 & 22.788 & 0.730 & 3.733 & 1.244 & 3 \\
+HATCN-Ensemble & 1.054 & 0.017 & 0.616 & 22.777 & 0.729 & 3.867 & 1.244 & 3 \\
+Random Forest (tuned) & 1.057 & 0.005 & 0.594 & 21.984 & 0.728 & 4.267 & 1.263 & 3 \\
+Ridge & 1.114 & 0.000 & 0.656 & 24.275 & 0.698 & 7.467 & 1.255 & 3 \\
+HATCN-R & 1.124 & 0.014 & 0.659 & 24.374 & 0.693 & 7.533 & 1.338 & 3 \\
+Gradient Boosting & 1.128 & 0.002 & 0.634 & 23.460 & 0.690 & 8.333 & 1.320 & 3 \\
+HATCN-AF & 1.133 & 0.005 & 0.658 & 24.353 & 0.687 & 7.667 & 1.370 & 3 \\
+Extra Trees (tuned) & 1.134 & 0.004 & 0.625 & 23.100 & 0.687 & 5.133 & 1.588 & 3 \\
+ElasticNet & 1.143 & 0.000 & 0.663 & 24.515 & 0.682 & 9.533 & 1.318 & 3 \\
+DualTopology-STGCN (adapted) & 1.169 & 0.027 & 0.656 & 24.253 & 0.667 & 9.467 & 1.370 & 3 \\
+LSTM & 1.222 & 0.035 & 0.679 & 25.106 & 0.636 & 9.867 & 1.501 & 3 \\
+FluSight-style persistence (proxy) & 1.445 & 0.000 & 0.888 & 32.827 & 0.492 & 13.267 & 1.611 & 3 \\
+Seasonal climatology & 1.743 & 0.000 & 1.130 & 41.787 & 0.260 & 14.133 & 2.079 & 3 \\
+\hline
+\end{longtable}
+
+\begin{longtable}{lllllllll}
+\caption{US CDC ILINet (HHS regions): ensemble variants}\label{tab:S09}\\
+\hline
+model & pooled\_rmse\_mean & pooled\_rmse\_sd & pooled\_mae\_mean & pooled\_wape\_mean & pooled\_r2\_mean & mean\_rank\_over\_folds & worst\_fold\_rmse & n\_seeds \\\hline
+\endhead
+HATCN-Ensemble (single config) & 1.051 &  & 0.614 & 22.714 & 0.731 & 5.400 & 1.243 & 1 \\
+HATCN-Ensemble (no GB) & 1.054 & 0.016 & 0.616 & 22.788 & 0.730 & 3.733 & 1.244 & 3 \\
+HATCN-Ensemble & 1.054 & 0.017 & 0.616 & 22.777 & 0.729 & 3.867 & 1.244 & 3 \\
+Ridge & 1.114 & 0.000 & 0.656 & 24.275 & 0.698 & 7.467 & 1.255 & 3 \\
+\hline
+\end{longtable}
+
+\begin{longtable}{llll}
+\caption{US CDC ILINet (HHS regions): candidate sets}\label{tab:S10}\\
+\hline
+candidate\_set & rmse\_mean\_over\_lambda & rmse\_best\_lambda & experts\_in\_set \\\hline
+\endhead
+E16\_RT\_ET\_R & 1.019 & 1.017 & RT + ET + R \\
+E12\_R\_RF\_GB & 1.024 & 1.022 & R + RF + GB \\
+E14\_R\_AF\_EN\_RF\_GB & 1.024 & 1.022 & R + AF + EN + RF + GB \\
+E2\_AF\_LSTM\_RF & 1.025 & 1.022 & AF + LSTM + RF \\
+E13\_R\_EN\_RF\_GB & 1.027 & 1.024 & R + EN + RF + GB \\
+E4\_AF\_Ridge\_RF\_GB & 1.028 & 1.027 & AF + Ridge + RF + GB \\
+E5\_AF\_LSTM\_Ridge\_RF\_GB & 1.030 & 1.028 & AF + LSTM + Ridge + RF + GB \\
+E18\_RT\_R\_Ridge & 1.029 & 1.028 & RT + R + Ridge \\
+E8\_AF\_LSTM\_Ridge\_EN\_RF\_GB & 1.030 & 1.028 & AF + LSTM + Ridge + EN + RF + GB \\
+E3\_AF\_LSTM\_Ridge\_RF & 1.032 & 1.029 & AF + LSTM + Ridge + RF \\
+E11\_R\_EN\_RF & 1.033 & 1.031 & R + EN + RF \\
+E17\_RT\_ET\_AF\_EN & 1.038 & 1.037 & RT + ET + AF + EN \\
+E7\_AF\_LSTM\_EN\_RF\_GB & 1.040 & 1.039 & AF + LSTM + EN + RF + GB \\
+E6\_AF\_LSTM\_EN\_RF & 1.045 & 1.043 & AF + LSTM + EN + RF \\
+E1\_AF\_LSTM\_Ridge & 1.102 & 1.092 & AF + LSTM + Ridge \\
+E10b\_R\_Ridge & 1.096 & 1.092 & R + Ridge \\
+E15\_R\_AF\_LSTM\_RidgeLags\_EN\_RF\_GB & 1.104 & 1.096 & R + AF + LSTM + RidgeLags + EN + RF + GB \\
+E10\_R\_EN & 1.103 & 1.101 & R + EN \\
+E9\_AF\_LSTM\_RidgeLags\_EN\_RF\_GB & 1.110 & 1.105 & AF + LSTM + RidgeLags + EN + RF + GB \\
+E10c\_R\_RidgeLags & 1.180 & 1.178 & E10c + R + RidgeLags \\
+\hline
+\end{longtable}
+
+\begin{longtable}{lllll}
+\caption{US CDC ILINet (HHS regions): candidate sets by lambda}\label{tab:S11}\\
+\hline
+candidate\_set & 0.0 & 0.25 & 0.5 & 0.75 \\\hline
+\endhead
+E10\_R\_EN & 1.101 & 1.102 & 1.104 & 1.107 \\
+E10b\_R\_Ridge & 1.092 & 1.094 & 1.097 & 1.102 \\
+E10c\_R\_RidgeLags & 1.182 & 1.179 & 1.178 & 1.180 \\
+E11\_R\_EN\_RF & 1.035 & 1.032 & 1.031 & 1.033 \\
+E12\_R\_RF\_GB & 1.028 & 1.023 & 1.022 & 1.022 \\
+E13\_R\_EN\_RF\_GB & 1.034 & 1.027 & 1.024 & 1.024 \\
+E14\_R\_AF\_EN\_RF\_GB & 1.030 & 1.024 & 1.022 & 1.022 \\
+E15\_R\_AF\_LSTM\_RidgeLags\_EN\_RF\_GB & 1.115 & 1.106 & 1.099 & 1.096 \\
+E16\_RT\_ET\_R & 1.022 & 1.019 & 1.017 & 1.018 \\
+E17\_RT\_ET\_AF\_EN & 1.039 & 1.037 & 1.037 & 1.039 \\
+E18\_RT\_R\_Ridge & 1.031 & 1.028 & 1.028 & 1.030 \\
+E1\_AF\_LSTM\_Ridge & 1.092 & 1.097 & 1.105 & 1.116 \\
+E2\_AF\_LSTM\_RF & 1.022 & 1.022 & 1.025 & 1.032 \\
+E3\_AF\_LSTM\_Ridge\_RF & 1.030 & 1.029 & 1.032 & 1.038 \\
+E4\_AF\_Ridge\_RF\_GB & 1.029 & 1.027 & 1.027 & 1.030 \\
+E5\_AF\_LSTM\_Ridge\_RF\_GB & 1.032 & 1.028 & 1.028 & 1.030 \\
+E6\_AF\_LSTM\_EN\_RF & 1.044 & 1.043 & 1.045 & 1.049 \\
+E7\_AF\_LSTM\_EN\_RF\_GB & 1.041 & 1.039 & 1.039 & 1.043 \\
+E8\_AF\_LSTM\_Ridge\_EN\_RF\_GB & 1.032 & 1.029 & 1.028 & 1.031 \\
+E9\_AF\_LSTM\_RidgeLags\_EN\_RF\_GB & 1.117 & 1.111 & 1.107 & 1.105 \\
+\hline
+\end{longtable}
+
+\begin{longtable}{llll}
+\caption{US CDC ILINet (HHS regions): selection frequency}\label{tab:S12}\\
+\hline
+variant & horizon & configuration & count \\\hline
+\endhead
+HATCN-Ensemble & 1 & E10b\_R\_Ridge|lam=0.5 & 2 \\
+HATCN-Ensemble & 1 & E10b\_R\_Ridge|lam=0.75 & 4 \\
+HATCN-Ensemble & 1 & E12\_R\_RF\_GB|lam=0 & 1 \\
+HATCN-Ensemble & 1 & E12\_R\_RF\_GB|lam=0.25 & 1 \\
+HATCN-Ensemble & 1 & E12\_R\_RF\_GB|lam=0.75 & 2 \\
+HATCN-Ensemble & 1 & E16\_RT\_ET\_R|lam=0.75 & 3 \\
+HATCN-Ensemble & 1 & E17\_RT\_ET\_AF\_EN|lam=0.75 & 1 \\
+HATCN-Ensemble & 1 & E2\_AF\_LSTM\_RF|lam=0.75 & 1 \\
+HATCN-Ensemble & 2 & E10b\_R\_Ridge|lam=0.25 & 1 \\
+HATCN-Ensemble & 2 & E10b\_R\_Ridge|lam=0.5 & 1 \\
+HATCN-Ensemble & 2 & E10b\_R\_Ridge|lam=0.75 & 3 \\
+HATCN-Ensemble & 2 & E12\_R\_RF\_GB|lam=0.75 & 1 \\
+HATCN-Ensemble & 2 & E16\_RT\_ET\_R|lam=0.75 & 4 \\
+HATCN-Ensemble & 2 & E17\_RT\_ET\_AF\_EN|lam=0.75 & 2 \\
+HATCN-Ensemble & 2 & E2\_AF\_LSTM\_RF|lam=0.75 & 3 \\
+HATCN-Ensemble & 3 & E10b\_R\_Ridge|lam=0.25 & 1 \\
+HATCN-Ensemble & 3 & E10b\_R\_Ridge|lam=0.75 & 3 \\
+HATCN-Ensemble & 3 & E12\_R\_RF\_GB|lam=0.75 & 2 \\
+HATCN-Ensemble & 3 & E16\_RT\_ET\_R|lam=0.75 & 3 \\
+HATCN-Ensemble & 3 & E17\_RT\_ET\_AF\_EN|lam=0.75 & 2 \\
+HATCN-Ensemble & 3 & E18\_RT\_R\_Ridge|lam=0.75 & 2 \\
+HATCN-Ensemble & 3 & E2\_AF\_LSTM\_RF|lam=0.75 & 2 \\
+HATCN-Ensemble & 4 & E10b\_R\_Ridge|lam=0.25 & 1 \\
+HATCN-Ensemble & 4 & E10b\_R\_Ridge|lam=0.75 & 2 \\
+HATCN-Ensemble & 4 & E12\_R\_RF\_GB|lam=0.75 & 1 \\
+HATCN-Ensemble & 4 & E16\_RT\_ET\_R|lam=0.25 & 1 \\
+HATCN-Ensemble & 4 & E16\_RT\_ET\_R|lam=0.75 & 3 \\
+HATCN-Ensemble & 4 & E17\_RT\_ET\_AF\_EN|lam=0.75 & 2 \\
+HATCN-Ensemble & 4 & E18\_RT\_R\_Ridge|lam=0.5 & 1 \\
+HATCN-Ensemble & 4 & E18\_RT\_R\_Ridge|lam=0.75 & 2 \\
+HATCN-Ensemble & 4 & E2\_AF\_LSTM\_RF|lam=0.75 & 2 \\
+HATCN-Ensemble (no GB) & 1 & E10b\_R\_Ridge|lam=0.5 & 2 \\
+HATCN-Ensemble (no GB) & 1 & E10b\_R\_Ridge|lam=0.75 & 4 \\
+HATCN-Ensemble (no GB) & 1 & E11\_R\_EN\_RF|lam=0.75 & 1 \\
+HATCN-Ensemble (no GB) & 1 & E16\_RT\_ET\_R|lam=0.75 & 4 \\
+HATCN-Ensemble (no GB) & 1 & E17\_RT\_ET\_AF\_EN|lam=0.75 & 2 \\
+HATCN-Ensemble (no GB) & 1 & E2\_AF\_LSTM\_RF|lam=0.75 & 2 \\
+HATCN-Ensemble (no GB) & 2 & E10b\_R\_Ridge|lam=0.25 & 1 \\
+HATCN-Ensemble (no GB) & 2 & E10b\_R\_Ridge|lam=0.5 & 1 \\
+HATCN-Ensemble (no GB) & 2 & E10b\_R\_Ridge|lam=0.75 & 3 \\
+HATCN-Ensemble (no GB) & 2 & E16\_RT\_ET\_R|lam=0.75 & 5 \\
+HATCN-Ensemble (no GB) & 2 & E17\_RT\_ET\_AF\_EN|lam=0.75 & 2 \\
+HATCN-Ensemble (no GB) & 2 & E2\_AF\_LSTM\_RF|lam=0.75 & 3 \\
+HATCN-Ensemble (no GB) & 3 & E10b\_R\_Ridge|lam=0.25 & 1 \\
+HATCN-Ensemble (no GB) & 3 & E10b\_R\_Ridge|lam=0.75 & 3 \\
+HATCN-Ensemble (no GB) & 3 & E16\_RT\_ET\_R|lam=0.75 & 4 \\
+HATCN-Ensemble (no GB) & 3 & E17\_RT\_ET\_AF\_EN|lam=0.75 & 2 \\
+HATCN-Ensemble (no GB) & 3 & E18\_RT\_R\_Ridge|lam=0.75 & 2 \\
+HATCN-Ensemble (no GB) & 3 & E2\_AF\_LSTM\_RF|lam=0.75 & 3 \\
+HATCN-Ensemble (no GB) & 4 & E10b\_R\_Ridge|lam=0.25 & 1 \\
+HATCN-Ensemble (no GB) & 4 & E10b\_R\_Ridge|lam=0.75 & 2 \\
+HATCN-Ensemble (no GB) & 4 & E11\_R\_EN\_RF|lam=0.75 & 1 \\
+HATCN-Ensemble (no GB) & 4 & E16\_RT\_ET\_R|lam=0.25 & 1 \\
+HATCN-Ensemble (no GB) & 4 & E16\_RT\_ET\_R|lam=0.75 & 3 \\
+HATCN-Ensemble (no GB) & 4 & E17\_RT\_ET\_AF\_EN|lam=0.75 & 2 \\
+HATCN-Ensemble (no GB) & 4 & E18\_RT\_R\_Ridge|lam=0.5 & 1 \\
+HATCN-Ensemble (no GB) & 4 & E18\_RT\_R\_Ridge|lam=0.75 & 2 \\
+HATCN-Ensemble (no GB) & 4 & E2\_AF\_LSTM\_RF|lam=0.75 & 2 \\
+HATCN-Ensemble (single config) & 1 & E10b\_R\_Ridge|lam=0.25 & 1 \\
+HATCN-Ensemble (single config) & 1 & E10b\_R\_Ridge|lam=0.75 & 1 \\
+HATCN-Ensemble (single config) & 1 & E12\_R\_RF\_GB|lam=0.75 & 2 \\
+HATCN-Ensemble (single config) & 1 & E16\_RT\_ET\_R|lam=0.75 & 3 \\
+HATCN-Ensemble (single config) & 1 & E17\_RT\_ET\_AF\_EN|lam=0.75 & 1 \\
+HATCN-Ensemble (single config) & 1 & E18\_RT\_R\_Ridge|lam=0.75 & 1 \\
+HATCN-Ensemble (single config) & 1 & E2\_AF\_LSTM\_RF|lam=0.75 & 3 \\
+HATCN-Ensemble (single config) & 2 & E10b\_R\_Ridge|lam=0.25 & 1 \\
+HATCN-Ensemble (single config) & 2 & E10b\_R\_Ridge|lam=0.75 & 1 \\
+HATCN-Ensemble (single config) & 2 & E12\_R\_RF\_GB|lam=0.75 & 2 \\
+HATCN-Ensemble (single config) & 2 & E16\_RT\_ET\_R|lam=0.75 & 3 \\
+HATCN-Ensemble (single config) & 2 & E17\_RT\_ET\_AF\_EN|lam=0.75 & 1 \\
+HATCN-Ensemble (single config) & 2 & E18\_RT\_R\_Ridge|lam=0.75 & 1 \\
+HATCN-Ensemble (single config) & 2 & E2\_AF\_LSTM\_RF|lam=0.75 & 3 \\
+HATCN-Ensemble (single config) & 3 & E10b\_R\_Ridge|lam=0.25 & 1 \\
+HATCN-Ensemble (single config) & 3 & E10b\_R\_Ridge|lam=0.75 & 1 \\
+HATCN-Ensemble (single config) & 3 & E12\_R\_RF\_GB|lam=0.75 & 2 \\
+HATCN-Ensemble (single config) & 3 & E16\_RT\_ET\_R|lam=0.75 & 3 \\
+HATCN-Ensemble (single config) & 3 & E17\_RT\_ET\_AF\_EN|lam=0.75 & 1 \\
+HATCN-Ensemble (single config) & 3 & E18\_RT\_R\_Ridge|lam=0.75 & 1 \\
+HATCN-Ensemble (single config) & 3 & E2\_AF\_LSTM\_RF|lam=0.75 & 3 \\
+HATCN-Ensemble (single config) & 4 & E10b\_R\_Ridge|lam=0.25 & 1 \\
+\hline
+\end{longtable}
+
+\begin{longtable}{lllllll}
+\caption{US CDC ILINet (HHS regions): fusion lambda path}\label{tab:S13}\\
+\hline
+fold & seed & horizon & split & lambda\_star & lambda\_selected & disagreement\_E\_fw\_minus\_fa\_sq \\\hline
+\endhead
+2019-20 & 42 & 1 & validation (in-sample) & 0.000 & 0.750 & 0.000 \\
+2019-20 & 42 & 1 & test & 0.000 & 0.750 & 0.000 \\
+2019-20 & 42 & 2 & validation (in-sample) & 0.000 & 0.750 & 0.000 \\
+2019-20 & 42 & 2 & test & 0.000 & 0.750 & 0.000 \\
+2019-20 & 42 & 3 & validation (in-sample) & 0.000 & 0.750 & 0.000 \\
+2019-20 & 42 & 3 & test & 0.000 & 0.750 & 0.000 \\
+2019-20 & 42 & 4 & validation (in-sample) & 0.000 & 0.750 & 0.000 \\
+2019-20 & 42 & 4 & test & 0.000 & 0.750 & 0.000 \\
+2019-20 & 43 & 1 & validation (in-sample) & 1.000 & 0.750 & 0.000 \\
+2019-20 & 43 & 1 & test & 0.476 & 0.750 & 0.000 \\
+2019-20 & 43 & 2 & validation (in-sample) & 0.005 & 0.750 & 0.017 \\
+2019-20 & 43 & 2 & test & 1.000 & 0.750 & 0.047 \\
+2019-20 & 43 & 3 & validation (in-sample) & 0.005 & 0.750 & 0.022 \\
+2019-20 & 43 & 3 & test & 1.000 & 0.750 & 0.052 \\
+2019-20 & 43 & 4 & validation (in-sample) & 0.006 & 0.750 & 0.018 \\
+2019-20 & 43 & 4 & test & 1.000 & 0.750 & 0.037 \\
+2019-20 & 44 & 1 & validation (in-sample) & 0.000 & 0.750 & 0.000 \\
+2019-20 & 44 & 1 & test & 0.000 & 0.750 & 0.000 \\
+2019-20 & 44 & 2 & validation (in-sample) & 0.898 & 0.750 & 0.000 \\
+2019-20 & 44 & 2 & test & 0.000 & 0.750 & 0.000 \\
+2019-20 & 44 & 3 & validation (in-sample) & 0.086 & 0.750 & 0.001 \\
+2019-20 & 44 & 3 & test & 0.230 & 0.750 & 0.004 \\
+2019-20 & 44 & 4 & validation (in-sample) & 0.000 & 0.750 & 0.000 \\
+2019-20 & 44 & 4 & test & 0.000 & 0.750 & 0.000 \\
+2022-23 & 42 & 1 & validation (in-sample) & 0.031 & 0.500 & 0.004 \\
+2022-23 & 42 & 1 & test & 1.000 & 0.500 & 0.004 \\
+2022-23 & 42 & 2 & validation (in-sample) & 0.010 & 0.250 & 0.010 \\
+2022-23 & 42 & 2 & test & 1.000 & 0.250 & 0.011 \\
+2022-23 & 42 & 3 & validation (in-sample) & 0.001 & 0.250 & 0.024 \\
+2022-23 & 42 & 3 & test & 1.000 & 0.250 & 0.027 \\
+2022-23 & 42 & 4 & validation (in-sample) & 0.000 & 0.250 & 0.042 \\
+2022-23 & 42 & 4 & test & 1.000 & 0.250 & 0.049 \\
+2022-23 & 43 & 1 & validation (in-sample) & 0.005 & 0.750 & 0.007 \\
+2022-23 & 43 & 1 & test & 0.000 & 0.750 & 0.009 \\
+2022-23 & 43 & 2 & validation (in-sample) & 0.001 & 0.750 & 0.011 \\
+2022-23 & 43 & 2 & test & 0.000 & 0.750 & 0.015 \\
+2022-23 & 43 & 3 & validation (in-sample) & 0.003 & 0.750 & 0.011 \\
+2022-23 & 43 & 3 & test & 0.000 & 0.750 & 0.017 \\
+2022-23 & 43 & 4 & validation (in-sample) & 0.014 & 0.750 & 0.007 \\
+2022-23 & 43 & 4 & test & 0.000 & 0.750 & 0.012 \\
+2022-23 & 44 & 1 & validation (in-sample) & 0.012 & 0.750 & 0.008 \\
+2022-23 & 44 & 1 & test & 0.000 & 0.750 & 0.007 \\
+2022-23 & 44 & 2 & validation (in-sample) & 0.009 & 0.750 & 0.012 \\
+2022-23 & 44 & 2 & test & 0.000 & 0.750 & 0.010 \\
+2022-23 & 44 & 3 & validation (in-sample) & 0.010 & 0.750 & 0.012 \\
+2022-23 & 44 & 3 & test & 0.000 & 0.750 & 0.011 \\
+2022-23 & 44 & 4 & validation (in-sample) & 0.013 & 0.750 & 0.009 \\
+2022-23 & 44 & 4 & test & 0.000 & 0.750 & 0.009 \\
+2023-24 & 42 & 1 & validation (in-sample) & 0.013 & 0.750 & 0.010 \\
+2023-24 & 42 & 1 & test & 0.000 & 0.750 & 0.009 \\
+2023-24 & 42 & 2 & validation (in-sample) & 0.003 & 0.750 & 0.037 \\
+2023-24 & 42 & 2 & test & 0.000 & 0.750 & 0.038 \\
+2023-24 & 42 & 3 & validation (in-sample) & 0.001 & 0.750 & 0.095 \\
+2023-24 & 42 & 3 & test & 0.000 & 0.750 & 0.084 \\
+2023-24 & 42 & 4 & validation (in-sample) & 0.000 & 0.250 & 0.101 \\
+2023-24 & 42 & 4 & test & 0.693 & 0.250 & 0.047 \\
+2023-24 & 43 & 1 & validation (in-sample) & 0.008 & 0.750 & 0.012 \\
+2023-24 & 43 & 1 & test & 0.000 & 0.750 & 0.018 \\
+2023-24 & 43 & 2 & validation (in-sample) & 0.010 & 0.750 & 0.012 \\
+2023-24 & 43 & 2 & test & 0.000 & 0.750 & 0.017 \\
+2023-24 & 43 & 3 & validation (in-sample) & 0.008 & 0.750 & 0.013 \\
+2023-24 & 43 & 3 & test & 0.000 & 0.750 & 0.015 \\
+2023-24 & 43 & 4 & validation (in-sample) & 0.004 & 0.750 & 0.034 \\
+2023-24 & 43 & 4 & test & 0.000 & 0.750 & 0.040 \\
+2023-24 & 44 & 1 & validation (in-sample) & 0.000 & 0.500 & 0.089 \\
+2023-24 & 44 & 1 & test & 0.283 & 0.500 & 0.131 \\
+2023-24 & 44 & 2 & validation (in-sample) & 0.000 & 0.500 & 0.105 \\
+2023-24 & 44 & 2 & test & 0.193 & 0.500 & 0.169 \\
+2023-24 & 44 & 3 & validation (in-sample) & 0.006 & 0.750 & 0.019 \\
+2023-24 & 44 & 3 & test & 0.000 & 0.750 & 0.020 \\
+2023-24 & 44 & 4 & validation (in-sample) & 0.002 & 0.750 & 0.058 \\
+2023-24 & 44 & 4 & test & 0.000 & 0.750 & 0.049 \\
+2024-25 & 42 & 1 & validation (in-sample) & 0.000 & 0.250 & 0.032 \\
+2024-25 & 42 & 1 & test & 1.000 & 0.250 & 0.040 \\
+2024-25 & 42 & 2 & validation (in-sample) & 0.000 & 0.750 & 0.000 \\
+2024-25 & 42 & 2 & test & 0.000 & 0.750 & 0.000 \\
+2024-25 & 42 & 3 & validation (in-sample) & 0.308 & 0.750 & 0.000 \\
+2024-25 & 42 & 3 & test & 0.000 & 0.750 & 0.000 \\
+2024-25 & 42 & 4 & validation (in-sample) & 0.036 & 0.750 & 0.004 \\
+2024-25 & 42 & 4 & test & 0.000 & 0.750 & 0.005 \\
+\hline
+\end{longtable}
+
+\begin{longtable}{lllllllll}
+\caption{US CDC ILINet (HHS regions): conformal summary}\label{tab:S14}\\
+\hline
+method & PICP & mean\_width & interval\_score & PICP\_in\_season & PICP\_off\_season & PICP\_worst\_region & PICP\_min\_horizon & PICP\_max\_horizon \\\hline
+\endhead
+static split conformal (submitted) & 0.882 & 2.397 & 6.213 & 0.850 & 0.937 & 0.778 & 0.862 & 0.905 \\
+rolling, test-only pool (submitted) & 0.932 & 3.503 & 6.077 & 0.902 & 0.982 & 0.858 & 0.922 & 0.940 \\
+rolling, validation-initialised & 0.924 & 2.921 & 5.693 & 0.894 & 0.976 & 0.837 & 0.919 & 0.929 \\
+ACI (gamma=0.005) & 0.930 & 3.106 & 5.765 & 0.900 & 0.982 & 0.851 & 0.924 & 0.936 \\
+ACI (gamma=0.02) & 0.939 & 4.018 & 6.483 & 0.908 & 0.992 & 0.875 & 0.934 & 0.944 \\
+ACI (gamma=0.05) & 0.946 & 4.899 & 7.036 & 0.919 & 0.993 & 0.887 & 0.939 & 0.953 \\
+CQR (static) & 0.899 & 2.703 & 5.579 & 0.884 & 0.925 & 0.810 & 0.892 & 0.912 \\
+CQR + ACI (gamma=0.005) & 0.938 & 3.278 & 5.462 & 0.909 & 0.986 & 0.865 & 0.934 & 0.941 \\
+CQR + ACI (gamma=0.02) & 0.943 & 4.087 & 6.102 & 0.918 & 0.986 & 0.872 & 0.938 & 0.948 \\
+CQR + ACI (gamma=0.05) & 0.949 & 4.698 & 6.438 & 0.930 & 0.983 & 0.880 & 0.944 & 0.954 \\
+\hline
+\end{longtable}
+
+\begin{longtable}{llllllllll}
+\caption{US CDC ILINet (HHS regions): ablation summary}\label{tab:S15}\\
+\hline
+variant & rmse\_mean & rmse\_sd & full\_minus\_variant & ci\_lower & ci\_upper & p\_boot & p\_dm & p\_boot\_holm & p\_dm\_holm \\\hline
+\endhead
+HATCN-AF (full) & 1.133 & 0.005 &  &  &  &  &  &  &  \\
+without attention & 1.141 & 0.035 & -0.009 & -0.033 & 0.014 & 0.455 & 0.445 & 1.000 & 1.000 \\
+without dilation (all d = 1) & 1.130 & 0.015 & 0.003 & -0.014 & 0.018 & 0.749 & 0.712 & 1.000 & 1.000 \\
+single convolution branch & 1.147 & 0.019 & -0.014 & -0.040 & 0.012 & 0.319 & 0.301 & 1.000 & 1.000 \\
+without feature gate & 1.140 & 0.016 & -0.007 & -0.033 & 0.021 & 0.646 & 0.632 & 1.000 & 1.000 \\
+without linear highway & 1.134 & 0.020 & -0.001 & -0.025 & 0.025 & 0.942 & 0.946 & 1.000 & 1.000 \\
+full, re-trained on all training weeks & 1.151 & 0.040 & -0.018 & -0.059 & 0.018 & 0.363 & 0.455 & 1.000 & 1.000 \\
+\hline
+\end{longtable}
+
+\begin{longtable}{lllllllllll}
+\caption{US CDC ILINet (HHS regions): reference vs ensemble}\label{tab:S16}\\
+\hline
+model & rmse\_mean & rmse\_sd & coverage\_of\_test\_windows & ensemble\_minus\_model & ci\_lower & ci\_upper & p\_boot & p\_dm & p\_boot\_holm & p\_dm\_holm \\\hline
+\endhead
+Random Forest & 1.044 & 0.005 & 1.000 & 0.010 & -0.048 & 0.068 & 0.749 & 0.758 & 1.000 & 1.000 \\
+HATCN-Ensemble & 1.054 & 0.017 & 1.000 &  &  &  &  &  &  &  \\
+Random Forest (tuned) & 1.057 & 0.005 & 1.000 & -0.003 & -0.073 & 0.062 & 0.941 & 0.942 & 1.000 & 1.000 \\
+Ridge & 1.114 & 0.000 & 1.000 & -0.060 & -0.118 & 0.000 & 0.050 & 0.053 & 0.350 & 0.368 \\
+HATCN-R & 1.124 & 0.014 & 1.000 & -0.069 & -0.145 & 0.001 & 0.056 & 0.061 & 0.350 & 0.368 \\
+PatchTST (NeuralForecast, tuned) & 1.129 & 0.061 & 1.000 & -0.076 & -0.277 & 0.106 & 0.507 & 0.495 & 1.000 & 1.000 \\
+HATCN-AF & 1.133 & 0.005 & 1.000 & -0.079 & -0.135 & -0.015 & 0.013 & 0.018 & 0.104 & 0.140 \\
+Informer (NeuralForecast, tuned) & 1.167 & 0.022 & 1.000 & -0.113 & -0.269 & 0.038 & 0.161 & 0.187 & 0.659 & 0.749 \\
+TimesNet (NeuralForecast, tuned) & 1.175 & 0.033 & 1.000 & -0.121 & -0.281 & 0.027 & 0.132 & 0.149 & 0.659 & 0.744 \\
+LSTM & 1.222 & 0.035 & 1.000 & -0.168 & -0.281 & -0.059 & 0.005 & 0.013 & 0.045 & 0.120 \\
+FluSight-style persistence (proxy) & 1.445 & 0.000 & 1.000 & -0.391 & -0.545 & -0.216 & 0.001 & 0.000 & 0.010 & 0.002 \\
+\hline
+\end{longtable}
+
+\begin{longtable}{llllllll}
+\caption{US CDC ILINet (HHS regions): reference selected configuration}\label{tab:S17}\\
+\hline
+model & fold & seed & input\_size & lr & val\_mse & fit\_seconds & selected \\\hline
+\endhead
+Informer & 2019-20 & 42 & 52 & 0.001 & 0.371 & 81.853 & True \\
+Informer & 2022-23 & 42 & 52 & 0.000 & 0.478 & 83.695 & True \\
+Informer & 2023-24 & 42 & 52 & 0.001 & 0.811 & 85.440 & True \\
+Informer & 2024-25 & 42 & 52 & 0.001 & 0.257 & 90.246 & True \\
+Informer & 2025-26 & 42 & 52 & 0.001 & 0.512 & 98.171 & True \\
+PatchTST & 2019-20 & 42 & 52 & 0.001 & 0.355 & 15.836 & True \\
+PatchTST & 2022-23 & 42 & 52 & 0.001 & 0.419 & 16.205 & True \\
+PatchTST & 2023-24 & 42 & 52 & 0.000 & 0.647 & 26.374 & True \\
+PatchTST & 2024-25 & 42 & 52 & 0.001 & 0.238 & 25.463 & True \\
+PatchTST & 2025-26 & 42 & 52 & 0.001 & 0.512 & 26.936 & True \\
+TimesNet & 2019-20 & 42 & 52 & 0.000 & 0.313 & 149.778 & True \\
+TimesNet & 2022-23 & 42 & 52 & 0.001 & 0.515 & 203.080 & True \\
+TimesNet & 2023-24 & 42 & 52 & 0.001 & 0.692 & 126.536 & True \\
+TimesNet & 2024-25 & 42 & 52 & 0.000 & 0.365 & 205.982 & True \\
+TimesNet & 2025-26 & 42 & 52 & 0.001 & 0.484 & 229.907 & True \\
+\hline
+\end{longtable}
+
+\begin{longtable}{lllllllllll}
+\caption{ECDC ERVISS (10 countries): per seed}\label{tab:S18}\\
+\hline
+seed & model & rmse & mae & r2 & mape\_pct & wape\_pct & n\_folds & n\_windows & mean\_rank\_over\_folds & worst\_fold\_rmse \\\hline
+\endhead
+42 & ElasticNet & 2.412 & 0.948 & 0.252 & 243567.080 & 61.163 & 2 & 971 & 10.000 & 2.882 \\
+42 & Extra Trees (tuned) & 2.198 & 0.818 & 0.379 & 517235.023 & 52.784 & 2 & 971 & 1.500 & 2.667 \\
+42 & FluSight-style persistence (proxy) & 2.545 & 0.945 & 0.168 & 395646.475 & 60.950 & 2 & 971 & 10.500 & 3.150 \\
+42 & Gradient Boosting & 2.303 & 0.843 & 0.318 & 714162.113 & 54.347 & 2 & 971 & 6.000 & 2.809 \\
+42 & HATCN-AF & 2.372 & 0.984 & 0.277 & 1621960.855 & 63.462 & 2 & 971 & 8.500 & 2.890 \\
+42 & HATCN-Ensemble & 2.218 & 0.813 & 0.368 & 668183.036 & 52.462 & 2 & 971 & 3.500 & 2.672 \\
+42 & HATCN-Ensemble (no GB) & 2.224 & 0.841 & 0.364 & 513675.336 & 54.264 & 2 & 971 & 4.500 & 2.672 \\
+42 & HATCN-R & 2.464 & 0.974 & 0.220 & 175922.044 & 62.822 & 2 & 971 & 11.000 & 2.969 \\
+42 & LSTM & 2.476 & 0.890 & 0.212 & 360332.664 & 57.376 & 2 & 971 & 7.000 & 3.110 \\
+42 & Random Forest & 2.267 & 0.889 & 0.340 & 921329.829 & 57.352 & 2 & 971 & 5.000 & 2.658 \\
+42 & Random Forest (tuned) & 2.224 & 0.839 & 0.365 & 625598.930 & 54.100 & 2 & 971 & 4.500 & 2.691 \\
+42 & Ridge & 2.408 & 0.951 & 0.255 & 251075.867 & 61.345 & 2 & 971 & 9.500 & 2.883 \\
+42 & Seasonal climatology & 2.499 & 0.932 & 0.198 & 506193.290 & 60.093 & 2 & 971 & 9.000 & 2.690 \\
+43 & ElasticNet & 2.412 & 0.948 & 0.252 & 243567.080 & 61.163 & 2 & 971 & 10.000 & 2.882 \\
+43 & Extra Trees (tuned) & 2.197 & 0.821 & 0.380 & 511538.398 & 52.975 & 2 & 971 & 2.000 & 2.676 \\
+43 & FluSight-style persistence (proxy) & 2.545 & 0.945 & 0.168 & 395646.475 & 60.950 & 2 & 971 & 10.500 & 3.150 \\
+43 & Gradient Boosting & 2.307 & 0.846 & 0.316 & 691513.264 & 54.542 & 2 & 971 & 7.000 & 2.814 \\
+43 & HATCN-AF & 2.256 & 0.829 & 0.346 & 746429.509 & 53.456 & 2 & 971 & 4.000 & 2.799 \\
+43 & HATCN-Ensemble & 2.245 & 0.829 & 0.352 & 517103.871 & 53.453 & 2 & 971 & 4.500 & 2.715 \\
+43 & HATCN-Ensemble (no GB) & 2.251 & 0.844 & 0.349 & 371516.326 & 54.416 & 2 & 971 & 6.000 & 2.715 \\
+43 & HATCN-R & 2.461 & 0.945 & 0.221 & 184670.927 & 60.929 & 2 & 971 & 11.500 & 2.939 \\
+43 & LSTM & 2.470 & 0.891 & 0.216 & 367653.832 & 57.463 & 2 & 971 & 7.500 & 3.105 \\
+43 & Random Forest & 2.269 & 0.892 & 0.338 & 846164.526 & 57.553 & 2 & 971 & 5.000 & 2.668 \\
+43 & Random Forest (tuned) & 2.242 & 0.846 & 0.354 & 619755.783 & 54.584 & 2 & 971 & 4.500 & 2.710 \\
+43 & Ridge & 2.408 & 0.951 & 0.255 & 251075.867 & 61.345 & 2 & 971 & 10.000 & 2.883 \\
+43 & Seasonal climatology & 2.499 & 0.932 & 0.198 & 506193.290 & 60.093 & 2 & 971 & 8.000 & 2.690 \\
+44 & ElasticNet & 2.412 & 0.948 & 0.252 & 243567.080 & 61.163 & 2 & 971 & 10.000 & 2.882 \\
+44 & Extra Trees (tuned) & 2.235 & 0.832 & 0.358 & 524261.332 & 53.647 & 2 & 971 & 4.000 & 2.744 \\
+44 & FluSight-style persistence (proxy) & 2.545 & 0.945 & 0.168 & 395646.475 & 60.950 & 2 & 971 & 10.000 & 3.150 \\
+44 & Gradient Boosting & 2.308 & 0.849 & 0.315 & 786525.489 & 54.741 & 2 & 971 & 7.000 & 2.808 \\
+44 & HATCN-AF & 2.221 & 0.846 & 0.366 & 453430.780 & 54.559 & 2 & 971 & 4.000 & 2.754 \\
+44 & HATCN-Ensemble & 2.243 & 0.822 & 0.353 & 657950.308 & 52.983 & 2 & 971 & 4.500 & 2.704 \\
+44 & HATCN-Ensemble (no GB) & 2.273 & 0.866 & 0.336 & 482554.314 & 55.873 & 2 & 971 & 6.000 & 2.704 \\
+44 & HATCN-R & 2.484 & 0.980 & 0.207 & 172058.098 & 63.217 & 2 & 971 & 12.000 & 2.994 \\
+44 & LSTM & 2.371 & 0.860 & 0.278 & 258594.618 & 55.486 & 2 & 971 & 7.500 & 2.931 \\
+44 & Random Forest & 2.257 & 0.885 & 0.345 & 822392.625 & 57.061 & 2 & 971 & 5.500 & 2.665 \\
+44 & Random Forest (tuned) & 2.195 & 0.844 & 0.381 & 754549.831 & 54.452 & 2 & 971 & 2.000 & 2.655 \\
+44 & Ridge & 2.408 & 0.951 & 0.255 & 251075.867 & 61.345 & 2 & 971 & 10.000 & 2.883 \\
+44 & Seasonal climatology & 2.499 & 0.932 & 0.198 & 506193.290 & 60.093 & 2 & 971 & 8.000 & 2.690 \\
+\hline
+\end{longtable}
+
+\begin{longtable}{llll}
+\caption{ECDC ERVISS (10 countries): per fold}\label{tab:S19}\\
+\hline
+model & 2024-25 & 2025-26 & mean\_over\_folds \\\hline
+\endhead
+Extra Trees (tuned) & 1.567 & 2.696 & 2.131 \\
+Random Forest (tuned) & 1.614 & 2.685 & 2.150 \\
+HATCN-Ensemble & 1.636 & 2.697 & 2.167 \\
+HATCN-Ensemble (no GB) & 1.674 & 2.697 & 2.186 \\
+HATCN-AF & 1.566 & 2.814 & 2.190 \\
+Random Forest & 1.768 & 2.663 & 2.215 \\
+Gradient Boosting & 1.639 & 2.810 & 2.225 \\
+LSTM & 1.593 & 3.048 & 2.321 \\
+Ridge & 1.800 & 2.883 & 2.342 \\
+ElasticNet & 1.811 & 2.882 & 2.347 \\
+HATCN-R & 1.828 & 2.968 & 2.398 \\
+FluSight-style persistence (proxy) & 1.721 & 3.150 & 2.436 \\
+Seasonal climatology & 2.287 & 2.690 & 2.489 \\
+\hline
+\end{longtable}
+
+\begin{longtable}{lll}
+\caption{ECDC ERVISS (10 countries): per fold sd over seeds}\label{tab:S20}\\
+\hline
+model & 2024-25 & 2025-26 \\\hline
+\endhead
+ElasticNet & 0.000 & 0.000 \\
+Extra Trees (tuned) & 0.017 & 0.042 \\
+FluSight-style persistence (proxy) & 0.000 & 0.000 \\
+Gradient Boosting & 0.009 & 0.003 \\
+HATCN-AF & 0.106 & 0.069 \\
+HATCN-Ensemble & 0.009 & 0.023 \\
+HATCN-Ensemble (no GB) & 0.045 & 0.023 \\
+HATCN-R & 0.021 & 0.028 \\
+LSTM & 0.015 & 0.102 \\
+Random Forest & 0.018 & 0.005 \\
+Random Forest (tuned) & 0.019 & 0.028 \\
+Ridge & 0.000 & 0.000 \\
+Seasonal climatology & 0.000 & 0.000 \\
+\hline
+\end{longtable}
+
+\begin{longtable}{llllll}
+\caption{ECDC ERVISS (10 countries): seed variability tests}\label{tab:S22}\\
+\hline
+model & n\_fold\_seed\_pairs & ensemble\_minus\_model\_rmse & welch\_t & welch\_p & shapiro\_p\_of\_differences \\\hline
+\endhead
+Seasonal climatology & 6 & -0.322 & -1.269 & 0.249 & 0.009 \\
+FluSight-style persistence (proxy) & 6 & -0.269 & -0.676 & 0.516 & 0.017 \\
+HATCN-R & 6 & -0.231 & -0.664 & 0.522 & 0.237 \\
+ElasticNet & 6 & -0.180 & -0.535 & 0.604 & 0.111 \\
+Ridge & 6 & -0.175 & -0.517 & 0.617 & 0.163 \\
+LSTM & 6 & -0.154 & -0.382 & 0.711 & 0.081 \\
+Gradient Boosting & 6 & -0.058 & -0.165 & 0.872 & 0.053 \\
+Random Forest & 6 & -0.049 & -0.158 & 0.878 & 0.116 \\
+Extra Trees (tuned) & 6 & 0.035 & 0.101 & 0.921 & 0.896 \\
+HATCN-AF & 6 & -0.023 & -0.064 & 0.950 & 0.563 \\
+HATCN-Ensemble (no GB) & 6 & -0.019 & -0.058 & 0.955 & 0.005 \\
+Random Forest (tuned) & 6 & 0.017 & 0.050 & 0.961 & 0.461 \\
+\hline
+\end{longtable}
+
+\begin{longtable}{lllllll}
+\caption{ECDC ERVISS (10 countries): per region}\label{tab:S23}\\
+\hline
+region & model & n\_windows\_mean & rmse\_mean & rmse\_sd & mae\_mean & r2\_mean \\\hline
+\endhead
+Belgium & ElasticNet & 49.000 & 1.077 & 0.083 & 0.694 & 0.060 \\
+Belgium & Extra Trees (tuned) & 49.000 & 1.017 & 0.322 & 0.612 & 0.361 \\
+Belgium & FluSight-style persistence (proxy) & 49.000 & 1.232 & 0.444 & 0.734 & 0.103 \\
+Belgium & Gradient Boosting & 49.000 & 1.011 & 0.351 & 0.626 & 0.388 \\
+Belgium & HATCN-AF & 49.000 & 1.070 & 0.337 & 0.656 & 0.289 \\
+Belgium & HATCN-Ensemble & 49.000 & 1.030 & 0.320 & 0.642 & 0.340 \\
+Belgium & HATCN-Ensemble (no GB) & 49.000 & 0.983 & 0.269 & 0.585 & 0.375 \\
+Belgium & HATCN-Ensemble (single config) & 49.000 & 0.752 & 0.059 & 0.510 & 0.153 \\
+Belgium & HATCN-R & 49.000 & 0.925 & 0.290 & 0.594 & 0.451 \\
+Belgium & LSTM & 49.000 & 1.140 & 0.409 & 0.690 & 0.230 \\
+Belgium & Random Forest & 49.000 & 1.047 & 0.359 & 0.647 & 0.340 \\
+Belgium & Random Forest (tuned) & 49.000 & 1.045 & 0.377 & 0.624 & 0.354 \\
+Belgium & Ridge & 49.000 & 1.073 & 0.068 & 0.696 & 0.052 \\
+Belgium & Seasonal climatology & 49.000 & 1.070 & 0.388 & 0.604 & 0.324 \\
+Denmark & ElasticNet & 49.000 & 0.452 & 0.103 & 0.379 & -0.305 \\
+Denmark & Extra Trees (tuned) & 49.000 & 0.353 & 0.021 & 0.274 & 0.196 \\
+Denmark & FluSight-style persistence (proxy) & 49.000 & 0.356 & 0.016 & 0.268 & 0.183 \\
+Denmark & Gradient Boosting & 49.000 & 0.348 & 0.027 & 0.265 & 0.221 \\
+Denmark & HATCN-AF & 49.000 & 0.402 & 0.069 & 0.312 & -0.041 \\
+Denmark & HATCN-Ensemble & 49.000 & 0.352 & 0.023 & 0.271 & 0.204 \\
+Denmark & HATCN-Ensemble (no GB) & 49.000 & 0.391 & 0.072 & 0.314 & 0.022 \\
+Denmark & HATCN-Ensemble (single config) & 49.000 & 0.334 & 0.021 & 0.264 & 0.153 \\
+Denmark & HATCN-R & 49.000 & 0.472 & 0.083 & 0.381 & -0.462 \\
+Denmark & LSTM & 49.000 & 0.367 & 0.029 & 0.282 & 0.136 \\
+Denmark & Random Forest & 49.000 & 0.365 & 0.016 & 0.285 & 0.136 \\
+Denmark & Random Forest (tuned) & 49.000 & 0.369 & 0.011 & 0.290 & 0.118 \\
+Denmark & Ridge & 49.000 & 0.460 & 0.110 & 0.388 & -0.356 \\
+Denmark & Seasonal climatology & 49.000 & 0.336 & 0.017 & 0.252 & 0.252 \\
+Estonia & ElasticNet & 44.500 & 0.465 & 0.060 & 0.364 & 0.370 \\
+Estonia & Extra Trees (tuned) & 44.500 & 0.492 & 0.034 & 0.344 & 0.252 \\
+Estonia & FluSight-style persistence (proxy) & 44.500 & 0.490 & 0.031 & 0.363 & 0.292 \\
+Estonia & Gradient Boosting & 44.500 & 0.463 & 0.011 & 0.334 & 0.361 \\
+Estonia & HATCN-AF & 44.500 & 0.535 & 0.041 & 0.391 & 0.139 \\
+Estonia & HATCN-Ensemble & 44.500 & 0.459 & 0.013 & 0.331 & 0.373 \\
+Estonia & HATCN-Ensemble (no GB) & 44.500 & 0.457 & 0.017 & 0.343 & 0.377 \\
+Estonia & HATCN-Ensemble (single config) & 49.000 & 0.476 & 0.015 & 0.366 & 0.455 \\
+Estonia & HATCN-R & 44.500 & 0.550 & 0.141 & 0.414 & 0.122 \\
+Estonia & LSTM & 44.500 & 0.492 & 0.009 & 0.346 & 0.267 \\
+Estonia & Random Forest & 44.500 & 0.510 & 0.065 & 0.365 & 0.170 \\
+Estonia & Random Forest (tuned) & 44.500 & 0.515 & 0.050 & 0.362 & 0.167 \\
+Estonia & Ridge & 44.500 & 0.480 & 0.069 & 0.373 & 0.332 \\
+Estonia & Seasonal climatology & 44.500 & 0.417 & 0.003 & 0.299 & 0.479 \\
+Finland & ElasticNet & 49.000 & 3.132 & 0.627 & 1.741 & 0.182 \\
+Finland & Extra Trees (tuned) & 49.000 & 2.403 & 0.253 & 1.373 & 0.521 \\
+Finland & FluSight-style persistence (proxy) & 49.000 & 2.618 & 0.347 & 1.569 & 0.431 \\
+Finland & Gradient Boosting & 49.000 & 2.597 & 0.230 & 1.432 & 0.440 \\
+Finland & HATCN-AF & 49.000 & 2.583 & 0.363 & 1.534 & 0.446 \\
+Finland & HATCN-Ensemble & 49.000 & 2.534 & 0.169 & 1.373 & 0.466 \\
+Finland & HATCN-Ensemble (no GB) & 49.000 & 2.531 & 0.176 & 1.398 & 0.467 \\
+Finland & HATCN-Ensemble (single config) & 49.000 & 2.750 & 0.093 & 1.573 & 0.436 \\
+Finland & HATCN-R & 49.000 & 3.254 & 0.719 & 1.830 & 0.114 \\
+Finland & LSTM & 49.000 & 2.448 & 0.357 & 1.429 & 0.502 \\
+Finland & Random Forest & 49.000 & 2.633 & 0.297 & 1.509 & 0.425 \\
+Finland & Random Forest (tuned) & 49.000 & 2.498 & 0.335 & 1.374 & 0.482 \\
+Finland & Ridge & 49.000 & 3.123 & 0.640 & 1.739 & 0.186 \\
+Finland & Seasonal climatology & 49.000 & 3.230 & 0.585 & 1.836 & 0.067 \\
+Greece & ElasticNet & 49.000 & 0.433 & 0.102 & 0.382 & 0.266 \\
+Greece & Extra Trees (tuned) & 49.000 & 0.314 & 0.027 & 0.236 & 0.664 \\
+Greece & FluSight-style persistence (proxy) & 49.000 & 0.384 & 0.010 & 0.266 & 0.482 \\
+Greece & Gradient Boosting & 49.000 & 0.320 & 0.006 & 0.231 & 0.640 \\
+Greece & HATCN-AF & 49.000 & 0.426 & 0.158 & 0.307 & 0.351 \\
+Greece & HATCN-Ensemble & 49.000 & 0.310 & 0.019 & 0.234 & 0.664 \\
+Greece & HATCN-Ensemble (no GB) & 49.000 & 0.319 & 0.023 & 0.253 & 0.647 \\
+Greece & HATCN-Ensemble (single config) & 49.000 & 0.317 & 0.065 & 0.252 & 0.574 \\
+Greece & HATCN-R & 49.000 & 0.414 & 0.078 & 0.348 & 0.365 \\
+Greece & LSTM & 49.000 & 0.328 & 0.020 & 0.227 & 0.620 \\
+Greece & Random Forest & 49.000 & 0.341 & 0.071 & 0.244 & 0.606 \\
+Greece & Random Forest (tuned) & 49.000 & 0.339 & 0.063 & 0.245 & 0.612 \\
+Greece & Ridge & 49.000 & 0.437 & 0.099 & 0.384 & 0.257 \\
+Greece & Seasonal climatology & 49.000 & 0.452 & 0.049 & 0.317 & 0.307 \\
+Ireland & ElasticNet & 49.000 & 1.177 & 0.007 & 0.929 & 0.219 \\
+Ireland & Extra Trees (tuned) & 49.000 & 0.931 & 0.076 & 0.529 & 0.529 \\
+Ireland & FluSight-style persistence (proxy) & 49.000 & 1.323 & 0.195 & 0.697 & 0.074 \\
+Ireland & Gradient Boosting & 49.000 & 0.986 & 0.216 & 0.558 & 0.494 \\
+Ireland & HATCN-AF & 49.000 & 0.981 & 0.212 & 0.629 & 0.412 \\
+Ireland & HATCN-Ensemble & 49.000 & 0.923 & 0.149 & 0.534 & 0.550 \\
+Ireland & HATCN-Ensemble (no GB) & 49.000 & 1.018 & 0.080 & 0.680 & 0.426 \\
+Ireland & HATCN-Ensemble (single config) & 49.000 & 1.111 & 0.133 & 0.569 & 0.500 \\
+Ireland & HATCN-R & 49.000 & 1.216 & 0.095 & 0.866 & 0.194 \\
+Ireland & LSTM & 49.000 & 1.166 & 0.203 & 0.614 & 0.266 \\
+\hline
+\end{longtable}
+
+\begin{longtable}{llllll}
+\caption{ECDC ERVISS (10 countries): per horizon}\label{tab:S24}\\
+\hline
+model & horizon & rmse\_mean & rmse\_sd & mae\_mean & r2\_mean \\\hline
+\endhead
+ElasticNet & 1 & 1.709 & 0.479 & 0.685 & 0.623 \\
+ElasticNet & 2 & 2.259 & 0.595 & 0.916 & 0.342 \\
+ElasticNet & 3 & 2.584 & 0.626 & 1.058 & 0.139 \\
+ElasticNet & 4 & 2.706 & 0.637 & 1.133 & 0.055 \\
+Extra Trees (tuned) & 1 & 1.605 & 0.483 & 0.617 & 0.667 \\
+Extra Trees (tuned) & 2 & 2.039 & 0.619 & 0.790 & 0.463 \\
+Extra Trees (tuned) & 3 & 2.303 & 0.684 & 0.906 & 0.317 \\
+Extra Trees (tuned) & 4 & 2.476 & 0.672 & 0.981 & 0.210 \\
+FluSight-style persistence (proxy) & 1 & 1.716 & 0.641 & 0.655 & 0.617 \\
+FluSight-style persistence (proxy) & 2 & 2.251 & 0.809 & 0.876 & 0.343 \\
+FluSight-style persistence (proxy) & 3 & 2.645 & 0.864 & 1.050 & 0.097 \\
+FluSight-style persistence (proxy) & 4 & 2.947 & 0.821 & 1.196 & -0.119 \\
+Gradient Boosting & 1 & 1.675 & 0.452 & 0.626 & 0.638 \\
+Gradient Boosting & 2 & 2.138 & 0.632 & 0.810 & 0.410 \\
+Gradient Boosting & 3 & 2.402 & 0.723 & 0.931 & 0.256 \\
+Gradient Boosting & 4 & 2.579 & 0.724 & 1.013 & 0.143 \\
+HATCN-AF & 1 & 1.646 & 0.471 & 0.659 & 0.649 \\
+HATCN-AF & 2 & 2.111 & 0.676 & 0.875 & 0.423 \\
+HATCN-AF & 3 & 2.341 & 0.790 & 0.955 & 0.291 \\
+HATCN-AF & 4 & 2.554 & 0.783 & 1.052 & 0.159 \\
+HATCN-Ensemble & 1 & 1.657 & 0.438 & 0.611 & 0.645 \\
+HATCN-Ensemble & 2 & 2.097 & 0.587 & 0.792 & 0.433 \\
+HATCN-Ensemble & 3 & 2.345 & 0.662 & 0.907 & 0.292 \\
+HATCN-Ensemble & 4 & 2.475 & 0.618 & 0.973 & 0.210 \\
+HATCN-Ensemble (no GB) & 1 & 1.659 & 0.436 & 0.629 & 0.645 \\
+HATCN-Ensemble (no GB) & 2 & 2.191 & 0.486 & 0.873 & 0.379 \\
+HATCN-Ensemble (no GB) & 3 & 2.377 & 0.638 & 0.943 & 0.270 \\
+HATCN-Ensemble (no GB) & 4 & 2.426 & 0.673 & 0.955 & 0.242 \\
+HATCN-Ensemble (single config) & 1 & 2.047 & 0.038 & 0.662 & 0.569 \\
+HATCN-Ensemble (single config) & 2 & 2.608 & 0.059 & 0.870 & 0.300 \\
+HATCN-Ensemble (single config) & 3 & 2.917 & 0.052 & 1.010 & 0.126 \\
+HATCN-Ensemble (single config) & 4 & 3.052 & 0.039 & 1.064 & 0.044 \\
+HATCN-R & 1 & 1.755 & 0.491 & 0.698 & 0.603 \\
+HATCN-R & 2 & 2.329 & 0.636 & 0.931 & 0.301 \\
+HATCN-R & 3 & 2.649 & 0.673 & 1.083 & 0.096 \\
+HATCN-R & 4 & 2.735 & 0.682 & 1.152 & 0.036 \\
+LSTM & 1 & 1.659 & 0.641 & 0.621 & 0.641 \\
+LSTM & 2 & 2.159 & 0.817 & 0.823 & 0.393 \\
+LSTM & 3 & 2.521 & 0.881 & 0.977 & 0.177 \\
+LSTM & 4 & 2.785 & 0.853 & 1.097 & -0.000 \\
+Random Forest & 1 & 1.693 & 0.396 & 0.669 & 0.629 \\
+Random Forest & 2 & 2.157 & 0.480 & 0.868 & 0.399 \\
+Random Forest & 3 & 2.401 & 0.535 & 0.986 & 0.255 \\
+Random Forest & 4 & 2.520 & 0.540 & 1.032 & 0.179 \\
+Random Forest (tuned) & 1 & 1.636 & 0.475 & 0.632 & 0.654 \\
+Random Forest (tuned) & 2 & 2.075 & 0.578 & 0.816 & 0.445 \\
+Random Forest (tuned) & 3 & 2.324 & 0.636 & 0.931 & 0.304 \\
+Random Forest (tuned) & 4 & 2.470 & 0.644 & 0.992 & 0.214 \\
+Ridge & 1 & 1.709 & 0.474 & 0.689 & 0.623 \\
+Ridge & 2 & 2.259 & 0.598 & 0.921 & 0.342 \\
+Ridge & 3 & 2.575 & 0.638 & 1.059 & 0.145 \\
+Ridge & 4 & 2.697 & 0.649 & 1.134 & 0.062 \\
+Seasonal climatology & 1 & 2.490 & 0.219 & 0.936 & 0.174 \\
+Seasonal climatology & 2 & 2.488 & 0.221 & 0.930 & 0.176 \\
+Seasonal climatology & 3 & 2.488 & 0.221 & 0.931 & 0.177 \\
+Seasonal climatology & 4 & 2.489 & 0.220 & 0.933 & 0.177 \\
+\hline
+\end{longtable}
+
+\begin{longtable}{lllllllll}
+\caption{ECDC ERVISS (10 countries): pooled all models}\label{tab:S25}\\
+\hline
+model & pooled\_rmse\_mean & pooled\_rmse\_sd & pooled\_mae\_mean & pooled\_wape\_mean & pooled\_r2\_mean & mean\_rank\_over\_folds & worst\_fold\_rmse & n\_seeds \\\hline
+\endhead
+Extra Trees (tuned) & 2.210 & 0.021 & 0.824 & 53.135 & 0.372 & 2.500 & 2.696 & 3 \\
+Random Forest (tuned) & 2.220 & 0.024 & 0.843 & 54.379 & 0.366 & 3.667 & 2.685 & 3 \\
+HATCN-Ensemble & 2.235 & 0.015 & 0.821 & 52.966 & 0.358 & 4.167 & 2.697 & 3 \\
+HATCN-Ensemble (no GB) & 2.249 & 0.024 & 0.851 & 54.851 & 0.350 & 5.500 & 2.697 & 3 \\
+Random Forest & 2.264 & 0.006 & 0.889 & 57.322 & 0.341 & 5.167 & 2.663 & 3 \\
+HATCN-AF & 2.283 & 0.079 & 0.886 & 57.159 & 0.330 & 5.500 & 2.814 & 3 \\
+Gradient Boosting & 2.306 & 0.003 & 0.846 & 54.543 & 0.317 & 6.667 & 2.810 & 3 \\
+Ridge & 2.408 & 0.000 & 0.951 & 61.345 & 0.255 & 9.833 & 2.883 & 3 \\
+ElasticNet & 2.412 & 0.000 & 0.948 & 61.163 & 0.252 & 10.000 & 2.882 & 3 \\
+LSTM & 2.439 & 0.059 & 0.880 & 56.775 & 0.235 & 7.333 & 3.048 & 3 \\
+HATCN-R & 2.470 & 0.012 & 0.966 & 62.323 & 0.216 & 11.500 & 2.968 & 3 \\
+Seasonal climatology & 2.499 & 0.000 & 0.932 & 60.093 & 0.198 & 8.333 & 2.690 & 3 \\
+FluSight-style persistence (proxy) & 2.545 & 0.000 & 0.945 & 60.950 & 0.168 & 10.333 & 3.150 & 3 \\
+\hline
+\end{longtable}
+
+\begin{longtable}{lllllllll}
+\caption{ECDC ERVISS (10 countries): ensemble variants}\label{tab:S26}\\
+\hline
+model & pooled\_rmse\_mean & pooled\_rmse\_sd & pooled\_mae\_mean & pooled\_wape\_mean & pooled\_r2\_mean & mean\_rank\_over\_folds & worst\_fold\_rmse & n\_seeds \\\hline
+\endhead
+HATCN-Ensemble & 2.235 & 0.015 & 0.821 & 52.966 & 0.358 & 4.167 & 2.697 & 3 \\
+HATCN-Ensemble (no GB) & 2.249 & 0.024 & 0.851 & 54.851 & 0.350 & 5.500 & 2.697 & 3 \\
+Ridge & 2.408 & 0.000 & 0.951 & 61.345 & 0.255 & 9.833 & 2.883 & 3 \\
+\hline
+\end{longtable}
+
+\begin{longtable}{llll}
+\caption{ECDC ERVISS (10 countries): candidate sets}\label{tab:S27}\\
+\hline
+candidate\_set & rmse\_mean\_over\_lambda & rmse\_best\_lambda & experts\_in\_set \\\hline
+\endhead
+E1\_AF\_LSTM\_Ridge & 2.147 & 2.090 & AF + LSTM + Ridge \\
+E3\_AF\_LSTM\_Ridge\_RF & 2.106 & 2.093 & AF + LSTM + Ridge + RF \\
+E2\_AF\_LSTM\_RF & 2.102 & 2.094 & AF + LSTM + RF \\
+E6\_AF\_LSTM\_EN\_RF & 2.113 & 2.097 & AF + LSTM + EN + RF \\
+E17\_RT\_ET\_AF\_EN & 2.116 & 2.112 & RT + ET + AF + EN \\
+E16\_RT\_ET\_R & 2.126 & 2.122 & RT + ET + R \\
+E18\_RT\_R\_Ridge & 2.145 & 2.133 & RT + R + Ridge \\
+E5\_AF\_LSTM\_Ridge\_RF\_GB & 2.149 & 2.142 & AF + LSTM + Ridge + RF + GB \\
+E8\_AF\_LSTM\_Ridge\_EN\_RF\_GB & 2.150 & 2.143 & AF + LSTM + Ridge + EN + RF + GB \\
+E7\_AF\_LSTM\_EN\_RF\_GB & 2.150 & 2.143 & AF + LSTM + EN + RF + GB \\
+E13\_R\_EN\_RF\_GB & 2.164 & 2.159 & R + EN + RF + GB \\
+E4\_AF\_Ridge\_RF\_GB & 2.164 & 2.162 & AF + Ridge + RF + GB \\
+E14\_R\_AF\_EN\_RF\_GB & 2.166 & 2.164 & R + AF + EN + RF + GB \\
+E12\_R\_RF\_GB & 2.171 & 2.169 & R + RF + GB \\
+E11\_R\_EN\_RF & 2.200 & 2.182 & R + EN + RF \\
+E10b\_R\_Ridge & 2.355 & 2.355 & R + Ridge \\
+E10\_R\_EN & 2.355 & 2.355 & R + EN \\
+\hline
+\end{longtable}
+
+\begin{longtable}{lllll}
+\caption{ECDC ERVISS (10 countries): candidate sets by lambda}\label{tab:S28}\\
+\hline
+candidate\_set & 0.0 & 0.25 & 0.5 & 0.75 \\\hline
+\endhead
+E10\_R\_EN & 2.355 & 2.355 & 2.355 & 2.355 \\
+E10b\_R\_Ridge & 2.355 & 2.355 & 2.355 & 2.356 \\
+E11\_R\_EN\_RF & 2.182 & 2.191 & 2.205 & 2.223 \\
+E12\_R\_RF\_GB & 2.170 & 2.169 & 2.171 & 2.173 \\
+E13\_R\_EN\_RF\_GB & 2.159 & 2.162 & 2.165 & 2.170 \\
+E14\_R\_AF\_EN\_RF\_GB & 2.164 & 2.164 & 2.165 & 2.170 \\
+E16\_RT\_ET\_R & 2.131 & 2.123 & 2.122 & 2.129 \\
+E17\_RT\_ET\_AF\_EN & 2.115 & 2.112 & 2.114 & 2.122 \\
+E18\_RT\_R\_Ridge & 2.133 & 2.136 & 2.146 & 2.163 \\
+E1\_AF\_LSTM\_Ridge & 2.090 & 2.118 & 2.162 & 2.221 \\
+E2\_AF\_LSTM\_RF & 2.117 & 2.100 & 2.094 & 2.099 \\
+E3\_AF\_LSTM\_Ridge\_RF & 2.095 & 2.093 & 2.106 & 2.130 \\
+E4\_AF\_Ridge\_RF\_GB & 2.162 & 2.162 & 2.164 & 2.169 \\
+E5\_AF\_LSTM\_Ridge\_RF\_GB & 2.142 & 2.144 & 2.150 & 2.161 \\
+E6\_AF\_LSTM\_EN\_RF & 2.097 & 2.098 & 2.114 & 2.145 \\
+E7\_AF\_LSTM\_EN\_RF\_GB & 2.143 & 2.144 & 2.151 & 2.161 \\
+E8\_AF\_LSTM\_Ridge\_EN\_RF\_GB & 2.143 & 2.144 & 2.150 & 2.161 \\
+\hline
+\end{longtable}
+
+\begin{longtable}{llll}
+\caption{ECDC ERVISS (10 countries): selection frequency}\label{tab:S29}\\
+\hline
+variant & horizon & configuration & count \\\hline
+\endhead
+HATCN-Ensemble & 1 & E12\_R\_RF\_GB|lam=0.75 & 3 \\
+HATCN-Ensemble & 1 & E16\_RT\_ET\_R|lam=0.75 & 2 \\
+HATCN-Ensemble & 1 & E1\_AF\_LSTM\_Ridge|lam=0.25 & 1 \\
+HATCN-Ensemble & 2 & E12\_R\_RF\_GB|lam=0.75 & 3 \\
+HATCN-Ensemble & 2 & E17\_RT\_ET\_AF\_EN|lam=0.75 & 2 \\
+HATCN-Ensemble & 2 & E1\_AF\_LSTM\_Ridge|lam=0 & 1 \\
+HATCN-Ensemble & 3 & E12\_R\_RF\_GB|lam=0.75 & 3 \\
+HATCN-Ensemble & 3 & E17\_RT\_ET\_AF\_EN|lam=0.75 & 2 \\
+HATCN-Ensemble & 3 & E1\_AF\_LSTM\_Ridge|lam=0 & 1 \\
+HATCN-Ensemble & 4 & E12\_R\_RF\_GB|lam=0.75 & 3 \\
+HATCN-Ensemble & 4 & E17\_RT\_ET\_AF\_EN|lam=0.75 & 2 \\
+HATCN-Ensemble & 4 & E18\_RT\_R\_Ridge|lam=0.75 & 1 \\
+HATCN-Ensemble (no GB) & 1 & E11\_R\_EN\_RF|lam=0 & 3 \\
+HATCN-Ensemble (no GB) & 1 & E16\_RT\_ET\_R|lam=0.75 & 2 \\
+HATCN-Ensemble (no GB) & 1 & E1\_AF\_LSTM\_Ridge|lam=0.25 & 1 \\
+HATCN-Ensemble (no GB) & 2 & E10b\_R\_Ridge|lam=0.75 & 3 \\
+HATCN-Ensemble (no GB) & 2 & E17\_RT\_ET\_AF\_EN|lam=0.75 & 2 \\
+HATCN-Ensemble (no GB) & 2 & E1\_AF\_LSTM\_Ridge|lam=0 & 1 \\
+HATCN-Ensemble (no GB) & 3 & E10b\_R\_Ridge|lam=0.75 & 1 \\
+HATCN-Ensemble (no GB) & 3 & E16\_RT\_ET\_R|lam=0 & 1 \\
+HATCN-Ensemble (no GB) & 3 & E17\_RT\_ET\_AF\_EN|lam=0 & 1 \\
+HATCN-Ensemble (no GB) & 3 & E17\_RT\_ET\_AF\_EN|lam=0.75 & 2 \\
+HATCN-Ensemble (no GB) & 3 & E1\_AF\_LSTM\_Ridge|lam=0 & 1 \\
+HATCN-Ensemble (no GB) & 4 & E17\_RT\_ET\_AF\_EN|lam=0 & 2 \\
+HATCN-Ensemble (no GB) & 4 & E17\_RT\_ET\_AF\_EN|lam=0.75 & 2 \\
+HATCN-Ensemble (no GB) & 4 & E18\_RT\_R\_Ridge|lam=0 & 1 \\
+HATCN-Ensemble (no GB) & 4 & E18\_RT\_R\_Ridge|lam=0.75 & 1 \\
+HATCN-Ensemble (single config) & 1 & E17\_RT\_ET\_AF\_EN|lam=0.75 & 1 \\
+HATCN-Ensemble (single config) & 1 & E18\_RT\_R\_Ridge|lam=0.75 & 1 \\
+HATCN-Ensemble (single config) & 1 & E1\_AF\_LSTM\_Ridge|lam=0 & 1 \\
+HATCN-Ensemble (single config) & 2 & E17\_RT\_ET\_AF\_EN|lam=0.75 & 1 \\
+HATCN-Ensemble (single config) & 2 & E18\_RT\_R\_Ridge|lam=0.75 & 1 \\
+HATCN-Ensemble (single config) & 2 & E1\_AF\_LSTM\_Ridge|lam=0 & 1 \\
+HATCN-Ensemble (single config) & 3 & E17\_RT\_ET\_AF\_EN|lam=0.75 & 1 \\
+HATCN-Ensemble (single config) & 3 & E18\_RT\_R\_Ridge|lam=0.75 & 1 \\
+HATCN-Ensemble (single config) & 3 & E1\_AF\_LSTM\_Ridge|lam=0 & 1 \\
+HATCN-Ensemble (single config) & 4 & E17\_RT\_ET\_AF\_EN|lam=0.75 & 1 \\
+HATCN-Ensemble (single config) & 4 & E18\_RT\_R\_Ridge|lam=0.75 & 1 \\
+HATCN-Ensemble (single config) & 4 & E1\_AF\_LSTM\_Ridge|lam=0 & 1 \\
+\hline
+\end{longtable}
+
+\begin{longtable}{lllllll}
+\caption{ECDC ERVISS (10 countries): fusion lambda path}\label{tab:S30}\\
+\hline
+fold & seed & horizon & split & lambda\_star & lambda\_selected & disagreement\_E\_fw\_minus\_fa\_sq \\\hline
+\endhead
+2024-25 & 42 & 1 & validation (in-sample) & 0.008 & 0.750 & 0.015 \\
+2024-25 & 42 & 1 & test & 0.000 & 0.750 & 0.021 \\
+2024-25 & 42 & 2 & validation (in-sample) & 0.012 & 0.750 & 0.012 \\
+2024-25 & 42 & 2 & test & 0.693 & 0.750 & 0.018 \\
+2024-25 & 42 & 3 & validation (in-sample) & 0.012 & 0.750 & 0.012 \\
+2024-25 & 42 & 3 & test & 0.217 & 0.750 & 0.026 \\
+2024-25 & 42 & 4 & validation (in-sample) & 0.008 & 0.750 & 0.011 \\
+2024-25 & 42 & 4 & test & 0.000 & 0.750 & 0.023 \\
+2024-25 & 43 & 1 & validation (in-sample) & 0.008 & 0.750 & 0.015 \\
+2024-25 & 43 & 1 & test & 0.472 & 0.750 & 0.023 \\
+2024-25 & 43 & 2 & validation (in-sample) & 0.016 & 0.750 & 0.010 \\
+2024-25 & 43 & 2 & test & 1.000 & 0.750 & 0.017 \\
+2024-25 & 43 & 3 & validation (in-sample) & 0.011 & 0.750 & 0.015 \\
+2024-25 & 43 & 3 & test & 0.797 & 0.750 & 0.032 \\
+2024-25 & 43 & 4 & validation (in-sample) & 0.006 & 0.750 & 0.019 \\
+2024-25 & 43 & 4 & test & 0.000 & 0.750 & 0.043 \\
+2024-25 & 44 & 1 & validation (in-sample) & 0.007 & 0.750 & 0.017 \\
+2024-25 & 44 & 1 & test & 0.000 & 0.750 & 0.023 \\
+2024-25 & 44 & 2 & validation (in-sample) & 0.010 & 0.750 & 0.013 \\
+2024-25 & 44 & 2 & test & 0.376 & 0.750 & 0.018 \\
+2024-25 & 44 & 3 & validation (in-sample) & 0.015 & 0.750 & 0.010 \\
+2024-25 & 44 & 3 & test & 0.493 & 0.750 & 0.020 \\
+2024-25 & 44 & 4 & validation (in-sample) & 0.009 & 0.750 & 0.009 \\
+2024-25 & 44 & 4 & test & 0.000 & 0.750 & 0.019 \\
+2025-26 & 42 & 1 & validation (in-sample) & 0.000 & 0.250 & 0.154 \\
+2025-26 & 42 & 1 & test & 0.590 & 0.250 & 0.180 \\
+2025-26 & 42 & 2 & validation (in-sample) & 0.053 & 0.750 & 0.001 \\
+2025-26 & 42 & 2 & test & 1.000 & 0.750 & 0.002 \\
+2025-26 & 42 & 3 & validation (in-sample) & 0.000 & 0.750 & 0.000 \\
+2025-26 & 42 & 3 & test & 0.000 & 0.750 & 0.000 \\
+2025-26 & 42 & 4 & validation (in-sample) & 0.020 & 0.750 & 0.002 \\
+2025-26 & 42 & 4 & test & 0.000 & 0.750 & 0.008 \\
+2025-26 & 43 & 1 & validation (in-sample) & 0.187 & 0.750 & 0.000 \\
+2025-26 & 43 & 1 & test & 1.000 & 0.750 & 0.000 \\
+2025-26 & 43 & 2 & validation (in-sample) & 0.000 & 0.000 & 0.394 \\
+2025-26 & 43 & 2 & test & 0.000 & 0.000 & 0.820 \\
+2025-26 & 43 & 3 & validation (in-sample) & 0.000 & 0.000 & 0.779 \\
+2025-26 & 43 & 3 & test & 0.000 & 0.000 & 1.593 \\
+2025-26 & 43 & 4 & validation (in-sample) & 0.016 & 0.750 & 0.010 \\
+2025-26 & 43 & 4 & test & 0.000 & 0.750 & 0.031 \\
+2025-26 & 44 & 1 & validation (in-sample) & 0.000 & 0.750 & 0.000 \\
+2025-26 & 44 & 1 & test & 0.000 & 0.750 & 0.000 \\
+2025-26 & 44 & 2 & validation (in-sample) & 0.007 & 0.750 & 0.014 \\
+2025-26 & 44 & 2 & test & 0.000 & 0.750 & 0.011 \\
+2025-26 & 44 & 3 & validation (in-sample) & 0.003 & 0.750 & 0.036 \\
+2025-26 & 44 & 3 & test & 0.000 & 0.750 & 0.031 \\
+2025-26 & 44 & 4 & validation (in-sample) & 0.007 & 0.750 & 0.011 \\
+2025-26 & 44 & 4 & test & 0.000 & 0.750 & 0.045 \\
+\hline
+\end{longtable}
+
+\begin{longtable}{lllllllll}
+\caption{ECDC ERVISS (10 countries): conformal summary}\label{tab:S31}\\
+\hline
+method & PICP & mean\_width & interval\_score & PICP\_in\_season & PICP\_off\_season & PICP\_worst\_region & PICP\_min\_horizon & PICP\_max\_horizon \\\hline
+\endhead
+static split conformal (submitted) & 0.927 & 2.576 & 11.613 & 0.887 & 0.996 & 0.801 & 0.924 & 0.933 \\
+rolling, test-only pool (submitted) & 0.954 & 4.762 & 11.886 & 0.926 & 1.000 & 0.871 & 0.943 & 0.966 \\
+rolling, validation-initialised & 0.942 & 3.164 & 11.284 & 0.909 & 0.999 & 0.841 & 0.934 & 0.947 \\
+ACI (gamma=0.005) & 0.943 & 3.360 & 11.273 & 0.910 & 0.999 & 0.844 & 0.935 & 0.949 \\
+ACI (gamma=0.02) & 0.950 & 4.316 & 11.623 & 0.920 & 0.999 & 0.857 & 0.943 & 0.955 \\
+ACI (gamma=0.05) & 0.956 & 8.141 & 14.943 & 0.931 & 0.998 & 0.866 & 0.947 & 0.963 \\
+CQR (static) & 0.937 & 3.089 & 10.919 & 0.903 & 0.994 & 0.839 & 0.931 & 0.941 \\
+CQR + ACI (gamma=0.005) & 0.949 & 3.722 & 11.095 & 0.919 & 0.999 & 0.849 & 0.942 & 0.953 \\
+CQR + ACI (gamma=0.02) & 0.951 & 4.607 & 11.673 & 0.922 & 1.000 & 0.849 & 0.945 & 0.956 \\
+CQR + ACI (gamma=0.05) & 0.956 & 7.770 & 14.095 & 0.930 & 1.000 & 0.867 & 0.949 & 0.963 \\
+\hline
+\end{longtable}
+
+\begin{longtable}{llllllllll}
+\caption{ECDC ERVISS (10 countries): ablation summary}\label{tab:S32}\\
+\hline
+variant & rmse\_mean & rmse\_sd & full\_minus\_variant & ci\_lower & ci\_upper & p\_boot & p\_dm & p\_boot\_holm & p\_dm\_holm \\\hline
+\endhead
+HATCN-AF (full) & 2.283 & 0.079 &  &  &  &  &  &  &  \\
+without attention & 2.306 & 0.042 & -0.022 & -0.105 & 0.064 & 0.569 & 0.602 & 1.000 & 1.000 \\
+without dilation (all d = 1) & 2.299 & 0.057 & -0.016 & -0.083 & 0.071 & 0.656 & 0.633 & 1.000 & 1.000 \\
+single convolution branch & 2.317 & 0.050 & -0.033 & -0.087 & 0.026 & 0.224 & 0.342 & 1.000 & 1.000 \\
+without feature gate & 2.334 & 0.017 & -0.050 & -0.142 & 0.058 & 0.262 & 0.424 & 1.000 & 1.000 \\
+without linear highway & 2.368 & 0.020 & -0.084 & -0.234 & 0.041 & 0.264 & 0.343 & 1.000 & 1.000 \\
+full, re-trained on all training weeks & 2.277 & 0.104 & 0.006 & -0.052 & 0.047 & 0.803 & 0.780 & 1.000 & 1.000 \\
+\hline
+\end{longtable}
+
+\begin{longtable}{lllllllllll}
+\caption{ECDC ERVISS (10 countries): reference vs ensemble}\label{tab:S33}\\
+\hline
+model & rmse\_mean & rmse\_sd & coverage\_of\_test\_windows & ensemble\_minus\_model & ci\_lower & ci\_upper & p\_boot & p\_dm & p\_boot\_holm & p\_dm\_holm \\\hline
+\endhead
+PatchTST (NeuralForecast, tuned) & 2.096 & 0.035 & 1.000 & 0.139 & -0.043 & 0.271 & 0.079 & 0.139 & 0.395 & 0.905 \\
+Random Forest (tuned) & 2.220 & 0.024 & 1.000 & 0.015 & -0.078 & 0.101 & 0.727 & 0.743 & 1.000 & 1.000 \\
+HATCN-Ensemble & 2.235 & 0.015 & 1.000 &  &  &  &  &  &  &  \\
+Random Forest & 2.264 & 0.006 & 1.000 & -0.029 & -0.117 & 0.060 & 0.501 & 0.522 & 1.000 & 1.000 \\
+HATCN-AF & 2.283 & 0.079 & 1.000 & -0.049 & -0.175 & 0.099 & 0.521 & 0.524 & 1.000 & 1.000 \\
+Ridge & 2.408 & 0.000 & 1.000 & -0.173 & -0.346 & 0.006 & 0.052 & 0.216 & 0.312 & 0.905 \\
+LSTM & 2.439 & 0.059 & 1.000 & -0.204 & -0.411 & 0.053 & 0.086 & 0.135 & 0.395 & 0.905 \\
+HATCN-R & 2.470 & 0.012 & 1.000 & -0.235 & -0.416 & -0.043 & 0.013 & 0.129 & 0.117 & 0.905 \\
+FluSight-style persistence (proxy) & 2.545 & 0.000 & 1.000 & -0.309 & -0.553 & -0.061 & 0.018 & 0.057 & 0.144 & 0.458 \\
+TimesNet (NeuralForecast, tuned) & 2.728 & 0.118 & 1.000 & -0.494 & -1.021 & -0.124 & 0.026 & 0.022 & 0.182 & 0.196 \\
+Informer (NeuralForecast, tuned) & 3.043 & 0.408 & 1.000 & -0.825 & -1.376 & -0.342 & 0.002 & 0.005 & 0.020 & 0.051 \\
+\hline
+\end{longtable}
+
+\begin{longtable}{llllllll}
+\caption{ECDC ERVISS (10 countries): reference selected configuration}\label{tab:S34}\\
+\hline
+model & fold & seed & input\_size & lr & val\_mse & fit\_seconds & selected \\\hline
+\endhead
+Informer & 2024-25 & 42 & 52 & 0.001 & 1.734 & 30.442 & True \\
+Informer & 2025-26 & 42 & 52 & 0.001 & 3.098 & 94.259 & True \\
+PatchTST & 2024-25 & 42 & 52 & 0.000 & 0.715 & 15.447 & True \\
+PatchTST & 2025-26 & 42 & 52 & 0.000 & 2.115 & 12.233 & True \\
+TimesNet & 2024-25 & 42 & 52 & 0.000 & 1.500 & 125.538 & True \\
+TimesNet & 2025-26 & 42 & 52 & 0.001 & 2.496 & 139.747 & True \\
+\hline
+\end{longtable}
+
+\begin{longtable}{lllllllllll}
+\caption{Taiwan NIDSS (6 regions): per seed}\label{tab:S35}\\
+\hline
+seed & model & rmse & mae & r2 & mape\_pct & wape\_pct & n\_folds & n\_windows & mean\_rank\_over\_folds & worst\_fold\_rmse \\\hline
+\endhead
+42 & ElasticNet & 0.253 & 0.159 & 0.642 & 13.536 & 13.764 & 5 & 1476 & 6.400 & 0.394 \\
+42 & Extra Trees (tuned) & 0.239 & 0.146 & 0.680 & 12.144 & 12.574 & 5 & 1476 & 5.400 & 0.354 \\
+42 & FluSight-style persistence (proxy) & 0.275 & 0.161 & 0.577 & 12.786 & 13.928 & 5 & 1476 & 7.000 & 0.462 \\
+42 & Gradient Boosting & 0.235 & 0.135 & 0.690 & 10.867 & 11.625 & 5 & 1476 & 3.600 & 0.379 \\
+42 & HATCN-AF & 0.258 & 0.159 & 0.627 & 13.419 & 13.751 & 5 & 1476 & 9.000 & 0.365 \\
+42 & HATCN-Ensemble & 0.236 & 0.146 & 0.687 & 12.214 & 12.616 & 5 & 1476 & 4.800 & 0.351 \\
+42 & HATCN-Ensemble (no GB) & 0.237 & 0.147 & 0.686 & 12.314 & 12.704 & 5 & 1476 & 5.600 & 0.352 \\
+42 & HATCN-R & 0.309 & 0.211 & 0.466 & 18.175 & 18.234 & 5 & 1476 & 10.000 & 0.435 \\
+42 & LSTM & 0.225 & 0.128 & 0.715 & 10.170 & 11.067 & 5 & 1476 & 4.000 & 0.372 \\
+42 & Random Forest & 0.246 & 0.147 & 0.662 & 12.212 & 12.675 & 5 & 1476 & 6.400 & 0.351 \\
+42 & Random Forest (tuned) & 0.242 & 0.146 & 0.672 & 12.112 & 12.607 & 5 & 1476 & 6.800 & 0.354 \\
+42 & Ridge & 0.268 & 0.173 & 0.597 & 14.779 & 14.949 & 5 & 1476 & 9.200 & 0.398 \\
+42 & Seasonal climatology & 0.336 & 0.229 & 0.369 & 19.301 & 19.731 & 5 & 1476 & 12.200 & 0.482 \\
+43 & ElasticNet & 0.253 & 0.159 & 0.642 & 13.536 & 13.764 & 5 & 1476 & 7.800 & 0.394 \\
+43 & Extra Trees (tuned) & 0.239 & 0.144 & 0.681 & 11.913 & 12.405 & 5 & 1476 & 7.000 & 0.356 \\
+43 & FluSight-style persistence (proxy) & 0.275 & 0.161 & 0.577 & 12.786 & 13.928 & 5 & 1476 & 8.200 & 0.462 \\
+43 & Gradient Boosting & 0.235 & 0.135 & 0.690 & 10.846 & 11.616 & 5 & 1476 & 4.600 & 0.380 \\
+43 & HATCN-AF & 0.257 & 0.164 & 0.629 & 13.614 & 14.154 & 5 & 1476 & 9.800 & 0.362 \\
+43 & HATCN-Ensemble & 0.231 & 0.139 & 0.700 & 11.440 & 12.017 & 5 & 1476 & 5.600 & 0.355 \\
+43 & HATCN-Ensemble (no GB) & 0.231 & 0.140 & 0.700 & 11.544 & 12.101 & 5 & 1476 & 5.600 & 0.354 \\
+43 & HATCN-Ensemble (single config) & 0.221 & 0.131 & 0.727 & 10.700 & 11.349 & 5 & 1476 & 3.000 & 0.347 \\
+43 & HATCN-R & 0.338 & 0.220 & 0.359 & 19.143 & 18.987 & 5 & 1476 & 12.400 & 0.535 \\
+43 & LSTM & 0.217 & 0.127 & 0.737 & 10.282 & 10.980 & 5 & 1476 & 3.000 & 0.347 \\
+43 & Random Forest & 0.247 & 0.148 & 0.659 & 12.336 & 12.776 & 5 & 1476 & 8.000 & 0.356 \\
+43 & Random Forest (tuned) & 0.240 & 0.144 & 0.679 & 12.034 & 12.436 & 5 & 1476 & 6.400 & 0.354 \\
+43 & Ridge & 0.268 & 0.173 & 0.597 & 14.779 & 14.949 & 5 & 1476 & 10.200 & 0.398 \\
+43 & Seasonal climatology & 0.336 & 0.229 & 0.369 & 19.301 & 19.731 & 5 & 1476 & 12.800 & 0.482 \\
+44 & ElasticNet & 0.253 & 0.159 & 0.642 & 13.536 & 13.764 & 5 & 1476 & 7.200 & 0.394 \\
+44 & Extra Trees (tuned) & 0.242 & 0.146 & 0.673 & 12.153 & 12.588 & 5 & 1476 & 5.600 & 0.358 \\
+44 & FluSight-style persistence (proxy) & 0.275 & 0.161 & 0.577 & 12.786 & 13.928 & 5 & 1476 & 7.400 & 0.462 \\
+44 & Gradient Boosting & 0.236 & 0.134 & 0.688 & 10.837 & 11.608 & 5 & 1476 & 3.600 & 0.380 \\
+44 & HATCN-AF & 0.263 & 0.168 & 0.612 & 14.022 & 14.469 & 5 & 1476 & 9.400 & 0.372 \\
+44 & HATCN-Ensemble & 0.236 & 0.144 & 0.687 & 11.937 & 12.447 & 5 & 1476 & 5.200 & 0.368 \\
+44 & HATCN-Ensemble (no GB) & 0.238 & 0.146 & 0.683 & 12.123 & 12.589 & 5 & 1476 & 5.800 & 0.374 \\
+44 & HATCN-R & 0.287 & 0.203 & 0.540 & 17.408 & 17.481 & 5 & 1476 & 10.800 & 0.364 \\
+44 & LSTM & 0.223 & 0.130 & 0.722 & 10.574 & 11.246 & 5 & 1476 & 3.000 & 0.364 \\
+44 & Random Forest & 0.245 & 0.147 & 0.664 & 12.294 & 12.712 & 5 & 1476 & 6.200 & 0.353 \\
+44 & Random Forest (tuned) & 0.243 & 0.146 & 0.670 & 12.096 & 12.607 & 5 & 1476 & 5.200 & 0.357 \\
+44 & Ridge & 0.268 & 0.173 & 0.597 & 14.779 & 14.949 & 5 & 1476 & 9.000 & 0.398 \\
+44 & Seasonal climatology & 0.336 & 0.229 & 0.369 & 19.301 & 19.731 & 5 & 1476 & 12.000 & 0.482 \\
+\hline
+\end{longtable}
+
+\begin{longtable}{lllllll}
+\caption{Taiwan NIDSS (6 regions): per fold}\label{tab:S36}\\
+\hline
+model & 2012-13 & 2013-14 & 2014-15 & 2015-16 & 2016-17 & mean\_over\_folds \\\hline
+\endhead
+LSTM & 0.113 & 0.129 & 0.123 & 0.361 & 0.266 & 0.199 \\
+HATCN-Ensemble (single config) & 0.153 & 0.111 & 0.142 & 0.347 & 0.260 & 0.203 \\
+Gradient Boosting & 0.148 & 0.111 & 0.131 & 0.380 & 0.287 & 0.211 \\
+HATCN-Ensemble & 0.156 & 0.126 & 0.143 & 0.358 & 0.295 & 0.216 \\
+HATCN-Ensemble (no GB) & 0.156 & 0.128 & 0.143 & 0.360 & 0.295 & 0.216 \\
+Extra Trees (tuned) & 0.160 & 0.115 & 0.143 & 0.356 & 0.320 & 0.219 \\
+Random Forest (tuned) & 0.157 & 0.119 & 0.166 & 0.355 & 0.316 & 0.223 \\
+Random Forest & 0.159 & 0.118 & 0.175 & 0.353 & 0.329 & 0.227 \\
+ElasticNet & 0.204 & 0.130 & 0.132 & 0.394 & 0.298 & 0.232 \\
+FluSight-style persistence (proxy) & 0.118 & 0.198 & 0.137 & 0.462 & 0.307 & 0.244 \\
+HATCN-AF & 0.209 & 0.144 & 0.183 & 0.366 & 0.323 & 0.245 \\
+Ridge & 0.225 & 0.157 & 0.127 & 0.398 & 0.333 & 0.248 \\
+HATCN-R & 0.223 & 0.271 & 0.195 & 0.361 & 0.435 & 0.297 \\
+Seasonal climatology & 0.206 & 0.165 & 0.213 & 0.466 & 0.482 & 0.306 \\
+\hline
+\end{longtable}
+
+\begin{longtable}{llllll}
+\caption{Taiwan NIDSS (6 regions): per fold sd over seeds}\label{tab:S37}\\
+\hline
+model & 2012-13 & 2013-14 & 2014-15 & 2015-16 & 2016-17 \\\hline
+\endhead
+ElasticNet & 0.000 & 0.000 & 0.000 & 0.000 & 0.000 \\
+Extra Trees (tuned) & 0.003 & 0.001 & 0.002 & 0.002 & 0.004 \\
+FluSight-style persistence (proxy) & 0.000 & 0.000 & 0.000 & 0.000 & 0.000 \\
+Gradient Boosting & 0.000 & 0.001 & 0.000 & 0.001 & 0.001 \\
+HATCN-AF & 0.016 & 0.011 & 0.031 & 0.005 & 0.019 \\
+HATCN-Ensemble & 0.002 & 0.003 & 0.002 & 0.009 & 0.012 \\
+HATCN-Ensemble (no GB) & 0.002 & 0.005 & 0.002 & 0.012 & 0.012 \\
+HATCN-Ensemble (single config) &  &  &  &  &  \\
+HATCN-R & 0.004 & 0.018 & 0.011 & 0.010 & 0.099 \\
+LSTM & 0.003 & 0.006 & 0.002 & 0.013 & 0.004 \\
+Random Forest & 0.000 & 0.002 & 0.002 & 0.002 & 0.003 \\
+Random Forest (tuned) & 0.005 & 0.002 & 0.005 & 0.002 & 0.001 \\
+Ridge & 0.000 & 0.000 & 0.000 & 0.000 & 0.000 \\
+Seasonal climatology & 0.000 & 0.000 & 0.000 & 0.000 & 0.000 \\
+\hline
+\end{longtable}
+
+\begin{longtable}{llllll}
+\caption{Taiwan NIDSS (6 regions): seed variability tests}\label{tab:S39}\\
+\hline
+model & n\_fold\_seed\_pairs & ensemble\_minus\_model\_rmse & welch\_t & welch\_p & shapiro\_p\_of\_differences \\\hline
+\endhead
+HATCN-R & 15 & -0.081 & -2.262 & 0.032 & 0.145 \\
+Seasonal climatology & 15 & -0.091 & -2.042 & 0.052 & 0.011 \\
+Ridge & 15 & -0.032 & -0.868 & 0.393 & 0.089 \\
+HATCN-AF & 15 & -0.029 & -0.865 & 0.394 & 0.191 \\
+FluSight-style persistence (proxy) & 15 & -0.029 & -0.685 & 0.499 & 0.099 \\
+LSTM & 15 & 0.017 & 0.469 & 0.643 & 0.542 \\
+ElasticNet & 15 & -0.016 & -0.438 & 0.665 & 0.054 \\
+Random Forest & 15 & -0.011 & -0.316 & 0.754 & 0.085 \\
+Random Forest (tuned) & 15 & -0.007 & -0.197 & 0.845 & 0.039 \\
+HATCN-Ensemble (single config) & 5 & 0.010 & 0.161 & 0.876 & 0.438 \\
+Gradient Boosting & 15 & 0.004 & 0.114 & 0.910 & 0.015 \\
+Extra Trees (tuned) & 15 & -0.003 & -0.083 & 0.934 & 0.044 \\
+HATCN-Ensemble (no GB) & 15 & -0.001 & -0.024 & 0.981 & 0.001 \\
+\hline
+\end{longtable}
+
+\begin{longtable}{lllllll}
+\caption{Taiwan NIDSS (6 regions): per region}\label{tab:S40}\\
+\hline
+region & model & n\_windows\_mean & rmse\_mean & rmse\_sd & mae\_mean & r2\_mean \\\hline
+\endhead
+central & ElasticNet & 49.200 & 0.284 & 0.147 & 0.189 & 0.453 \\
+central & Extra Trees (tuned) & 49.200 & 0.266 & 0.141 & 0.169 & 0.544 \\
+central & FluSight-style persistence (proxy) & 49.200 & 0.312 & 0.175 & 0.212 & 0.490 \\
+central & Gradient Boosting & 49.200 & 0.254 & 0.153 & 0.158 & 0.610 \\
+central & HATCN-AF & 49.200 & 0.295 & 0.139 & 0.193 & 0.375 \\
+central & HATCN-Ensemble & 49.200 & 0.265 & 0.142 & 0.171 & 0.555 \\
+central & HATCN-Ensemble (no GB) & 49.200 & 0.266 & 0.142 & 0.173 & 0.553 \\
+central & HATCN-Ensemble (single config) & 49.231 & 0.276 & 0.143 & 0.176 & 0.564 \\
+central & HATCN-R & 49.200 & 0.356 & 0.133 & 0.251 & 0.096 \\
+central & LSTM & 49.200 & 0.241 & 0.145 & 0.152 & 0.668 \\
+central & Random Forest & 49.200 & 0.280 & 0.133 & 0.176 & 0.476 \\
+central & Random Forest (tuned) & 49.200 & 0.272 & 0.132 & 0.171 & 0.515 \\
+central & Ridge & 49.200 & 0.314 & 0.143 & 0.218 & 0.296 \\
+central & Ridge (lags only) & 49.000 & 0.227 & 0.097 & 0.169 & 0.586 \\
+central & Seasonal climatology & 49.200 & 0.384 & 0.187 & 0.298 & 0.009 \\
+eastern & ElasticNet & 49.200 & 0.196 & 0.057 & 0.152 & 0.133 \\
+eastern & Extra Trees (tuned) & 49.200 & 0.185 & 0.064 & 0.139 & 0.277 \\
+eastern & FluSight-style persistence (proxy) & 49.200 & 0.182 & 0.081 & 0.130 & 0.359 \\
+eastern & Gradient Boosting & 49.200 & 0.174 & 0.074 & 0.126 & 0.396 \\
+eastern & HATCN-AF & 49.200 & 0.204 & 0.065 & 0.150 & 0.089 \\
+eastern & HATCN-Ensemble & 49.200 & 0.176 & 0.067 & 0.133 & 0.348 \\
+eastern & HATCN-Ensemble (no GB) & 49.200 & 0.176 & 0.067 & 0.133 & 0.349 \\
+eastern & HATCN-Ensemble (single config) & 49.231 & 0.175 & 0.073 & 0.131 & 0.436 \\
+eastern & HATCN-R & 49.200 & 0.268 & 0.079 & 0.203 & -0.631 \\
+eastern & LSTM & 49.200 & 0.163 & 0.066 & 0.120 & 0.462 \\
+eastern & Random Forest & 49.200 & 0.171 & 0.068 & 0.128 & 0.398 \\
+eastern & Random Forest (tuned) & 49.200 & 0.173 & 0.070 & 0.129 & 0.383 \\
+eastern & Ridge & 49.200 & 0.211 & 0.058 & 0.165 & -0.006 \\
+eastern & Ridge (lags only) & 49.000 & 0.160 & 0.054 & 0.130 & 0.417 \\
+eastern & Seasonal climatology & 49.200 & 0.232 & 0.079 & 0.179 & -0.188 \\
+kaoping & ElasticNet & 49.200 & 0.193 & 0.092 & 0.137 & 0.083 \\
+kaoping & Extra Trees (tuned) & 49.200 & 0.190 & 0.088 & 0.130 & 0.182 \\
+kaoping & FluSight-style persistence (proxy) & 49.200 & 0.195 & 0.118 & 0.133 & 0.377 \\
+kaoping & Gradient Boosting & 49.200 & 0.181 & 0.094 & 0.119 & 0.324 \\
+kaoping & HATCN-AF & 49.200 & 0.220 & 0.072 & 0.154 & -0.560 \\
+kaoping & HATCN-Ensemble & 49.200 & 0.183 & 0.079 & 0.127 & 0.235 \\
+kaoping & HATCN-Ensemble (no GB) & 49.200 & 0.183 & 0.079 & 0.129 & 0.233 \\
+kaoping & HATCN-Ensemble (single config) & 49.231 & 0.187 & 0.081 & 0.127 & 0.251 \\
+kaoping & HATCN-R & 49.200 & 0.259 & 0.082 & 0.191 & -0.747 \\
+kaoping & LSTM & 49.200 & 0.170 & 0.080 & 0.114 & 0.409 \\
+kaoping & Random Forest & 49.200 & 0.190 & 0.091 & 0.130 & 0.173 \\
+kaoping & Random Forest (tuned) & 49.200 & 0.187 & 0.088 & 0.128 & 0.197 \\
+kaoping & Ridge & 49.200 & 0.206 & 0.087 & 0.149 & -0.034 \\
+kaoping & Ridge (lags only) & 49.000 & 0.148 & 0.074 & 0.111 & 0.543 \\
+kaoping & Seasonal climatology & 49.200 & 0.256 & 0.120 & 0.198 & -0.526 \\
+northern & ElasticNet & 49.200 & 0.268 & 0.134 & 0.179 & 0.396 \\
+northern & Extra Trees (tuned) & 49.200 & 0.237 & 0.135 & 0.154 & 0.575 \\
+northern & FluSight-style persistence (proxy) & 49.200 & 0.293 & 0.168 & 0.194 & 0.484 \\
+northern & Gradient Boosting & 49.200 & 0.241 & 0.138 & 0.150 & 0.581 \\
+northern & HATCN-AF & 49.200 & 0.260 & 0.123 & 0.172 & 0.457 \\
+northern & HATCN-Ensemble & 49.200 & 0.242 & 0.129 & 0.158 & 0.569 \\
+northern & HATCN-Ensemble (no GB) & 49.200 & 0.243 & 0.129 & 0.159 & 0.567 \\
+northern & HATCN-Ensemble (single config) & 49.231 & 0.258 & 0.124 & 0.166 & 0.545 \\
+northern & HATCN-R & 49.200 & 0.310 & 0.128 & 0.216 & 0.163 \\
+northern & LSTM & 49.200 & 0.231 & 0.140 & 0.147 & 0.659 \\
+northern & Random Forest & 49.200 & 0.250 & 0.130 & 0.163 & 0.497 \\
+northern & Random Forest (tuned) & 49.200 & 0.246 & 0.132 & 0.160 & 0.528 \\
+northern & Ridge & 49.200 & 0.280 & 0.142 & 0.189 & 0.310 \\
+northern & Ridge (lags only) & 49.000 & 0.225 & 0.094 & 0.166 & 0.578 \\
+northern & Seasonal climatology & 49.200 & 0.372 & 0.174 & 0.264 & -0.131 \\
+southern & ElasticNet & 49.200 & 0.215 & 0.099 & 0.151 & 0.352 \\
+southern & Extra Trees (tuned) & 49.200 & 0.219 & 0.080 & 0.144 & 0.234 \\
+southern & FluSight-style persistence (proxy) & 49.200 & 0.224 & 0.119 & 0.155 & 0.441 \\
+southern & Gradient Boosting & 49.200 & 0.208 & 0.091 & 0.133 & 0.368 \\
+southern & HATCN-AF & 49.200 & 0.243 & 0.064 & 0.165 & -0.022 \\
+southern & HATCN-Ensemble & 49.200 & 0.212 & 0.075 & 0.141 & 0.307 \\
+southern & HATCN-Ensemble (no GB) & 49.200 & 0.212 & 0.076 & 0.142 & 0.306 \\
+southern & HATCN-Ensemble (single config) & 49.231 & 0.213 & 0.081 & 0.140 & 0.370 \\
+southern & HATCN-R & 49.200 & 0.285 & 0.090 & 0.209 & -0.351 \\
+southern & LSTM & 49.200 & 0.180 & 0.087 & 0.118 & 0.595 \\
+southern & Random Forest & 49.200 & 0.230 & 0.072 & 0.146 & 0.148 \\
+southern & Random Forest (tuned) & 49.200 & 0.228 & 0.072 & 0.146 & 0.170 \\
+southern & Ridge & 49.200 & 0.231 & 0.099 & 0.167 & 0.245 \\
+southern & Ridge (lags only) & 49.000 & 0.168 & 0.056 & 0.132 & 0.421 \\
+southern & Seasonal climatology & 49.200 & 0.291 & 0.140 & 0.238 & -0.461 \\
+taipei & ElasticNet & 49.200 & 0.212 & 0.094 & 0.149 & 0.300 \\
+taipei & Extra Trees (tuned) & 49.200 & 0.190 & 0.110 & 0.135 & 0.520 \\
+taipei & FluSight-style persistence (proxy) & 49.200 & 0.223 & 0.120 & 0.148 & 0.459 \\
+taipei & Gradient Boosting & 49.200 & 0.186 & 0.097 & 0.122 & 0.570 \\
+taipei & HATCN-AF & 49.200 & 0.213 & 0.109 & 0.148 & 0.311 \\
+\hline
+\end{longtable}
+
+\begin{longtable}{llllll}
+\caption{Taiwan NIDSS (6 regions): per horizon}\label{tab:S41}\\
+\hline
+model & horizon & rmse\_mean & rmse\_sd & mae\_mean & r2\_mean \\\hline
+\endhead
+ElasticNet & 1 & 0.164 & 0.071 & 0.109 & 0.823 \\
+ElasticNet & 2 & 0.209 & 0.095 & 0.145 & 0.702 \\
+ElasticNet & 3 & 0.251 & 0.116 & 0.179 & 0.562 \\
+ElasticNet & 4 & 0.284 & 0.130 & 0.205 & 0.435 \\
+Extra Trees (tuned) & 1 & 0.162 & 0.071 & 0.105 & 0.823 \\
+Extra Trees (tuned) & 2 & 0.200 & 0.094 & 0.134 & 0.719 \\
+Extra Trees (tuned) & 3 & 0.234 & 0.112 & 0.160 & 0.605 \\
+Extra Trees (tuned) & 4 & 0.264 & 0.126 & 0.182 & 0.493 \\
+FluSight-style persistence (proxy) & 1 & 0.170 & 0.083 & 0.111 & 0.823 \\
+FluSight-style persistence (proxy) & 2 & 0.217 & 0.116 & 0.147 & 0.709 \\
+FluSight-style persistence (proxy) & 3 & 0.263 & 0.144 & 0.179 & 0.571 \\
+FluSight-style persistence (proxy) & 4 & 0.306 & 0.168 & 0.210 & 0.416 \\
+Gradient Boosting & 1 & 0.158 & 0.072 & 0.098 & 0.837 \\
+Gradient Boosting & 2 & 0.193 & 0.098 & 0.124 & 0.750 \\
+Gradient Boosting & 3 & 0.226 & 0.118 & 0.148 & 0.655 \\
+Gradient Boosting & 4 & 0.255 & 0.136 & 0.168 & 0.556 \\
+HATCN-AF & 1 & 0.184 & 0.060 & 0.122 & 0.762 \\
+HATCN-AF & 2 & 0.224 & 0.082 & 0.152 & 0.636 \\
+HATCN-AF & 3 & 0.261 & 0.100 & 0.176 & 0.506 \\
+HATCN-AF & 4 & 0.295 & 0.111 & 0.204 & 0.352 \\
+HATCN-Ensemble & 1 & 0.157 & 0.070 & 0.101 & 0.840 \\
+HATCN-Ensemble & 2 & 0.193 & 0.091 & 0.130 & 0.747 \\
+HATCN-Ensemble & 3 & 0.230 & 0.102 & 0.156 & 0.638 \\
+HATCN-Ensemble & 4 & 0.266 & 0.120 & 0.187 & 0.499 \\
+HATCN-Ensemble (no GB) & 1 & 0.157 & 0.070 & 0.102 & 0.839 \\
+HATCN-Ensemble (no GB) & 2 & 0.195 & 0.089 & 0.132 & 0.745 \\
+HATCN-Ensemble (no GB) & 3 & 0.231 & 0.104 & 0.157 & 0.635 \\
+HATCN-Ensemble (no GB) & 4 & 0.266 & 0.120 & 0.187 & 0.499 \\
+HATCN-Ensemble (single config) & 1 & 0.163 & 0.069 & 0.103 & 0.839 \\
+HATCN-Ensemble (single config) & 2 & 0.201 & 0.090 & 0.133 & 0.745 \\
+HATCN-Ensemble (single config) & 3 & 0.240 & 0.106 & 0.161 & 0.631 \\
+HATCN-Ensemble (single config) & 4 & 0.271 & 0.119 & 0.185 & 0.522 \\
+HATCN-R & 1 & 0.210 & 0.070 & 0.147 & 0.687 \\
+HATCN-R & 2 & 0.272 & 0.091 & 0.197 & 0.456 \\
+HATCN-R & 3 & 0.323 & 0.108 & 0.236 & 0.217 \\
+HATCN-R & 4 & 0.360 & 0.126 & 0.266 & 0.005 \\
+LSTM & 1 & 0.150 & 0.070 & 0.095 & 0.857 \\
+LSTM & 2 & 0.181 & 0.093 & 0.119 & 0.787 \\
+LSTM & 3 & 0.211 & 0.113 & 0.140 & 0.711 \\
+LSTM & 4 & 0.240 & 0.127 & 0.161 & 0.622 \\
+Random Forest & 1 & 0.166 & 0.070 & 0.106 & 0.811 \\
+Random Forest & 2 & 0.207 & 0.091 & 0.136 & 0.693 \\
+Random Forest & 3 & 0.245 & 0.108 & 0.163 & 0.557 \\
+Random Forest & 4 & 0.274 & 0.120 & 0.185 & 0.441 \\
+Random Forest (tuned) & 1 & 0.164 & 0.070 & 0.105 & 0.818 \\
+Random Forest (tuned) & 2 & 0.204 & 0.090 & 0.135 & 0.707 \\
+Random Forest (tuned) & 3 & 0.239 & 0.106 & 0.160 & 0.587 \\
+Random Forest (tuned) & 4 & 0.269 & 0.119 & 0.182 & 0.472 \\
+Ridge & 1 & 0.177 & 0.073 & 0.123 & 0.790 \\
+Ridge & 2 & 0.228 & 0.096 & 0.161 & 0.637 \\
+Ridge & 3 & 0.268 & 0.117 & 0.192 & 0.492 \\
+Ridge & 4 & 0.300 & 0.132 & 0.217 & 0.360 \\
+Ridge (lags only) & 1 & 0.137 & 0.045 & 0.102 & 0.839 \\
+Ridge (lags only) & 2 & 0.170 & 0.066 & 0.129 & 0.743 \\
+Ridge (lags only) & 3 & 0.202 & 0.085 & 0.155 & 0.629 \\
+Ridge (lags only) & 4 & 0.229 & 0.102 & 0.176 & 0.521 \\
+Seasonal climatology & 1 & 0.306 & 0.143 & 0.229 & 0.310 \\
+Seasonal climatology & 2 & 0.306 & 0.143 & 0.229 & 0.306 \\
+Seasonal climatology & 3 & 0.306 & 0.143 & 0.229 & 0.304 \\
+Seasonal climatology & 4 & 0.307 & 0.143 & 0.230 & 0.302 \\
+\hline
+\end{longtable}
+
+\begin{longtable}{lllllllll}
+\caption{Taiwan NIDSS (6 regions): pooled all models}\label{tab:S42}\\
+\hline
+model & pooled\_rmse\_mean & pooled\_rmse\_sd & pooled\_mae\_mean & pooled\_wape\_mean & pooled\_r2\_mean & mean\_rank\_over\_folds & worst\_fold\_rmse & n\_seeds \\\hline
+\endhead
+HATCN-Ensemble (single config) & 0.221 &  & 0.131 & 11.349 & 0.727 & 3.000 & 0.347 & 1 \\
+LSTM & 0.222 & 0.005 & 0.129 & 11.098 & 0.725 & 3.333 & 0.361 & 3 \\
+HATCN-Ensemble & 0.235 & 0.003 & 0.143 & 12.360 & 0.692 & 5.200 & 0.358 & 3 \\
+HATCN-Ensemble (no GB) & 0.235 & 0.004 & 0.144 & 12.465 & 0.690 & 5.667 & 0.360 & 3 \\
+Gradient Boosting & 0.236 & 0.000 & 0.135 & 11.617 & 0.689 & 3.933 & 0.380 & 3 \\
+Extra Trees (tuned) & 0.240 & 0.002 & 0.145 & 12.522 & 0.678 & 6.000 & 0.356 & 3 \\
+Random Forest (tuned) & 0.242 & 0.002 & 0.145 & 12.550 & 0.673 & 6.133 & 0.355 & 3 \\
+Random Forest & 0.246 & 0.001 & 0.147 & 12.721 & 0.662 & 6.867 & 0.353 & 3 \\
+ElasticNet & 0.253 & 0.000 & 0.159 & 13.764 & 0.642 & 7.133 & 0.394 & 3 \\
+HATCN-AF & 0.260 & 0.003 & 0.164 & 14.125 & 0.623 & 9.400 & 0.366 & 3 \\
+Ridge & 0.268 & 0.000 & 0.173 & 14.949 & 0.597 & 9.467 & 0.398 & 3 \\
+FluSight-style persistence (proxy) & 0.275 & 0.000 & 0.161 & 13.928 & 0.577 & 7.533 & 0.462 & 3 \\
+HATCN-R & 0.311 & 0.026 & 0.211 & 18.234 & 0.455 & 11.067 & 0.445 & 3 \\
+Seasonal climatology & 0.336 & 0.000 & 0.229 & 19.731 & 0.369 & 12.333 & 0.482 & 3 \\
+\hline
+\end{longtable}
+
+\begin{longtable}{lllllllll}
+\caption{Taiwan NIDSS (6 regions): ensemble variants}\label{tab:S43}\\
+\hline
+model & pooled\_rmse\_mean & pooled\_rmse\_sd & pooled\_mae\_mean & pooled\_wape\_mean & pooled\_r2\_mean & mean\_rank\_over\_folds & worst\_fold\_rmse & n\_seeds \\\hline
+\endhead
+HATCN-Ensemble (single config) & 0.221 &  & 0.131 & 11.349 & 0.727 & 3.000 & 0.347 & 1 \\
+HATCN-Ensemble & 0.235 & 0.003 & 0.143 & 12.360 & 0.692 & 5.200 & 0.358 & 3 \\
+HATCN-Ensemble (no GB) & 0.235 & 0.004 & 0.144 & 12.465 & 0.690 & 5.667 & 0.360 & 3 \\
+Ridge & 0.268 & 0.000 & 0.173 & 14.949 & 0.597 & 9.467 & 0.398 & 3 \\
+\hline
+\end{longtable}
+
+\begin{longtable}{llll}
+\caption{Taiwan NIDSS (6 regions): candidate sets}\label{tab:S44}\\
+\hline
+candidate\_set & rmse\_mean\_over\_lambda & rmse\_best\_lambda & experts\_in\_set \\\hline
+\endhead
+E9\_AF\_LSTM\_RidgeLags\_EN\_RF\_GB & 0.185 & 0.182 & AF + LSTM + RidgeLags + EN + RF + GB \\
+E15\_R\_AF\_LSTM\_RidgeLags\_EN\_RF\_GB & 0.188 & 0.185 & R + AF + LSTM + RidgeLags + EN + RF + GB \\
+E10c\_R\_RidgeLags & 0.201 & 0.199 & E10c + R + RidgeLags \\
+E5\_AF\_LSTM\_Ridge\_RF\_GB & 0.219 & 0.213 & AF + LSTM + Ridge + RF + GB \\
+E8\_AF\_LSTM\_Ridge\_EN\_RF\_GB & 0.218 & 0.214 & AF + LSTM + Ridge + EN + RF + GB \\
+E4\_AF\_Ridge\_RF\_GB & 0.220 & 0.216 & AF + Ridge + RF + GB \\
+E3\_AF\_LSTM\_Ridge\_RF & 0.223 & 0.216 & AF + LSTM + Ridge + RF \\
+E7\_AF\_LSTM\_EN\_RF\_GB & 0.221 & 0.217 & AF + LSTM + EN + RF + GB \\
+E2\_AF\_LSTM\_RF & 0.222 & 0.217 & AF + LSTM + RF \\
+E1\_AF\_LSTM\_Ridge & 0.220 & 0.218 & AF + LSTM + Ridge \\
+E12\_R\_RF\_GB & 0.220 & 0.218 & R + RF + GB \\
+E16\_RT\_ET\_R & 0.221 & 0.219 & RT + ET + R \\
+E13\_R\_EN\_RF\_GB & 0.221 & 0.219 & R + EN + RF + GB \\
+E6\_AF\_LSTM\_EN\_RF & 0.225 & 0.219 & AF + LSTM + EN + RF \\
+E17\_RT\_ET\_AF\_EN & 0.223 & 0.219 & RT + ET + AF + EN \\
+E14\_R\_AF\_EN\_RF\_GB & 0.224 & 0.221 & R + AF + EN + RF + GB \\
+E18\_RT\_R\_Ridge & 0.225 & 0.224 & RT + R + Ridge \\
+E11\_R\_EN\_RF & 0.228 & 0.226 & R + EN + RF \\
+E10\_R\_EN & 0.247 & 0.246 & R + EN \\
+E10b\_R\_Ridge & 0.254 & 0.253 & R + Ridge \\
+\hline
+\end{longtable}
+
+\begin{longtable}{lllll}
+\caption{Taiwan NIDSS (6 regions): candidate sets by lambda}\label{tab:S45}\\
+\hline
+candidate\_set & 0.0 & 0.25 & 0.5 & 0.75 \\\hline
+\endhead
+E10\_R\_EN & 0.249 & 0.247 & 0.246 & 0.247 \\
+E10b\_R\_Ridge & 0.253 & 0.254 & 0.255 & 0.256 \\
+E10c\_R\_RidgeLags & 0.202 & 0.199 & 0.200 & 0.204 \\
+E11\_R\_EN\_RF & 0.227 & 0.226 & 0.228 & 0.231 \\
+E12\_R\_RF\_GB & 0.218 & 0.218 & 0.220 & 0.222 \\
+E13\_R\_EN\_RF\_GB & 0.219 & 0.220 & 0.221 & 0.224 \\
+E14\_R\_AF\_EN\_RF\_GB & 0.221 & 0.222 & 0.225 & 0.228 \\
+E15\_R\_AF\_LSTM\_RidgeLags\_EN\_RF\_GB & 0.186 & 0.185 & 0.187 & 0.191 \\
+E16\_RT\_ET\_R & 0.224 & 0.221 & 0.219 & 0.219 \\
+E17\_RT\_ET\_AF\_EN & 0.219 & 0.221 & 0.224 & 0.227 \\
+E18\_RT\_R\_Ridge & 0.224 & 0.224 & 0.225 & 0.228 \\
+E1\_AF\_LSTM\_Ridge & 0.218 & 0.218 & 0.220 & 0.223 \\
+E2\_AF\_LSTM\_RF & 0.217 & 0.220 & 0.223 & 0.226 \\
+E3\_AF\_LSTM\_Ridge\_RF & 0.216 & 0.220 & 0.224 & 0.231 \\
+E4\_AF\_Ridge\_RF\_GB & 0.216 & 0.218 & 0.221 & 0.225 \\
+E5\_AF\_LSTM\_Ridge\_RF\_GB & 0.213 & 0.216 & 0.220 & 0.225 \\
+E6\_AF\_LSTM\_EN\_RF & 0.219 & 0.223 & 0.227 & 0.232 \\
+E7\_AF\_LSTM\_EN\_RF\_GB & 0.217 & 0.219 & 0.222 & 0.226 \\
+E8\_AF\_LSTM\_Ridge\_EN\_RF\_GB & 0.214 & 0.216 & 0.220 & 0.224 \\
+E9\_AF\_LSTM\_RidgeLags\_EN\_RF\_GB & 0.182 & 0.183 & 0.185 & 0.188 \\
+\hline
+\end{longtable}
+
+\begin{longtable}{llll}
+\caption{Taiwan NIDSS (6 regions): selection frequency}\label{tab:S46}\\
+\hline
+variant & horizon & configuration & count \\\hline
+\endhead
+HATCN-Ensemble & 1 & E10b\_R\_Ridge|lam=0 & 2 \\
+HATCN-Ensemble & 1 & E10c\_R\_RidgeLags|lam=0.75 & 1 \\
+HATCN-Ensemble & 1 & E11\_R\_EN\_RF|lam=0.75 & 1 \\
+HATCN-Ensemble & 1 & E12\_R\_RF\_GB|lam=0.25 & 1 \\
+HATCN-Ensemble & 1 & E12\_R\_RF\_GB|lam=0.75 & 3 \\
+HATCN-Ensemble & 1 & E16\_RT\_ET\_R|lam=0.75 & 3 \\
+HATCN-Ensemble & 1 & E18\_RT\_R\_Ridge|lam=0.75 & 2 \\
+HATCN-Ensemble & 1 & E1\_AF\_LSTM\_Ridge|lam=0 & 2 \\
+HATCN-Ensemble & 2 & E10c\_R\_RidgeLags|lam=0.5 & 1 \\
+HATCN-Ensemble & 2 & E12\_R\_RF\_GB|lam=0 & 2 \\
+HATCN-Ensemble & 2 & E12\_R\_RF\_GB|lam=0.75 & 2 \\
+HATCN-Ensemble & 2 & E16\_RT\_ET\_R|lam=0.75 & 3 \\
+HATCN-Ensemble & 2 & E18\_RT\_R\_Ridge|lam=0.75 & 3 \\
+HATCN-Ensemble & 2 & E1\_AF\_LSTM\_Ridge|lam=0.25 & 2 \\
+HATCN-Ensemble & 2 & E2\_AF\_LSTM\_RF|lam=0.75 & 2 \\
+HATCN-Ensemble & 3 & E10c\_R\_RidgeLags|lam=0.25 & 1 \\
+HATCN-Ensemble & 3 & E11\_R\_EN\_RF|lam=0.75 & 1 \\
+HATCN-Ensemble & 3 & E12\_R\_RF\_GB|lam=0 & 1 \\
+HATCN-Ensemble & 3 & E16\_RT\_ET\_R|lam=0.25 & 1 \\
+HATCN-Ensemble & 3 & E16\_RT\_ET\_R|lam=0.75 & 4 \\
+HATCN-Ensemble & 3 & E18\_RT\_R\_Ridge|lam=0.75 & 1 \\
+HATCN-Ensemble & 3 & E1\_AF\_LSTM\_Ridge|lam=0.25 & 1 \\
+HATCN-Ensemble & 3 & E1\_AF\_LSTM\_Ridge|lam=0.5 & 1 \\
+HATCN-Ensemble & 3 & E1\_AF\_LSTM\_Ridge|lam=0.75 & 2 \\
+HATCN-Ensemble & 3 & E2\_AF\_LSTM\_RF|lam=0.75 & 2 \\
+HATCN-Ensemble & 4 & E16\_RT\_ET\_R|lam=0.25 & 1 \\
+HATCN-Ensemble & 4 & E16\_RT\_ET\_R|lam=0.5 & 1 \\
+HATCN-Ensemble & 4 & E16\_RT\_ET\_R|lam=0.75 & 7 \\
+HATCN-Ensemble & 4 & E1\_AF\_LSTM\_Ridge|lam=0.25 & 1 \\
+HATCN-Ensemble & 4 & E1\_AF\_LSTM\_Ridge|lam=0.75 & 3 \\
+HATCN-Ensemble & 4 & E2\_AF\_LSTM\_RF|lam=0.25 & 1 \\
+HATCN-Ensemble & 4 & E2\_AF\_LSTM\_RF|lam=0.75 & 1 \\
+HATCN-Ensemble (no GB) & 1 & E10b\_R\_Ridge|lam=0 & 2 \\
+HATCN-Ensemble (no GB) & 1 & E10c\_R\_RidgeLags|lam=0.75 & 1 \\
+HATCN-Ensemble (no GB) & 1 & E11\_R\_EN\_RF|lam=0.25 & 1 \\
+HATCN-Ensemble (no GB) & 1 & E11\_R\_EN\_RF|lam=0.75 & 1 \\
+HATCN-Ensemble (no GB) & 1 & E16\_RT\_ET\_R|lam=0.75 & 3 \\
+HATCN-Ensemble (no GB) & 1 & E18\_RT\_R\_Ridge|lam=0 & 1 \\
+HATCN-Ensemble (no GB) & 1 & E18\_RT\_R\_Ridge|lam=0.75 & 2 \\
+HATCN-Ensemble (no GB) & 1 & E1\_AF\_LSTM\_Ridge|lam=0 & 2 \\
+HATCN-Ensemble (no GB) & 1 & E2\_AF\_LSTM\_RF|lam=0.75 & 2 \\
+HATCN-Ensemble (no GB) & 2 & E10\_R\_EN|lam=0 & 1 \\
+HATCN-Ensemble (no GB) & 2 & E10c\_R\_RidgeLags|lam=0.5 & 1 \\
+HATCN-Ensemble (no GB) & 2 & E16\_RT\_ET\_R|lam=0 & 1 \\
+HATCN-Ensemble (no GB) & 2 & E16\_RT\_ET\_R|lam=0.75 & 3 \\
+HATCN-Ensemble (no GB) & 2 & E18\_RT\_R\_Ridge|lam=0.75 & 3 \\
+HATCN-Ensemble (no GB) & 2 & E1\_AF\_LSTM\_Ridge|lam=0.25 & 2 \\
+HATCN-Ensemble (no GB) & 2 & E1\_AF\_LSTM\_Ridge|lam=0.75 & 1 \\
+HATCN-Ensemble (no GB) & 2 & E2\_AF\_LSTM\_RF|lam=0.75 & 3 \\
+HATCN-Ensemble (no GB) & 3 & E10\_R\_EN|lam=0 & 1 \\
+HATCN-Ensemble (no GB) & 3 & E10c\_R\_RidgeLags|lam=0.25 & 1 \\
+HATCN-Ensemble (no GB) & 3 & E11\_R\_EN\_RF|lam=0.75 & 1 \\
+HATCN-Ensemble (no GB) & 3 & E16\_RT\_ET\_R|lam=0.25 & 1 \\
+HATCN-Ensemble (no GB) & 3 & E16\_RT\_ET\_R|lam=0.75 & 4 \\
+HATCN-Ensemble (no GB) & 3 & E18\_RT\_R\_Ridge|lam=0.75 & 1 \\
+HATCN-Ensemble (no GB) & 3 & E1\_AF\_LSTM\_Ridge|lam=0.25 & 1 \\
+HATCN-Ensemble (no GB) & 3 & E1\_AF\_LSTM\_Ridge|lam=0.5 & 1 \\
+HATCN-Ensemble (no GB) & 3 & E1\_AF\_LSTM\_Ridge|lam=0.75 & 2 \\
+HATCN-Ensemble (no GB) & 3 & E2\_AF\_LSTM\_RF|lam=0.75 & 2 \\
+HATCN-Ensemble (no GB) & 4 & E16\_RT\_ET\_R|lam=0.25 & 1 \\
+HATCN-Ensemble (no GB) & 4 & E16\_RT\_ET\_R|lam=0.5 & 1 \\
+HATCN-Ensemble (no GB) & 4 & E16\_RT\_ET\_R|lam=0.75 & 7 \\
+HATCN-Ensemble (no GB) & 4 & E1\_AF\_LSTM\_Ridge|lam=0.25 & 1 \\
+HATCN-Ensemble (no GB) & 4 & E1\_AF\_LSTM\_Ridge|lam=0.75 & 3 \\
+HATCN-Ensemble (no GB) & 4 & E2\_AF\_LSTM\_RF|lam=0.25 & 1 \\
+HATCN-Ensemble (no GB) & 4 & E2\_AF\_LSTM\_RF|lam=0.75 & 1 \\
+HATCN-Ensemble (single config) & 1 & E10c\_R\_RidgeLags|lam=0.25 & 1 \\
+HATCN-Ensemble (single config) & 1 & E12\_R\_RF\_GB|lam=0 & 1 \\
+HATCN-Ensemble (single config) & 1 & E12\_R\_RF\_GB|lam=0.75 & 1 \\
+HATCN-Ensemble (single config) & 1 & E16\_RT\_ET\_R|lam=0.25 & 1 \\
+HATCN-Ensemble (single config) & 1 & E16\_RT\_ET\_R|lam=0.75 & 2 \\
+HATCN-Ensemble (single config) & 1 & E18\_RT\_R\_Ridge|lam=0.75 & 2 \\
+HATCN-Ensemble (single config) & 1 & E1\_AF\_LSTM\_Ridge|lam=0.25 & 1 \\
+HATCN-Ensemble (single config) & 1 & E1\_AF\_LSTM\_Ridge|lam=0.5 & 1 \\
+HATCN-Ensemble (single config) & 1 & E1\_AF\_LSTM\_Ridge|lam=0.75 & 1 \\
+HATCN-Ensemble (single config) & 1 & E2\_AF\_LSTM\_RF|lam=0.5 & 1 \\
+HATCN-Ensemble (single config) & 1 & E2\_AF\_LSTM\_RF|lam=0.75 & 1 \\
+HATCN-Ensemble (single config) & 2 & E10c\_R\_RidgeLags|lam=0.25 & 1 \\
+HATCN-Ensemble (single config) & 2 & E12\_R\_RF\_GB|lam=0 & 1 \\
+HATCN-Ensemble (single config) & 2 & E12\_R\_RF\_GB|lam=0.75 & 1 \\
+\hline
+\end{longtable}
+
+\begin{longtable}{lllllll}
+\caption{Taiwan NIDSS (6 regions): fusion lambda path}\label{tab:S47}\\
+\hline
+fold & seed & horizon & split & lambda\_star & lambda\_selected & disagreement\_E\_fw\_minus\_fa\_sq \\\hline
+\endhead
+2012-13 & 42 & 1 & validation (in-sample) & 0.000 & 0.750 & 0.000 \\
+2012-13 & 42 & 1 & test & 0.000 & 0.750 & 0.000 \\
+2012-13 & 42 & 2 & validation (in-sample) & 0.000 & 0.750 & 0.000 \\
+2012-13 & 42 & 2 & test & 0.000 & 0.750 & 0.000 \\
+2012-13 & 42 & 3 & validation (in-sample) & 0.000 & 0.750 & 0.000 \\
+2012-13 & 42 & 3 & test & 0.000 & 0.750 & 0.000 \\
+2012-13 & 42 & 4 & validation (in-sample) & 1.000 & 0.750 & 0.000 \\
+2012-13 & 42 & 4 & test & 1.000 & 0.750 & 0.000 \\
+2012-13 & 43 & 1 & validation (in-sample) & 0.000 & 0.750 & 0.000 \\
+2012-13 & 43 & 1 & test & 0.000 & 0.750 & 0.000 \\
+2012-13 & 43 & 2 & validation (in-sample) & 0.000 & 0.750 & 0.000 \\
+2012-13 & 43 & 2 & test & 0.000 & 0.750 & 0.000 \\
+2012-13 & 43 & 3 & validation (in-sample) & 0.000 & 0.750 & 0.001 \\
+2012-13 & 43 & 3 & test & 1.000 & 0.750 & 0.000 \\
+2012-13 & 43 & 4 & validation (in-sample) & 0.000 & 0.750 & 0.002 \\
+2012-13 & 43 & 4 & test & 1.000 & 0.750 & 0.002 \\
+2012-13 & 44 & 1 & validation (in-sample) & 1.000 & 0.750 & 0.000 \\
+2012-13 & 44 & 1 & test & 1.000 & 0.750 & 0.000 \\
+2012-13 & 44 & 2 & validation (in-sample) & 0.000 & 0.750 & 0.000 \\
+2012-13 & 44 & 2 & test & 0.000 & 0.750 & 0.000 \\
+2012-13 & 44 & 3 & validation (in-sample) & 0.000 & 0.750 & 0.000 \\
+2012-13 & 44 & 3 & test & 0.000 & 0.750 & 0.000 \\
+2012-13 & 44 & 4 & validation (in-sample) & 0.000 & 0.750 & 0.000 \\
+2012-13 & 44 & 4 & test & 0.000 & 0.750 & 0.000 \\
+2013-14 & 42 & 1 & validation (in-sample) & 0.143 & 0.750 & 0.001 \\
+2013-14 & 42 & 1 & test & 0.752 & 0.750 & 0.002 \\
+2013-14 & 42 & 2 & validation (in-sample) & 0.091 & 0.750 & 0.001 \\
+2013-14 & 42 & 2 & test & 0.734 & 0.750 & 0.001 \\
+2013-14 & 42 & 3 & validation (in-sample) & 0.528 & 0.750 & 0.000 \\
+2013-14 & 42 & 3 & test & 0.000 & 0.750 & 0.000 \\
+2013-14 & 42 & 4 & validation (in-sample) & 1.000 & 0.750 & 0.000 \\
+2013-14 & 42 & 4 & test & 0.000 & 0.750 & 0.000 \\
+2013-14 & 43 & 1 & validation (in-sample) & 0.255 & 0.750 & 0.001 \\
+2013-14 & 43 & 1 & test & 0.675 & 0.750 & 0.001 \\
+2013-14 & 43 & 2 & validation (in-sample) & 0.290 & 0.750 & 0.000 \\
+2013-14 & 43 & 2 & test & 0.387 & 0.750 & 0.001 \\
+2013-14 & 43 & 3 & validation (in-sample) & 0.000 & 0.750 & 0.000 \\
+2013-14 & 43 & 3 & test & 0.000 & 0.750 & 0.000 \\
+2013-14 & 43 & 4 & validation (in-sample) & 0.468 & 0.750 & 0.000 \\
+2013-14 & 43 & 4 & test & 0.000 & 0.750 & 0.000 \\
+2013-14 & 44 & 1 & validation (in-sample) & 0.299 & 0.750 & 0.000 \\
+2013-14 & 44 & 1 & test & 0.561 & 0.750 & 0.001 \\
+2013-14 & 44 & 2 & validation (in-sample) & 1.000 & 0.750 & 0.000 \\
+2013-14 & 44 & 2 & test & 0.000 & 0.750 & 0.000 \\
+2013-14 & 44 & 3 & validation (in-sample) & 0.000 & 0.750 & 0.000 \\
+2013-14 & 44 & 3 & test & 0.000 & 0.750 & 0.000 \\
+2013-14 & 44 & 4 & validation (in-sample) & 0.000 & 0.750 & 0.000 \\
+2013-14 & 44 & 4 & test & 0.000 & 0.750 & 0.000 \\
+2014-15 & 42 & 1 & validation (in-sample) & 0.312 & 0.750 & 0.001 \\
+2014-15 & 42 & 1 & test & 0.104 & 0.750 & 0.000 \\
+2014-15 & 42 & 2 & validation (in-sample) & 0.187 & 0.750 & 0.001 \\
+2014-15 & 42 & 2 & test & 0.371 & 0.750 & 0.001 \\
+2014-15 & 42 & 3 & validation (in-sample) & 0.104 & 0.750 & 0.001 \\
+2014-15 & 42 & 3 & test & 0.382 & 0.750 & 0.001 \\
+2014-15 & 42 & 4 & validation (in-sample) & 0.066 & 0.750 & 0.002 \\
+2014-15 & 42 & 4 & test & 0.379 & 0.750 & 0.002 \\
+2014-15 & 43 & 1 & validation (in-sample) & 0.237 & 0.750 & 0.001 \\
+2014-15 & 43 & 1 & test & 0.429 & 0.750 & 0.001 \\
+2014-15 & 43 & 2 & validation (in-sample) & 0.128 & 0.750 & 0.001 \\
+2014-15 & 43 & 2 & test & 0.849 & 0.750 & 0.001 \\
+2014-15 & 43 & 3 & validation (in-sample) & 0.085 & 0.750 & 0.001 \\
+2014-15 & 43 & 3 & test & 1.000 & 0.750 & 0.002 \\
+2014-15 & 43 & 4 & validation (in-sample) & 0.113 & 0.500 & 0.003 \\
+2014-15 & 43 & 4 & test & 0.910 & 0.500 & 0.004 \\
+2014-15 & 44 & 1 & validation (in-sample) & 0.464 & 0.750 & 0.001 \\
+2014-15 & 44 & 1 & test & 0.974 & 0.750 & 0.001 \\
+2014-15 & 44 & 2 & validation (in-sample) & 0.120 & 0.750 & 0.001 \\
+2014-15 & 44 & 2 & test & 1.000 & 0.750 & 0.001 \\
+2014-15 & 44 & 3 & validation (in-sample) & 0.080 & 0.750 & 0.002 \\
+2014-15 & 44 & 3 & test & 1.000 & 0.750 & 0.001 \\
+2014-15 & 44 & 4 & validation (in-sample) & 0.051 & 0.750 & 0.002 \\
+2014-15 & 44 & 4 & test & 0.952 & 0.750 & 0.002 \\
+2015-16 & 42 & 1 & validation (in-sample) & 0.247 & 0.000 & 0.001 \\
+2015-16 & 42 & 1 & test & 0.000 & 0.000 & 0.002 \\
+2015-16 & 42 & 2 & validation (in-sample) & 0.034 & 0.000 & 0.001 \\
+2015-16 & 42 & 2 & test & 0.000 & 0.000 & 0.002 \\
+2015-16 & 42 & 3 & validation (in-sample) & 0.164 & 0.250 & 0.001 \\
+2015-16 & 42 & 3 & test & 0.042 & 0.250 & 0.005 \\
+2015-16 & 42 & 4 & validation (in-sample) & 0.075 & 0.250 & 0.002 \\
+2015-16 & 42 & 4 & test & 0.120 & 0.250 & 0.007 \\
+\hline
+\end{longtable}
+
+\begin{longtable}{lllllllll}
+\caption{Taiwan NIDSS (6 regions): conformal summary}\label{tab:S48}\\
+\hline
+method & PICP & mean\_width & interval\_score & PICP\_in\_season & PICP\_off\_season & PICP\_worst\_region & PICP\_min\_horizon & PICP\_max\_horizon \\\hline
+\endhead
+static split conformal (submitted) & 0.923 & 0.827 & 1.478 & 0.904 & 0.955 & 0.874 & 0.912 & 0.935 \\
+rolling, test-only pool (submitted) & 0.903 & 0.744 & 1.519 & 0.880 & 0.944 & 0.840 & 0.887 & 0.918 \\
+rolling, validation-initialised & 0.923 & 0.752 & 1.486 & 0.916 & 0.936 & 0.868 & 0.915 & 0.935 \\
+ACI (gamma=0.005) & 0.925 & 0.803 & 1.533 & 0.916 & 0.938 & 0.868 & 0.917 & 0.936 \\
+ACI (gamma=0.02) & 0.929 & 0.975 & 1.672 & 0.920 & 0.944 & 0.873 & 0.921 & 0.941 \\
+ACI (gamma=0.05) & 0.931 & 1.010 & 1.646 & 0.922 & 0.945 & 0.878 & 0.918 & 0.940 \\
+CQR (static) & 0.933 & 0.901 & 1.393 & 0.925 & 0.947 & 0.893 & 0.928 & 0.938 \\
+CQR + ACI (gamma=0.005) & 0.926 & 0.850 & 1.422 & 0.946 & 0.892 & 0.888 & 0.924 & 0.930 \\
+CQR + ACI (gamma=0.02) & 0.926 & 1.038 & 1.608 & 0.944 & 0.896 & 0.889 & 0.916 & 0.939 \\
+CQR + ACI (gamma=0.05) & 0.927 & 1.047 & 1.589 & 0.941 & 0.905 & 0.884 & 0.914 & 0.940 \\
+\hline
+\end{longtable}
+
+\begin{longtable}{llllllllll}
+\caption{Taiwan NIDSS (6 regions): ablation summary}\label{tab:S49}\\
+\hline
+variant & rmse\_mean & rmse\_sd & full\_minus\_variant & ci\_lower & ci\_upper & p\_boot & p\_dm & p\_boot\_holm & p\_dm\_holm \\\hline
+\endhead
+HATCN-AF (full) & 0.260 & 0.003 &  &  &  &  &  &  &  \\
+without attention & 0.256 & 0.010 & 0.003 & -0.010 & 0.018 & 0.657 & 0.629 & 1.000 & 1.000 \\
+without dilation (all d = 1) & 0.253 & 0.008 & 0.006 & -0.006 & 0.025 & 0.425 & 0.394 & 1.000 & 1.000 \\
+single convolution branch & 0.254 & 0.011 & 0.005 & -0.005 & 0.017 & 0.348 & 0.306 & 1.000 & 1.000 \\
+without feature gate & 0.262 & 0.013 & -0.003 & -0.010 & 0.005 & 0.467 & 0.503 & 1.000 & 1.000 \\
+without linear highway & 0.247 & 0.019 & 0.012 & -0.003 & 0.028 & 0.132 & 0.094 & 0.791 & 0.562 \\
+full, re-trained on all training weeks & 0.260 & 0.005 & -0.000 & -0.012 & 0.013 & 0.937 & 0.927 & 1.000 & 1.000 \\
+\hline
+\end{longtable}
+
+\begin{longtable}{lllllllllll}
+\caption{Taiwan NIDSS (6 regions): reference vs ensemble}\label{tab:S50}\\
+\hline
+model & rmse\_mean & rmse\_sd & coverage\_of\_test\_windows & ensemble\_minus\_model & ci\_lower & ci\_upper & p\_boot & p\_dm & p\_boot\_holm & p\_dm\_holm \\\hline
+\endhead
+LSTM & 0.222 & 0.005 & 1.000 & 0.013 & -0.001 & 0.030 & 0.098 & 0.063 & 0.392 & 0.317 \\
+HATCN-Ensemble & 0.235 & 0.003 & 1.000 &  &  &  &  &  &  &  \\
+Random Forest (tuned) & 0.242 & 0.002 & 1.000 & -0.007 & -0.022 & 0.008 & 0.373 & 0.428 & 0.698 & 0.693 \\
+Random Forest & 0.246 & 0.001 & 1.000 & -0.011 & -0.033 & 0.008 & 0.292 & 0.347 & 0.698 & 0.693 \\
+HATCN-AF & 0.260 & 0.003 & 1.000 & -0.025 & -0.042 & -0.012 & 0.003 & 0.001 & 0.024 & 0.006 \\
+Informer (NeuralForecast, tuned) & 0.260 & 0.012 & 1.000 & -0.026 & -0.068 & 0.010 & 0.233 & 0.191 & 0.698 & 0.574 \\
+Ridge & 0.268 & 0.000 & 1.000 & -0.034 & -0.045 & -0.015 & 0.001 & 0.004 & 0.010 & 0.030 \\
+FluSight-style persistence (proxy) & 0.275 & 0.000 & 1.000 & -0.040 & -0.083 & 0.000 & 0.058 & 0.068 & 0.290 & 0.317 \\
+PatchTST (NeuralForecast, tuned) & 0.277 & 0.008 & 1.000 & -0.043 & -0.066 & -0.020 & 0.001 & 0.005 & 0.010 & 0.035 \\
+HATCN-R & 0.311 & 0.026 & 1.000 & -0.077 & -0.134 & -0.036 & 0.004 & 0.002 & 0.028 & 0.019 \\
+TimesNet (NeuralForecast, tuned) & 0.323 & 0.014 & 1.000 & -0.089 & -0.165 & -0.033 & 0.015 & 0.030 & 0.090 & 0.177 \\
+\hline
+\end{longtable}
+
+\begin{longtable}{llllllll}
+\caption{Taiwan NIDSS (6 regions): reference selected configuration}\label{tab:S51}\\
+\hline
+model & fold & seed & input\_size & lr & val\_mse & fit\_seconds & selected \\\hline
+\endhead
+Informer & 2012-13 & 42 & 16 & 0.001 & 0.157 & 35.801 & True \\
+Informer & 2013-14 & 42 & 16 & 0.001 & 0.015 & 18.414 & True \\
+Informer & 2014-15 & 42 & 52 & 0.001 & 0.019 & 42.078 & True \\
+Informer & 2015-16 & 42 & 52 & 0.000 & 0.021 & 47.271 & True \\
+Informer & 2016-17 & 42 & 52 & 0.001 & 0.097 & 76.044 & True \\
+PatchTST & 2012-13 & 42 & 52 & 0.000 & 0.147 & 10.663 & True \\
+PatchTST & 2013-14 & 42 & 16 & 0.000 & 0.018 & 7.887 & True \\
+PatchTST & 2014-15 & 42 & 52 & 0.000 & 0.014 & 12.408 & True \\
+PatchTST & 2015-16 & 42 & 52 & 0.001 & 0.015 & 16.892 & True \\
+PatchTST & 2016-17 & 42 & 52 & 0.000 & 0.121 & 13.018 & True \\
+TimesNet & 2012-13 & 42 & 52 & 0.001 & 0.154 & 79.105 & True \\
+TimesNet & 2013-14 & 42 & 16 & 0.001 & 0.018 & 30.337 & True \\
+TimesNet & 2014-15 & 42 & 52 & 0.000 & 0.021 & 162.325 & True \\
+TimesNet & 2015-16 & 42 & 16 & 0.000 & 0.023 & 49.597 & True \\
+TimesNet & 2016-17 & 42 & 52 & 0.000 & 0.118 & 158.199 & True \\
+\hline
+\end{longtable}
+
+\begin{longtable}{lllllllllll}
+\caption{Korea KCDC (national series): per seed}\label{tab:S52}\\
+\hline
+seed & model & rmse & mae & r2 & mape\_pct & wape\_pct & n\_folds & n\_windows & mean\_rank\_over\_folds & worst\_fold\_rmse \\\hline
+\endhead
+42 & ElasticNet & 10.737 & 6.390 & 0.355 & 88.755 & 61.422 & 12 & 590 & 6.583 & 16.585 \\
+42 & Extra Trees (tuned) & 9.440 & 4.815 & 0.501 & 48.843 & 46.284 & 12 & 590 & 3.500 & 15.749 \\
+42 & FluSight-style persistence (proxy) & 12.215 & 6.244 & 0.165 & 53.776 & 60.021 & 12 & 590 & 10.250 & 20.071 \\
+42 & Gradient Boosting & 10.635 & 5.460 & 0.367 & 50.541 & 52.483 & 12 & 590 & 6.833 & 17.770 \\
+42 & HATCN-AF & 11.115 & 6.204 & 0.309 & 74.465 & 59.632 & 12 & 590 & 9.083 & 17.442 \\
+42 & HATCN-Ensemble & 9.998 & 5.416 & 0.441 & 61.368 & 52.065 & 12 & 590 & 5.167 & 15.733 \\
+42 & HATCN-Ensemble (no GB) & 10.048 & 5.523 & 0.435 & 65.021 & 53.089 & 12 & 590 & 5.750 & 15.733 \\
+42 & HATCN-R & 10.841 & 6.494 & 0.342 & 91.152 & 62.425 & 12 & 590 & 7.750 & 16.661 \\
+42 & LSTM & 11.010 & 5.594 & 0.322 & 50.611 & 53.770 & 12 & 590 & 8.083 & 18.416 \\
+42 & Random Forest & 9.750 & 5.295 & 0.468 & 57.365 & 50.897 & 12 & 590 & 5.500 & 16.550 \\
+42 & Random Forest (tuned) & 9.732 & 5.194 & 0.470 & 55.669 & 49.923 & 12 & 590 & 5.000 & 16.687 \\
+42 & Ridge & 10.654 & 6.328 & 0.365 & 85.628 & 60.826 & 12 & 590 & 6.000 & 16.570 \\
+42 & Seasonal climatology & 14.191 & 7.374 & -0.127 & 54.527 & 70.884 & 12 & 590 & 10.667 & 20.912 \\
+43 & ElasticNet & 10.737 & 6.390 & 0.355 & 88.755 & 61.422 & 12 & 590 & 7.000 & 16.585 \\
+43 & Extra Trees (tuned) & 9.545 & 4.822 & 0.490 & 46.917 & 46.347 & 12 & 590 & 3.500 & 15.622 \\
+43 & FluSight-style persistence (proxy) & 12.215 & 6.244 & 0.165 & 53.776 & 60.021 & 12 & 590 & 10.500 & 20.071 \\
+43 & Gradient Boosting & 10.621 & 5.467 & 0.369 & 50.630 & 52.547 & 12 & 590 & 7.083 & 17.762 \\
+43 & HATCN-AF & 10.899 & 5.939 & 0.335 & 68.640 & 57.085 & 12 & 590 & 9.000 & 17.636 \\
+43 & HATCN-Ensemble & 10.019 & 5.439 & 0.438 & 61.406 & 52.283 & 12 & 590 & 5.333 & 15.622 \\
+43 & HATCN-Ensemble (no GB) & 10.073 & 5.542 & 0.432 & 64.669 & 53.272 & 12 & 590 & 5.833 & 15.622 \\
+43 & HATCN-R & 10.757 & 6.409 & 0.352 & 87.981 & 61.610 & 12 & 590 & 7.333 & 16.662 \\
+43 & LSTM & 10.800 & 5.415 & 0.347 & 47.301 & 52.056 & 12 & 590 & 7.750 & 18.794 \\
+43 & Random Forest & 9.765 & 5.296 & 0.466 & 57.570 & 50.909 & 12 & 590 & 5.250 & 16.205 \\
+43 & Random Forest (tuned) & 9.727 & 5.163 & 0.471 & 54.848 & 49.629 & 12 & 590 & 4.167 & 16.601 \\
+43 & Ridge & 10.654 & 6.328 & 0.365 & 85.628 & 60.826 & 12 & 590 & 6.583 & 16.570 \\
+43 & Seasonal climatology & 14.191 & 7.374 & -0.127 & 54.527 & 70.884 & 12 & 590 & 10.833 & 20.912 \\
+44 & ElasticNet & 10.737 & 6.390 & 0.355 & 88.755 & 61.422 & 12 & 590 & 6.750 & 16.585 \\
+44 & Extra Trees (tuned) & 9.675 & 4.906 & 0.476 & 48.995 & 47.160 & 12 & 590 & 4.417 & 16.354 \\
+44 & FluSight-style persistence (proxy) & 12.215 & 6.244 & 0.165 & 53.776 & 60.021 & 12 & 590 & 10.333 & 20.071 \\
+44 & Gradient Boosting & 10.627 & 5.492 & 0.368 & 51.300 & 52.795 & 12 & 590 & 7.167 & 17.837 \\
+44 & HATCN-AF & 11.000 & 5.995 & 0.323 & 69.185 & 57.625 & 12 & 590 & 9.333 & 17.269 \\
+44 & HATCN-Ensemble & 9.946 & 5.394 & 0.446 & 60.075 & 51.854 & 12 & 590 & 4.500 & 16.247 \\
+44 & HATCN-Ensemble (no GB) & 10.006 & 5.496 & 0.440 & 62.879 & 52.832 & 12 & 590 & 4.833 & 16.247 \\
+44 & HATCN-R & 10.620 & 6.400 & 0.369 & 89.551 & 61.522 & 12 & 590 & 6.417 & 16.642 \\
+44 & LSTM & 11.113 & 5.554 & 0.309 & 47.380 & 53.384 & 12 & 590 & 7.833 & 18.653 \\
+44 & Random Forest & 9.730 & 5.259 & 0.470 & 56.989 & 50.553 & 12 & 590 & 6.000 & 16.453 \\
+44 & Random Forest (tuned) & 9.572 & 5.061 & 0.487 & 52.953 & 48.650 & 12 & 590 & 5.167 & 16.323 \\
+44 & Ridge & 10.654 & 6.328 & 0.365 & 85.628 & 60.826 & 12 & 590 & 6.333 & 16.570 \\
+44 & Seasonal climatology & 14.191 & 7.374 & -0.127 & 54.527 & 70.884 & 12 & 590 & 10.917 & 20.912 \\
+\hline
+\end{longtable}
+
+\begin{longtable}{llllllllllllll}
+\caption{Korea KCDC (national series): per fold}\label{tab:S53}\\
+\hline
+model & 2008-09 & 2009-10 & 2010-11 & 2011-12 & 2012-13 & 2013-14 & 2014-15 & 2015-16 & 2016-17 & 2017-18 & 2018-19 & 2019-20 & mean\_over\_folds \\\hline
+\endhead
+Extra Trees (tuned) & 3.489 & 10.612 & 4.167 & 5.974 & 1.913 & 13.144 & 7.583 & 8.860 & 15.908 & 13.684 & 11.992 & 4.593 & 8.493 \\
+Random Forest (tuned) & 3.355 & 10.736 & 4.174 & 6.246 & 2.138 & 13.896 & 8.006 & 8.919 & 16.537 & 12.993 & 11.414 & 5.264 & 8.640 \\
+Random Forest & 3.356 & 10.770 & 4.158 & 6.211 & 2.255 & 14.138 & 8.698 & 9.115 & 16.403 & 12.898 & 11.385 & 5.416 & 8.734 \\
+HATCN-Ensemble & 3.512 & 12.747 & 4.521 & 5.009 & 2.204 & 13.856 & 8.274 & 8.994 & 15.867 & 14.260 & 12.084 & 5.390 & 8.893 \\
+HATCN-Ensemble (no GB) & 3.512 & 12.747 & 4.521 & 6.187 & 2.204 & 13.856 & 8.274 & 8.994 & 15.867 & 14.260 & 12.084 & 5.390 & 8.991 \\
+Gradient Boosting & 3.516 & 10.843 & 4.310 & 5.013 & 2.328 & 13.867 & 7.948 & 9.334 & 17.790 & 14.748 & 15.245 & 8.188 & 9.428 \\
+Ridge & 3.524 & 14.179 & 3.516 & 9.145 & 2.196 & 11.279 & 8.470 & 8.286 & 16.570 & 14.893 & 15.463 & 6.653 & 9.515 \\
+ElasticNet & 3.466 & 14.081 & 3.591 & 9.958 & 2.214 & 11.254 & 8.650 & 8.315 & 16.585 & 14.867 & 15.630 & 6.684 & 9.608 \\
+HATCN-R & 3.494 & 14.006 & 3.538 & 9.946 & 3.450 & 11.670 & 8.267 & 8.425 & 16.655 & 14.468 & 15.677 & 6.579 & 9.681 \\
+LSTM & 4.546 & 11.062 & 4.800 & 5.233 & 2.561 & 12.210 & 7.590 & 9.395 & 18.621 & 14.912 & 16.721 & 9.921 & 9.798 \\
+HATCN-AF & 4.130 & 10.990 & 5.045 & 6.072 & 3.371 & 12.755 & 8.423 & 10.995 & 17.449 & 15.248 & 16.163 & 9.300 & 9.995 \\
+FluSight-style persistence (proxy) & 4.724 & 11.169 & 5.359 & 5.398 & 2.464 & 12.572 & 8.696 & 10.499 & 20.071 & 17.174 & 19.831 & 11.931 & 10.824 \\
+Seasonal climatology & 3.260 & 12.848 & 4.463 & 7.879 & 3.670 & 18.932 & 14.044 & 16.123 & 17.918 & 20.912 & 19.614 & 13.670 & 12.778 \\
+\hline
+\end{longtable}
+
+\begin{longtable}{lllllllllllll}
+\caption{Korea KCDC (national series): per fold sd over seeds}\label{tab:S54}\\
+\hline
+model & 2008-09 & 2009-10 & 2010-11 & 2011-12 & 2012-13 & 2013-14 & 2014-15 & 2015-16 & 2016-17 & 2017-18 & 2018-19 & 2019-20 \\\hline
+\endhead
+ElasticNet & 0.000 & 0.000 & 0.000 & 0.000 & 0.000 & 0.000 & 0.000 & 0.000 & 0.000 & 0.000 & 0.000 & 0.000 \\
+Extra Trees (tuned) & 0.186 & 0.034 & 0.020 & 0.178 & 0.041 & 0.059 & 0.140 & 0.270 & 0.391 & 0.107 & 0.727 & 0.097 \\
+FluSight-style persistence (proxy) & 0.000 & 0.000 & 0.000 & 0.000 & 0.000 & 0.000 & 0.000 & 0.000 & 0.000 & 0.000 & 0.000 & 0.000 \\
+Gradient Boosting & 0.020 & 0.014 & 0.017 & 0.030 & 0.051 & 0.030 & 0.055 & 0.084 & 0.041 & 0.029 & 0.028 & 0.029 \\
+HATCN-AF & 0.175 & 0.095 & 0.492 & 0.155 & 0.678 & 0.771 & 0.134 & 0.413 & 0.183 & 0.776 & 0.119 & 0.862 \\
+HATCN-Ensemble & 0.032 & 0.415 & 0.522 & 0.032 & 0.009 & 0.046 & 0.346 & 0.689 & 0.333 & 0.529 & 0.611 & 0.271 \\
+HATCN-Ensemble (no GB) & 0.032 & 0.415 & 0.522 & 0.123 & 0.009 & 0.046 & 0.346 & 0.689 & 0.333 & 0.530 & 0.611 & 0.271 \\
+HATCN-R & 0.009 & 0.098 & 0.006 & 0.124 & 0.451 & 0.033 & 0.340 & 0.058 & 0.011 & 0.659 & 0.039 & 0.127 \\
+LSTM & 0.038 & 0.017 & 0.525 & 0.034 & 0.624 & 0.067 & 0.344 & 0.265 & 0.191 & 0.295 & 0.225 & 1.596 \\
+Random Forest & 0.036 & 0.025 & 0.049 & 0.100 & 0.035 & 0.109 & 0.183 & 0.099 & 0.178 & 0.084 & 0.435 & 0.307 \\
+Random Forest (tuned) & 0.038 & 0.061 & 0.063 & 0.226 & 0.085 & 0.038 & 0.028 & 0.160 & 0.190 & 0.157 & 0.387 & 0.298 \\
+Ridge & 0.000 & 0.000 & 0.000 & 0.000 & 0.000 & 0.000 & 0.000 & 0.000 & 0.000 & 0.000 & 0.000 & 0.000 \\
+Seasonal climatology & 0.000 & 0.000 & 0.000 & 0.000 & 0.000 & 0.000 & 0.000 & 0.000 & 0.000 & 0.000 & 0.000 & 0.000 \\
+\hline
+\end{longtable}
+
+\begin{longtable}{llllll}
+\caption{Korea KCDC (national series): seed variability tests}\label{tab:S56}\\
+\hline
+model & n\_fold\_seed\_pairs & ensemble\_minus\_model\_rmse & welch\_t & welch\_p & shapiro\_p\_of\_differences \\\hline
+\endhead
+Seasonal climatology & 36 & -3.884 & -2.995 & 0.004 & 0.003 \\
+FluSight-style persistence (proxy) & 36 & -1.931 & -1.575 & 0.120 & 0.002 \\
+HATCN-AF & 36 & -1.102 & -1.007 & 0.317 & 0.236 \\
+LSTM & 36 & -0.904 & -0.797 & 0.428 & 0.015 \\
+HATCN-R & 36 & -0.788 & -0.717 & 0.476 & 0.010 \\
+ElasticNet & 36 & -0.715 & -0.640 & 0.524 & 0.011 \\
+Ridge & 36 & -0.621 & -0.556 & 0.580 & 0.033 \\
+Gradient Boosting & 36 & -0.534 & -0.472 & 0.638 & 0.008 \\
+Extra Trees (tuned) & 36 & 0.400 & 0.374 & 0.709 & 0.441 \\
+Random Forest (tuned) & 36 & 0.253 & 0.238 & 0.813 & 0.090 \\
+Random Forest & 36 & 0.160 & 0.150 & 0.881 & 0.014 \\
+HATCN-Ensemble (no GB) & 36 & -0.098 & -0.091 & 0.928 & 0.000 \\
+\hline
+\end{longtable}
+
+\begin{longtable}{lllllll}
+\caption{Korea KCDC (national series): per region}\label{tab:S57}\\
+\hline
+region & model & n\_windows\_mean & rmse\_mean & rmse\_sd & mae\_mean & r2\_mean \\\hline
+\endhead
+rok & ElasticNet & 49.167 & 9.608 & 4.857 & 6.388 & 0.185 \\
+rok & Extra Trees (tuned) & 49.167 & 8.493 & 4.444 & 4.848 & 0.391 \\
+rok & FluSight-style persistence (proxy) & 49.167 & 10.824 & 5.725 & 6.241 & 0.060 \\
+rok & Gradient Boosting & 49.167 & 9.428 & 4.973 & 5.473 & 0.301 \\
+rok & HATCN-AF & 49.167 & 9.995 & 4.665 & 6.045 & 0.140 \\
+rok & HATCN-Ensemble & 49.167 & 8.893 & 4.619 & 5.419 & 0.329 \\
+rok & HATCN-Ensemble (no GB) & 49.167 & 8.991 & 4.546 & 5.523 & 0.307 \\
+rok & HATCN-Ensemble (single config) & 49.200 & 9.398 & 4.869 & 5.694 & 0.298 \\
+rok & HATCN-R & 49.167 & 9.681 & 4.710 & 6.432 & 0.122 \\
+rok & LSTM & 49.167 & 9.798 & 5.008 & 5.519 & 0.192 \\
+rok & Random Forest & 49.167 & 8.734 & 4.403 & 5.286 & 0.355 \\
+rok & Random Forest (tuned) & 49.167 & 8.640 & 4.431 & 5.142 & 0.369 \\
+rok & Ridge & 49.167 & 9.515 & 4.858 & 6.326 & 0.212 \\
+rok & Ridge (lags only) & 49.167 & 11.318 & 4.008 & 7.237 & 0.178 \\
+rok & Seasonal climatology & 49.167 & 12.778 & 6.262 & 7.375 & -0.226 \\
+\hline
+\end{longtable}
+
+\begin{longtable}{llllll}
+\caption{Korea KCDC (national series): per horizon}\label{tab:S58}\\
+\hline
+model & horizon & rmse\_mean & rmse\_sd & mae\_mean & r2\_mean \\\hline
+\endhead
+ElasticNet & 1 & 6.876 & 3.484 & 4.613 & 0.550 \\
+ElasticNet & 2 & 9.247 & 4.684 & 6.258 & 0.230 \\
+ElasticNet & 3 & 10.475 & 5.348 & 7.077 & 0.042 \\
+ElasticNet & 4 & 11.190 & 5.765 & 7.605 & -0.080 \\
+Extra Trees (tuned) & 1 & 6.171 & 3.198 & 3.347 & 0.676 \\
+Extra Trees (tuned) & 2 & 7.980 & 4.155 & 4.524 & 0.459 \\
+Extra Trees (tuned) & 3 & 9.187 & 4.836 & 5.398 & 0.286 \\
+Extra Trees (tuned) & 4 & 10.095 & 5.349 & 6.124 & 0.146 \\
+FluSight-style persistence (proxy) & 1 & 7.355 & 3.943 & 4.099 & 0.556 \\
+FluSight-style persistence (proxy) & 2 & 9.899 & 5.305 & 5.722 & 0.205 \\
+FluSight-style persistence (proxy) & 3 & 11.808 & 6.278 & 7.014 & -0.118 \\
+FluSight-style persistence (proxy) & 4 & 13.291 & 6.963 & 8.130 & -0.400 \\
+Gradient Boosting & 1 & 6.467 & 3.337 & 3.658 & 0.651 \\
+Gradient Boosting & 2 & 8.793 & 4.631 & 5.176 & 0.381 \\
+Gradient Boosting & 3 & 10.352 & 5.482 & 6.177 & 0.166 \\
+Gradient Boosting & 4 & 11.346 & 6.066 & 6.882 & 0.010 \\
+HATCN-AF & 1 & 7.371 & 3.194 & 4.543 & 0.468 \\
+HATCN-AF & 2 & 9.423 & 4.627 & 5.739 & 0.261 \\
+HATCN-AF & 3 & 10.945 & 5.032 & 6.769 & -0.050 \\
+HATCN-AF & 4 & 11.617 & 5.648 & 7.129 & -0.119 \\
+HATCN-Ensemble & 1 & 6.191 & 3.220 & 3.633 & 0.666 \\
+HATCN-Ensemble & 2 & 8.437 & 4.503 & 5.138 & 0.380 \\
+HATCN-Ensemble & 3 & 9.765 & 5.066 & 6.176 & 0.182 \\
+HATCN-Ensemble & 4 & 10.483 & 5.540 & 6.727 & 0.090 \\
+HATCN-Ensemble (no GB) & 1 & 6.269 & 3.161 & 3.713 & 0.654 \\
+HATCN-Ensemble (no GB) & 2 & 8.524 & 4.443 & 5.240 & 0.361 \\
+HATCN-Ensemble (no GB) & 3 & 9.863 & 4.991 & 6.279 & 0.157 \\
+HATCN-Ensemble (no GB) & 4 & 10.608 & 5.447 & 6.859 & 0.057 \\
+HATCN-Ensemble (single config) & 1 & 6.794 & 3.651 & 4.053 & 0.602 \\
+HATCN-Ensemble (single config) & 2 & 8.903 & 4.645 & 5.418 & 0.351 \\
+HATCN-Ensemble (single config) & 3 & 10.223 & 5.272 & 6.339 & 0.174 \\
+HATCN-Ensemble (single config) & 4 & 11.043 & 5.794 & 6.966 & 0.066 \\
+HATCN-R & 1 & 6.912 & 3.403 & 4.662 & 0.528 \\
+HATCN-R & 2 & 9.307 & 4.532 & 6.311 & 0.176 \\
+HATCN-R & 3 & 10.555 & 5.184 & 7.096 & -0.037 \\
+HATCN-R & 4 & 11.296 & 5.596 & 7.659 & -0.174 \\
+LSTM & 1 & 6.855 & 3.501 & 3.735 & 0.599 \\
+LSTM & 2 & 9.107 & 4.661 & 5.143 & 0.293 \\
+LSTM & 3 & 10.644 & 5.460 & 6.141 & 0.044 \\
+LSTM & 4 & 11.846 & 6.080 & 7.056 & -0.164 \\
+Random Forest & 1 & 6.121 & 3.055 & 3.529 & 0.672 \\
+Random Forest & 2 & 8.107 & 4.073 & 4.930 & 0.434 \\
+Random Forest & 3 & 9.556 & 4.812 & 5.967 & 0.232 \\
+Random Forest & 4 & 10.498 & 5.371 & 6.718 & 0.084 \\
+Random Forest (tuned) & 1 & 6.135 & 3.100 & 3.477 & 0.671 \\
+Random Forest (tuned) & 2 & 8.045 & 4.108 & 4.800 & 0.444 \\
+Random Forest (tuned) & 3 & 9.414 & 4.841 & 5.758 & 0.254 \\
+Random Forest (tuned) & 4 & 10.353 & 5.387 & 6.531 & 0.108 \\
+Ridge & 1 & 6.861 & 3.546 & 4.617 & 0.552 \\
+Ridge & 2 & 9.165 & 4.689 & 6.202 & 0.255 \\
+Ridge & 3 & 10.357 & 5.340 & 6.977 & 0.081 \\
+Ridge & 4 & 11.055 & 5.738 & 7.510 & -0.037 \\
+Ridge (lags only) & 1 & 7.918 & 3.021 & 5.090 & 0.579 \\
+Ridge (lags only) & 2 & 10.738 & 3.996 & 7.016 & 0.250 \\
+Ridge (lags only) & 3 & 12.313 & 4.487 & 7.969 & 0.030 \\
+Ridge (lags only) & 4 & 13.448 & 4.587 & 8.872 & -0.145 \\
+Seasonal climatology & 1 & 12.758 & 6.298 & 7.359 & -0.217 \\
+Seasonal climatology & 2 & 12.771 & 6.274 & 7.369 & -0.223 \\
+Seasonal climatology & 3 & 12.785 & 6.251 & 7.382 & -0.229 \\
+Seasonal climatology & 4 & 12.796 & 6.226 & 7.390 & -0.235 \\
+\hline
+\end{longtable}
+
+\begin{longtable}{lllllllll}
+\caption{Korea KCDC (national series): pooled all models}\label{tab:S59}\\
+\hline
+model & pooled\_rmse\_mean & pooled\_rmse\_sd & pooled\_mae\_mean & pooled\_wape\_mean & pooled\_r2\_mean & mean\_rank\_over\_folds & worst\_fold\_rmse & n\_seeds \\\hline
+\endhead
+Extra Trees (tuned) & 9.553 & 0.118 & 4.848 & 46.597 & 0.489 & 3.806 & 15.908 & 3 \\
+Random Forest (tuned) & 9.677 & 0.091 & 5.139 & 49.400 & 0.476 & 4.778 & 16.537 & 3 \\
+Random Forest & 9.748 & 0.018 & 5.283 & 50.786 & 0.468 & 5.583 & 16.403 & 3 \\
+HATCN-Ensemble & 9.987 & 0.037 & 5.417 & 52.067 & 0.442 & 5.000 & 15.867 & 3 \\
+HATCN-Ensemble (no GB) & 10.042 & 0.034 & 5.520 & 53.064 & 0.436 & 5.472 & 15.867 & 3 \\
+Gradient Boosting & 10.628 & 0.007 & 5.473 & 52.608 & 0.368 & 7.028 & 17.790 & 3 \\
+Ridge & 10.654 & 0.000 & 6.328 & 60.826 & 0.365 & 6.306 & 16.570 & 3 \\
+ElasticNet & 10.737 & 0.000 & 6.390 & 61.422 & 0.355 & 6.778 & 16.585 & 3 \\
+HATCN-R & 10.739 & 0.112 & 6.435 & 61.853 & 0.354 & 7.167 & 16.655 & 3 \\
+LSTM & 10.974 & 0.160 & 5.521 & 53.070 & 0.326 & 7.889 & 18.621 & 3 \\
+HATCN-AF & 11.005 & 0.108 & 6.046 & 58.114 & 0.322 & 9.139 & 17.449 & 3 \\
+FluSight-style persistence (proxy) & 12.215 & 0.000 & 6.244 & 60.021 & 0.165 & 10.361 & 20.071 & 3 \\
+Seasonal climatology & 14.191 & 0.000 & 7.374 & 70.884 & -0.127 & 10.806 & 20.912 & 3 \\
+\hline
+\end{longtable}
+
+\begin{longtable}{lllllllll}
+\caption{Korea KCDC (national series): ensemble variants}\label{tab:S60}\\
+\hline
+model & pooled\_rmse\_mean & pooled\_rmse\_sd & pooled\_mae\_mean & pooled\_wape\_mean & pooled\_r2\_mean & mean\_rank\_over\_folds & worst\_fold\_rmse & n\_seeds \\\hline
+\endhead
+HATCN-Ensemble & 9.987 & 0.037 & 5.417 & 52.067 & 0.442 & 5.000 & 15.867 & 3 \\
+HATCN-Ensemble (no GB) & 10.042 & 0.034 & 5.520 & 53.064 & 0.436 & 5.472 & 15.867 & 3 \\
+Ridge & 10.654 & 0.000 & 6.328 & 60.826 & 0.365 & 6.306 & 16.570 & 3 \\
+\hline
+\end{longtable}
+
+\begin{longtable}{llll}
+\caption{Korea KCDC (national series): candidate sets}\label{tab:S61}\\
+\hline
+candidate\_set & rmse\_mean\_over\_lambda & rmse\_best\_lambda & experts\_in\_set \\\hline
+\endhead
+E16\_RT\_ET\_R & 8.721 & 8.640 & RT + ET + R \\
+E18\_RT\_R\_Ridge & 8.802 & 8.685 & RT + R + Ridge \\
+E13\_R\_EN\_RF\_GB & 8.763 & 8.685 & R + EN + RF + GB \\
+E12\_R\_RF\_GB & 8.750 & 8.699 & R + RF + GB \\
+E17\_RT\_ET\_AF\_EN & 8.798 & 8.757 & RT + ET + AF + EN \\
+E11\_R\_EN\_RF & 8.855 & 8.775 & R + EN + RF \\
+E5\_AF\_LSTM\_Ridge\_RF\_GB & 8.849 & 8.795 & AF + LSTM + Ridge + RF + GB \\
+E14\_R\_AF\_EN\_RF\_GB & 8.828 & 8.801 & R + AF + EN + RF + GB \\
+E4\_AF\_Ridge\_RF\_GB & 8.858 & 8.805 & AF + Ridge + RF + GB \\
+E7\_AF\_LSTM\_EN\_RF\_GB & 8.866 & 8.824 & AF + LSTM + EN + RF + GB \\
+E8\_AF\_LSTM\_Ridge\_EN\_RF\_GB & 8.861 & 8.826 & AF + LSTM + Ridge + EN + RF + GB \\
+E2\_AF\_LSTM\_RF & 8.919 & 8.862 & AF + LSTM + RF \\
+E3\_AF\_LSTM\_Ridge\_RF & 8.934 & 8.876 & AF + LSTM + Ridge + RF \\
+E6\_AF\_LSTM\_EN\_RF & 8.951 & 8.906 & AF + LSTM + EN + RF \\
+E1\_AF\_LSTM\_Ridge & 9.394 & 9.372 & AF + LSTM + Ridge \\
+E10b\_R\_Ridge & 9.553 & 9.547 & R + Ridge \\
+E10\_R\_EN & 9.562 & 9.560 & R + EN \\
+E15\_R\_AF\_LSTM\_RidgeLags\_EN\_RF\_GB & 9.772 & 9.749 & R + AF + LSTM + RidgeLags + EN + RF + GB \\
+E9\_AF\_LSTM\_RidgeLags\_EN\_RF\_GB & 9.808 & 9.784 & AF + LSTM + RidgeLags + EN + RF + GB \\
+E10c\_R\_RidgeLags & 11.603 & 11.466 & E10c + R + RidgeLags \\
+\hline
+\end{longtable}
+
+\begin{longtable}{lllll}
+\caption{Korea KCDC (national series): candidate sets by lambda}\label{tab:S62}\\
+\hline
+candidate\_set & 0.0 & 0.25 & 0.5 & 0.75 \\\hline
+\endhead
+E10\_R\_EN & 9.565 & 9.563 & 9.561 & 9.560 \\
+E10b\_R\_Ridge & 9.547 & 9.551 & 9.555 & 9.561 \\
+E10c\_R\_RidgeLags & 11.466 & 11.553 & 11.647 & 11.748 \\
+E11\_R\_EN\_RF & 8.775 & 8.809 & 8.872 & 8.963 \\
+E12\_R\_RF\_GB & 8.699 & 8.714 & 8.758 & 8.831 \\
+E13\_R\_EN\_RF\_GB & 8.685 & 8.718 & 8.780 & 8.868 \\
+E14\_R\_AF\_EN\_RF\_GB & 8.802 & 8.801 & 8.828 & 8.882 \\
+E15\_R\_AF\_LSTM\_RidgeLags\_EN\_RF\_GB & 9.801 & 9.754 & 9.749 & 9.785 \\
+E16\_RT\_ET\_R & 8.640 & 8.679 & 8.740 & 8.824 \\
+E17\_RT\_ET\_AF\_EN & 8.757 & 8.770 & 8.805 & 8.861 \\
+E18\_RT\_R\_Ridge & 8.685 & 8.746 & 8.833 & 8.944 \\
+E1\_AF\_LSTM\_Ridge & 9.402 & 9.372 & 9.378 & 9.423 \\
+E2\_AF\_LSTM\_RF & 8.862 & 8.890 & 8.933 & 8.992 \\
+E3\_AF\_LSTM\_Ridge\_RF & 8.876 & 8.896 & 8.944 & 9.020 \\
+E4\_AF\_Ridge\_RF\_GB & 8.805 & 8.825 & 8.868 & 8.934 \\
+E5\_AF\_LSTM\_Ridge\_RF\_GB & 8.795 & 8.814 & 8.858 & 8.928 \\
+E6\_AF\_LSTM\_EN\_RF & 8.906 & 8.915 & 8.955 & 9.028 \\
+E7\_AF\_LSTM\_EN\_RF\_GB & 8.824 & 8.833 & 8.870 & 8.937 \\
+E8\_AF\_LSTM\_Ridge\_EN\_RF\_GB & 8.826 & 8.830 & 8.863 & 8.926 \\
+E9\_AF\_LSTM\_RidgeLags\_EN\_RF\_GB & 9.818 & 9.784 & 9.791 & 9.839 \\
+\hline
+\end{longtable}
+
+\begin{longtable}{llll}
+\caption{Korea KCDC (national series): selection frequency}\label{tab:S63}\\
+\hline
+variant & horizon & configuration & count \\\hline
+\endhead
+HATCN-Ensemble & 1 & E10\_R\_EN|lam=0.25 & 1 \\
+HATCN-Ensemble & 1 & E10\_R\_EN|lam=0.75 & 3 \\
+HATCN-Ensemble & 1 & E10b\_R\_Ridge|lam=0.25 & 1 \\
+HATCN-Ensemble & 1 & E10b\_R\_Ridge|lam=0.75 & 4 \\
+HATCN-Ensemble & 1 & E11\_R\_EN\_RF|lam=0.25 & 1 \\
+HATCN-Ensemble & 1 & E12\_R\_RF\_GB|lam=0.75 & 3 \\
+HATCN-Ensemble & 1 & E16\_RT\_ET\_R|lam=0.25 & 1 \\
+HATCN-Ensemble & 1 & E16\_RT\_ET\_R|lam=0.5 & 2 \\
+HATCN-Ensemble & 1 & E16\_RT\_ET\_R|lam=0.75 & 8 \\
+HATCN-Ensemble & 1 & E17\_RT\_ET\_AF\_EN|lam=0 & 1 \\
+HATCN-Ensemble & 1 & E18\_RT\_R\_Ridge|lam=0.25 & 1 \\
+HATCN-Ensemble & 1 & E18\_RT\_R\_Ridge|lam=0.5 & 1 \\
+HATCN-Ensemble & 1 & E18\_RT\_R\_Ridge|lam=0.75 & 4 \\
+HATCN-Ensemble & 1 & E1\_AF\_LSTM\_Ridge|lam=0 & 1 \\
+HATCN-Ensemble & 1 & E1\_AF\_LSTM\_Ridge|lam=0.75 & 1 \\
+HATCN-Ensemble & 1 & E2\_AF\_LSTM\_RF|lam=0.75 & 2 \\
+HATCN-Ensemble & 1 & E6\_AF\_LSTM\_EN\_RF|lam=0.5 & 1 \\
+HATCN-Ensemble & 2 & E10\_R\_EN|lam=0.75 & 6 \\
+HATCN-Ensemble & 2 & E10b\_R\_Ridge|lam=0.75 & 5 \\
+HATCN-Ensemble & 2 & E12\_R\_RF\_GB|lam=0.75 & 5 \\
+HATCN-Ensemble & 2 & E16\_RT\_ET\_R|lam=0.5 & 1 \\
+HATCN-Ensemble & 2 & E16\_RT\_ET\_R|lam=0.75 & 9 \\
+HATCN-Ensemble & 2 & E17\_RT\_ET\_AF\_EN|lam=0.75 & 1 \\
+HATCN-Ensemble & 2 & E18\_RT\_R\_Ridge|lam=0 & 1 \\
+HATCN-Ensemble & 2 & E18\_RT\_R\_Ridge|lam=0.25 & 2 \\
+HATCN-Ensemble & 2 & E18\_RT\_R\_Ridge|lam=0.75 & 3 \\
+HATCN-Ensemble & 2 & E1\_AF\_LSTM\_Ridge|lam=0.75 & 1 \\
+HATCN-Ensemble & 2 & E2\_AF\_LSTM\_RF|lam=0.75 & 2 \\
+HATCN-Ensemble & 3 & E10\_R\_EN|lam=0.75 & 8 \\
+HATCN-Ensemble & 3 & E10b\_R\_Ridge|lam=0.75 & 3 \\
+HATCN-Ensemble & 3 & E11\_R\_EN\_RF|lam=0.75 & 2 \\
+HATCN-Ensemble & 3 & E12\_R\_RF\_GB|lam=0.75 & 5 \\
+HATCN-Ensemble & 3 & E16\_RT\_ET\_R|lam=0.5 & 2 \\
+HATCN-Ensemble & 3 & E16\_RT\_ET\_R|lam=0.75 & 5 \\
+HATCN-Ensemble & 3 & E18\_RT\_R\_Ridge|lam=0.25 & 1 \\
+HATCN-Ensemble & 3 & E18\_RT\_R\_Ridge|lam=0.5 & 1 \\
+HATCN-Ensemble & 3 & E18\_RT\_R\_Ridge|lam=0.75 & 3 \\
+HATCN-Ensemble & 3 & E1\_AF\_LSTM\_Ridge|lam=0 & 1 \\
+HATCN-Ensemble & 3 & E1\_AF\_LSTM\_Ridge|lam=0.75 & 3 \\
+HATCN-Ensemble & 3 & E2\_AF\_LSTM\_RF|lam=0.75 & 1 \\
+HATCN-Ensemble & 3 & E6\_AF\_LSTM\_EN\_RF|lam=0 & 1 \\
+HATCN-Ensemble & 4 & E10\_R\_EN|lam=0.5 & 1 \\
+HATCN-Ensemble & 4 & E10\_R\_EN|lam=0.75 & 3 \\
+HATCN-Ensemble & 4 & E10b\_R\_Ridge|lam=0.75 & 4 \\
+HATCN-Ensemble & 4 & E11\_R\_EN\_RF|lam=0.75 & 1 \\
+HATCN-Ensemble & 4 & E12\_R\_RF\_GB|lam=0.75 & 3 \\
+HATCN-Ensemble & 4 & E16\_RT\_ET\_R|lam=0 & 1 \\
+HATCN-Ensemble & 4 & E16\_RT\_ET\_R|lam=0.25 & 1 \\
+HATCN-Ensemble & 4 & E16\_RT\_ET\_R|lam=0.75 & 5 \\
+HATCN-Ensemble & 4 & E17\_RT\_ET\_AF\_EN|lam=0.75 & 1 \\
+HATCN-Ensemble & 4 & E18\_RT\_R\_Ridge|lam=0.75 & 7 \\
+HATCN-Ensemble & 4 & E1\_AF\_LSTM\_Ridge|lam=0 & 1 \\
+HATCN-Ensemble & 4 & E1\_AF\_LSTM\_Ridge|lam=0.25 & 1 \\
+HATCN-Ensemble & 4 & E1\_AF\_LSTM\_Ridge|lam=0.75 & 4 \\
+HATCN-Ensemble & 4 & E2\_AF\_LSTM\_RF|lam=0.75 & 2 \\
+HATCN-Ensemble & 4 & E6\_AF\_LSTM\_EN\_RF|lam=0 & 1 \\
+HATCN-Ensemble (no GB) & 1 & E10\_R\_EN|lam=0.25 & 1 \\
+HATCN-Ensemble (no GB) & 1 & E10\_R\_EN|lam=0.75 & 3 \\
+HATCN-Ensemble (no GB) & 1 & E10b\_R\_Ridge|lam=0.25 & 1 \\
+HATCN-Ensemble (no GB) & 1 & E10b\_R\_Ridge|lam=0.75 & 4 \\
+HATCN-Ensemble (no GB) & 1 & E11\_R\_EN\_RF|lam=0.25 & 1 \\
+HATCN-Ensemble (no GB) & 1 & E11\_R\_EN\_RF|lam=0.75 & 1 \\
+HATCN-Ensemble (no GB) & 1 & E16\_RT\_ET\_R|lam=0.25 & 1 \\
+HATCN-Ensemble (no GB) & 1 & E16\_RT\_ET\_R|lam=0.5 & 2 \\
+HATCN-Ensemble (no GB) & 1 & E16\_RT\_ET\_R|lam=0.75 & 8 \\
+HATCN-Ensemble (no GB) & 1 & E17\_RT\_ET\_AF\_EN|lam=0 & 1 \\
+HATCN-Ensemble (no GB) & 1 & E18\_RT\_R\_Ridge|lam=0.25 & 1 \\
+HATCN-Ensemble (no GB) & 1 & E18\_RT\_R\_Ridge|lam=0.5 & 1 \\
+HATCN-Ensemble (no GB) & 1 & E18\_RT\_R\_Ridge|lam=0.75 & 6 \\
+HATCN-Ensemble (no GB) & 1 & E1\_AF\_LSTM\_Ridge|lam=0 & 1 \\
+HATCN-Ensemble (no GB) & 1 & E1\_AF\_LSTM\_Ridge|lam=0.75 & 1 \\
+HATCN-Ensemble (no GB) & 1 & E2\_AF\_LSTM\_RF|lam=0.75 & 2 \\
+HATCN-Ensemble (no GB) & 1 & E6\_AF\_LSTM\_EN\_RF|lam=0.5 & 1 \\
+HATCN-Ensemble (no GB) & 2 & E10\_R\_EN|lam=0.75 & 6 \\
+HATCN-Ensemble (no GB) & 2 & E10b\_R\_Ridge|lam=0.75 & 5 \\
+HATCN-Ensemble (no GB) & 2 & E11\_R\_EN\_RF|lam=0.75 & 1 \\
+HATCN-Ensemble (no GB) & 2 & E16\_RT\_ET\_R|lam=0.5 & 1 \\
+HATCN-Ensemble (no GB) & 2 & E16\_RT\_ET\_R|lam=0.75 & 10 \\
+HATCN-Ensemble (no GB) & 2 & E17\_RT\_ET\_AF\_EN|lam=0.75 & 1 \\
+HATCN-Ensemble (no GB) & 2 & E18\_RT\_R\_Ridge|lam=0 & 1 \\
+\hline
+\end{longtable}
+
+\begin{longtable}{lllllll}
+\caption{Korea KCDC (national series): fusion lambda path}\label{tab:S64}\\
+\hline
+fold & seed & horizon & split & lambda\_star & lambda\_selected & disagreement\_E\_fw\_minus\_fa\_sq \\\hline
+\endhead
+2008-09 & 42 & 1 & validation (in-sample) & 0.000 & 0.500 & 0.144 \\
+2008-09 & 42 & 1 & test & 0.000 & 0.500 & 0.487 \\
+2008-09 & 42 & 2 & validation (in-sample) & 0.000 & 0.750 & 0.000 \\
+2008-09 & 42 & 2 & test & 0.000 & 0.750 & 0.000 \\
+2008-09 & 42 & 3 & validation (in-sample) & 0.000 & 0.750 & 0.000 \\
+2008-09 & 42 & 3 & test & 0.000 & 0.750 & 0.000 \\
+2008-09 & 42 & 4 & validation (in-sample) & 0.000 & 0.000 & 0.262 \\
+2008-09 & 42 & 4 & test & 1.000 & 0.000 & 0.967 \\
+2008-09 & 43 & 1 & validation (in-sample) & 0.000 & 0.250 & 0.000 \\
+2008-09 & 43 & 1 & test & 0.000 & 0.250 & 0.000 \\
+2008-09 & 43 & 2 & validation (in-sample) & 0.005 & 0.750 & 0.021 \\
+2008-09 & 43 & 2 & test & 0.000 & 0.750 & 0.054 \\
+2008-09 & 43 & 3 & validation (in-sample) & 0.001 & 0.000 & 0.198 \\
+2008-09 & 43 & 3 & test & 0.950 & 0.000 & 0.766 \\
+2008-09 & 43 & 4 & validation (in-sample) & 0.022 & 0.750 & 0.000 \\
+2008-09 & 43 & 4 & test & 0.000 & 0.750 & 0.001 \\
+2008-09 & 44 & 1 & validation (in-sample) & 0.000 & 0.750 & 0.000 \\
+2008-09 & 44 & 1 & test & 0.000 & 0.750 & 0.000 \\
+2008-09 & 44 & 2 & validation (in-sample) & 0.000 & 0.750 & 0.000 \\
+2008-09 & 44 & 2 & test & 0.000 & 0.750 & 0.000 \\
+2008-09 & 44 & 3 & validation (in-sample) & 0.000 & 0.750 & 0.000 \\
+2008-09 & 44 & 3 & test & 0.000 & 0.750 & 0.000 \\
+2008-09 & 44 & 4 & validation (in-sample) & 0.001 & 0.000 & 0.209 \\
+2008-09 & 44 & 4 & test & 1.000 & 0.000 & 0.861 \\
+2009-10 & 42 & 1 & validation (in-sample) & 0.001 & 0.000 & 0.293 \\
+2009-10 & 42 & 1 & test & 0.241 & 0.000 & 9.712 \\
+2009-10 & 42 & 2 & validation (in-sample) & 0.000 & 0.750 & 0.000 \\
+2009-10 & 42 & 2 & test & 0.000 & 0.750 & 0.000 \\
+2009-10 & 42 & 3 & validation (in-sample) & 0.000 & 0.750 & 0.000 \\
+2009-10 & 42 & 3 & test & 0.000 & 0.750 & 0.000 \\
+2009-10 & 42 & 4 & validation (in-sample) & 0.000 & 0.500 & 0.021 \\
+2009-10 & 42 & 4 & test & 1.000 & 0.500 & 0.001 \\
+2009-10 & 43 & 1 & validation (in-sample) & 0.000 & 0.750 & 0.238 \\
+2009-10 & 43 & 1 & test & 0.000 & 0.750 & 4.133 \\
+2009-10 & 43 & 2 & validation (in-sample) & 0.000 & 0.750 & 0.303 \\
+2009-10 & 43 & 2 & test & 1.000 & 0.750 & 3.056 \\
+2009-10 & 43 & 3 & validation (in-sample) & 0.000 & 0.750 & 0.000 \\
+2009-10 & 43 & 3 & test & 0.000 & 0.750 & 0.000 \\
+2009-10 & 43 & 4 & validation (in-sample) & 0.000 & 0.750 & 0.000 \\
+2009-10 & 43 & 4 & test & 0.000 & 0.750 & 0.000 \\
+2009-10 & 44 & 1 & validation (in-sample) & 0.001 & 0.750 & 0.258 \\
+2009-10 & 44 & 1 & test & 0.859 & 0.750 & 6.807 \\
+2009-10 & 44 & 2 & validation (in-sample) & 0.000 & 0.750 & 0.000 \\
+2009-10 & 44 & 2 & test & 0.000 & 0.750 & 0.000 \\
+2009-10 & 44 & 3 & validation (in-sample) & 0.000 & 0.750 & 0.000 \\
+2009-10 & 44 & 3 & test & 0.000 & 0.750 & 0.000 \\
+2009-10 & 44 & 4 & validation (in-sample) & 0.000 & 0.750 & 0.269 \\
+2009-10 & 44 & 4 & test & 1.000 & 0.750 & 2.225 \\
+2010-11 & 42 & 1 & validation (in-sample) & 0.000 & 0.750 & 1.349 \\
+2010-11 & 42 & 1 & test & 0.000 & 0.750 & 0.284 \\
+2010-11 & 42 & 2 & validation (in-sample) & 0.000 & 0.750 & 1.779 \\
+2010-11 & 42 & 2 & test & 0.000 & 0.750 & 0.357 \\
+2010-11 & 42 & 3 & validation (in-sample) & 0.000 & 0.000 & 7.784 \\
+2010-11 & 42 & 3 & test & 0.000 & 0.000 & 1.733 \\
+2010-11 & 42 & 4 & validation (in-sample) & 0.000 & 0.250 & 1.277 \\
+2010-11 & 42 & 4 & test & 0.000 & 0.250 & 0.449 \\
+2010-11 & 43 & 1 & validation (in-sample) & 0.001 & 0.750 & 1.121 \\
+2010-11 & 43 & 1 & test & 0.000 & 0.750 & 0.240 \\
+2010-11 & 43 & 2 & validation (in-sample) & 0.000 & 0.750 & 1.505 \\
+2010-11 & 43 & 2 & test & 0.000 & 0.750 & 0.314 \\
+2010-11 & 43 & 3 & validation (in-sample) & 0.000 & 0.750 & 1.685 \\
+2010-11 & 43 & 3 & test & 0.000 & 0.750 & 0.716 \\
+2010-11 & 43 & 4 & validation (in-sample) & 0.000 & 0.750 & 0.285 \\
+2010-11 & 43 & 4 & test & 0.000 & 0.750 & 0.166 \\
+2010-11 & 44 & 1 & validation (in-sample) & 0.000 & 0.750 & 1.304 \\
+2010-11 & 44 & 1 & test & 0.000 & 0.750 & 0.265 \\
+2010-11 & 44 & 2 & validation (in-sample) & 0.000 & 0.750 & 2.010 \\
+2010-11 & 44 & 2 & test & 0.000 & 0.750 & 0.394 \\
+2010-11 & 44 & 3 & validation (in-sample) & 0.000 & 0.750 & 4.729 \\
+2010-11 & 44 & 3 & test & 0.000 & 0.750 & 0.909 \\
+2010-11 & 44 & 4 & validation (in-sample) & 0.000 & 0.750 & 9.643 \\
+2010-11 & 44 & 4 & test & 0.000 & 0.750 & 1.816 \\
+2011-12 & 42 & 1 & validation (in-sample) & 0.001 & 0.750 & 0.036 \\
+2011-12 & 42 & 1 & test & 0.000 & 0.750 & 0.075 \\
+2011-12 & 42 & 2 & validation (in-sample) & 0.001 & 0.750 & 0.054 \\
+2011-12 & 42 & 2 & test & 0.000 & 0.750 & 0.141 \\
+2011-12 & 42 & 3 & validation (in-sample) & 0.000 & 0.750 & 0.335 \\
+2011-12 & 42 & 3 & test & 0.387 & 0.750 & 1.269 \\
+2011-12 & 42 & 4 & validation (in-sample) & 0.000 & 0.750 & 1.421 \\
+2011-12 & 42 & 4 & test & 0.980 & 0.750 & 6.969 \\
+\hline
+\end{longtable}
+
+\begin{longtable}{lllllllll}
+\caption{Korea KCDC (national series): conformal summary}\label{tab:S65}\\
+\hline
+method & PICP & mean\_width & interval\_score & PICP\_in\_season & PICP\_off\_season & PICP\_worst\_region & PICP\_min\_horizon & PICP\_max\_horizon \\\hline
+\endhead
+static split conformal (submitted) & 0.885 & 44.865 & 79.281 & 0.874 & 0.903 & 0.885 & 0.864 & 0.912 \\
+rolling, test-only pool (submitted) & 0.905 & 45.228 & 78.574 & 0.874 & 0.958 & 0.905 & 0.891 & 0.934 \\
+rolling, validation-initialised & 0.925 & 47.812 & 71.431 & 0.908 & 0.953 & 0.925 & 0.919 & 0.935 \\
+ACI (gamma=0.005) & 0.930 & 49.358 & 71.440 & 0.917 & 0.954 & 0.930 & 0.923 & 0.938 \\
+ACI (gamma=0.02) & 0.930 & 47.536 & 69.739 & 0.918 & 0.949 & 0.930 & 0.923 & 0.940 \\
+ACI (gamma=0.05) & 0.922 & 44.753 & 68.590 & 0.911 & 0.941 & 0.922 & 0.910 & 0.940 \\
+CQR (static) & 0.917 & 32.185 & 64.622 & 0.880 & 0.981 & 0.917 & 0.915 & 0.918 \\
+CQR + ACI (gamma=0.005) & 0.942 & 35.781 & 61.992 & 0.917 & 0.988 & 0.942 & 0.936 & 0.951 \\
+CQR + ACI (gamma=0.02) & 0.938 & 35.460 & 62.797 & 0.911 & 0.986 & 0.938 & 0.932 & 0.949 \\
+CQR + ACI (gamma=0.05) & 0.929 & 34.745 & 64.330 & 0.901 & 0.980 & 0.929 & 0.917 & 0.941 \\
+\hline
+\end{longtable}
+
+\begin{longtable}{llllllllll}
+\caption{Korea KCDC (national series): ablation summary}\label{tab:S66}\\
+\hline
+variant & rmse\_mean & rmse\_sd & full\_minus\_variant & ci\_lower & ci\_upper & p\_boot & p\_dm & p\_boot\_holm & p\_dm\_holm \\\hline
+\endhead
+HATCN-AF (full) & 11.005 & 0.108 &  &  &  &  &  &  &  \\
+without attention & 10.893 & 0.146 & 0.112 & -0.056 & 0.260 & 0.174 & 0.184 & 0.869 & 0.918 \\
+without dilation (all d = 1) & 10.987 & 0.131 & 0.017 & -0.085 & 0.118 & 0.753 & 0.755 & 1.000 & 1.000 \\
+single convolution branch & 11.001 & 0.107 & 0.004 & -0.133 & 0.151 & 0.961 & 0.957 & 1.000 & 1.000 \\
+without feature gate & 10.883 & 0.095 & 0.122 & -0.126 & 0.391 & 0.343 & 0.343 & 1.000 & 1.000 \\
+without linear highway & 11.159 & 0.045 & -0.154 & -0.721 & 0.418 & 0.577 & 0.620 & 1.000 & 1.000 \\
+full, re-trained on all training weeks & 9.888 & 0.130 & 1.117 & 0.413 & 1.920 & 0.007 & 0.008 & 0.042 & 0.048 \\
+\hline
+\end{longtable}
