@@ -4,9 +4,8 @@ Code, data snapshots and result tables for
 
 > Ehsan, H., Awan, M. Z., Jhangeer, A., Riha, L., Kubicek, J. **HATCN-Ensemble: A Hybrid Attention-Based Temporal
 > Convolutional Network with Adaptive Ensemble Fusion for Multi-Regional Influenza-Like Illness Forecasting.**
-> *Scientific Reports* (in press).
 
-Release **v2.0.0**. The earlier release v1.0.0 stays available under *Releases*.
+Release **v2.0.0** (Zenodo DOI: [10.5281/zenodo.25187574](https://doi.org/10.5281/zenodo.25187574)). The earlier release v1.0.0 stays available under *Releases*.
 
 ## What is here
 
@@ -56,7 +55,7 @@ non-determinism of the deep-learning libraries across hardware.
 
 ## Citation
 
-See `CITATION.cff` (GitHub shows a "Cite this repository" button). A Zenodo DOI is created for each release.
+See `CITATION.cff` (GitHub shows a "Cite this repository" button). Each release is archived at Zenodo; the DOI of all versions is [10.5281/zenodo.24664431](https://doi.org/10.5281/zenodo.24664431).
 
 ## License
 
